@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 02, 2026 at 05:07 AM
+**Generated:** December 02, 2026 at 11:31 AM
 
 ---
 
@@ -10,8 +10,8 @@
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
 | GRC (South Austin) | 11 | 55 | 101 |
-| GCC (North Austin) | 12 | 133 | 284 |
-| **TOTAL** | **23** | **188** | **385** |
+| GCC (North Austin) | 12 | 132 | 283 |
+| **TOTAL** | **23** | **187** | **384** |
 
 ---
 
@@ -553,11 +553,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 13 total spots across 13 sessions
+> **✅ Spaces available!** 12 total spots across 12 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 22 | **Available Spaces:** 13
+**Total Sessions:** 21 | **Available Spaces:** 12
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -569,7 +569,6 @@
 | 12/04/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/07/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/07/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
-| 12/08/2026 | 11:30am-12:30pm | Alex | 1 | **Available** |
 | 12/09/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
 | 12/09/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/10/2026 | 9:00am-10:00am | Alex | 1 | **Available** |
