@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 03, 2026 at 09:27 AM
+**Generated:** December 03, 2026 at 03:49 PM
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
-| GRC (South Austin) | 11 | 51 | 98 |
-| GCC (North Austin) | 12 | 132 | 267 |
-| **TOTAL** | **23** | **183** | **365** |
+| GRC (South Austin) | 11 | 51 | 97 |
+| GCC (North Austin) | 12 | 132 | 258 |
+| **TOTAL** | **23** | **183** | **355** |
 
 ---
 
@@ -27,15 +27,15 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 4 total spots across 1 sessions
+> **✅ Spaces available!** 3 total spots across 1 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-budgeting-basics/
 
-**Total Sessions:** 1 | **Available Spaces:** 4
+**Total Sessions:** 1 | **Available Spaces:** 3
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| 12/22/2026 | TBD | Cindy | 4 | **Available** |
+| 12/22/2026 | TBD | Cindy | 3 | **Available** |
 
 ---
 
@@ -320,11 +320,11 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 30 total spots across 9 sessions
+> **✅ Spaces available!** 29 total spots across 9 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-budgeting-basics/
 
-**Total Sessions:** 12 | **Available Spaces:** 30
+**Total Sessions:** 12 | **Available Spaces:** 29
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -334,7 +334,7 @@
 | ~~11/30/2026~~ | ~~2:00PM-4:00PM~~ | Doug | ~~4~~ | Past |
 | ~~12/01/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~1~~ | Past |
 | ~~12/02/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~4~~ | Past |
-| 12/07/2026 | 9:30AM-11:30AM | Doug | 4 | **Available** |
+| 12/07/2026 | 9:30AM-11:30AM | Doug | 3 | **Available** |
 | 12/08/2026 | 1:00PM-3:00PM | Doug | 3 | **Available** |
 | 12/09/2026 | 9:30AM-11:30AM | Doug | 4 | **Available** |
 | 12/10/2026 | 1:30PM-3:30PM | TBD | 0 | **Full** |
@@ -456,11 +456,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 11 total spots across 11 sessions
+> **✅ Spaces available!** 9 total spots across 9 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-11-financial-empowerment-trainings/
 
-**Total Sessions:** 24 | **Available Spaces:** 11
+**Total Sessions:** 24 | **Available Spaces:** 9
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -477,7 +477,7 @@
 | ~~12/03/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
 | 12/07/2026 | 11:30AM-12:30PM | Doug | 0 | **Full** |
 | 12/07/2026 | 3:00PM-4:00PM | Doug | 0 | **Full** |
-| 12/08/2026 | 11:30AM-12:30PM | Doug | 1 | **Available** |
+| 12/08/2026 | 11:30AM-12:30PM | Doug | 0 | **Full** |
 | 12/08/2026 | 3:00PM-4:00PM | Doug | 1 | **Available** |
 | 12/09/2026 | 11:30AM-12:30PM | Doug | 1 | **Available** |
 | 12/09/2026 | 3:00PM-4:00PM | Doug | 0 | **Full** |
@@ -487,7 +487,7 @@
 | 12/17/2026 | 3:00PM-4:00PM | Doug | 1 | **Available** |
 | 12/18/2026 | 3:00PM-4:00PM | Doug | 1 | **Available** |
 | 12/21/2026 | 11:30AM-12:30PM | Doug | 1 | **Available** |
-| 12/21/2026 | 3:00PM-4:00PM | Doug | 1 | **Available** |
+| 12/21/2026 | 3:00PM-4:00PM | Doug | 0 | **Full** |
 
 ---
 
@@ -523,21 +523,21 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 25 total spots across 7 sessions
+> **✅ Spaces available!** 23 total spots across 7 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-interview-preparation-and-practice/
 
-**Total Sessions:** 7 | **Available Spaces:** 25
+**Total Sessions:** 7 | **Available Spaces:** 23
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
 | ~~12/02/2026~~ | ~~1:00pm-3:00pm~~ | Doug | ~~2~~ | Past |
-| 12/07/2026 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 12/07/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 | 12/08/2026 | 1:00pm-3:00pm | Alex | 4 | **Available** |
 | 12/14/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 | 12/16/2026 | 2:00pm-4:00pm | Alex | 4 | **Available** |
 | 12/18/2026 | 1:00pm-3:00pm | Alex | 4 | **Available** |
-| 12/21/2026 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 12/21/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 
 ---
 
@@ -549,11 +549,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 7 total spots across 7 sessions
+> **✅ Spaces available!** 5 total spots across 5 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 21 | **Available Spaces:** 7
+**Total Sessions:** 21 | **Available Spaces:** 5
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -570,9 +570,9 @@
 | 12/10/2026 | 9:00am-10:00am | Alex | 0 | **Full** |
 | 12/17/2026 | 3:00pm-4:00pm | Alex | 1 | **Available** |
 | 12/18/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
-| 12/21/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
+| 12/21/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/21/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
-| 12/22/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
+| 12/22/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/22/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/28/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
 | 12/28/2026 | 3:00pm-4:00pm | Alex | 1 | **Available** |
@@ -589,11 +589,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 41 total spots across 12 sessions
+> **✅ Spaces available!** 39 total spots across 12 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/zs43hn608egpxa/
 
-**Total Sessions:** 13 | **Available Spaces:** 41
+**Total Sessions:** 13 | **Available Spaces:** 39
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -605,9 +605,9 @@
 | 12/08/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
 | 12/14/2026 | 02:00PM-03:00PM | Adryan | 3 | **Available** |
 | 12/17/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
-| 12/21/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
+| 12/21/2026 | 02:00PM-03:00PM | Adryan | 3 | **Available** |
 | 12/22/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
-| 12/23/2026 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 12/23/2026 | 11:00AM-12:00PM | Adryan | 3 | **Available** |
 | 12/29/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
 | 12/30/2026 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
 

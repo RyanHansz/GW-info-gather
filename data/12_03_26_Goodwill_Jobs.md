@@ -1,8 +1,8 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 03, 2026 at 09:25 AM
+**Last Updated:** December 03, 2026 at 03:48 PM
 
-**Total Positions:** 132
+**Total Positions:** 133
 
 ---
 
@@ -10,12 +10,12 @@
 
 - [Child Development](#child-development) (1)
 - [Custodial Services](#custodial-services) (6)
-- [Education & Training](#education-training) (12)
-- [Management & Leadership](#management-leadership) (22)
-- [Other Positions](#other-positions) (76)
+- [Education & Training](#education-training) (10)
+- [Management & Leadership](#management-leadership) (21)
+- [Other Positions](#other-positions) (78)
 - [Sales](#sales) (1)
 - [Warehouse & Transportation](#warehouse-transportation) (13)
-- [eCommerce](#ecommerce) (1)
+- [eCommerce](#ecommerce) (3)
 
 ---
 
@@ -463,58 +463,6 @@ Goodwill Excel Center is a public school and pre-employment background check and
 
 ### English Teacher
 
-- **Location:** Excel Coleman Campus, Lockhart, TX, US
-- **Type:** Full Time
-- **Salary:** $61,515.00 - $86,628.00
-- **Posted:** Oct 21, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=588731)**
-
-#### Job Description
-
-Company:
-For more than six decades, Goodwill Central Texas has been relentlessly focused on empowering thousands of people to work. We transform revenue from over 37 retail locations into a combination of education, career training, job placement, career coaching and support, and more. Every time you shop or support Goodwill, you are helping fund our greater mission to serve our community. Goodwill’s vision extends far beyond our retail stores and your generous donations: We envision a Central Texas where everyone has the opportunity to thrive.
-The Goodwill Excel Center for Adults opened in 2014 as an open-enrollment public charter high school for adults ages 18 to 50. The Excel Center Adult High School transforms lives in a supportive and holistic learning environment where all students are empowered to achieve. 
-For more information on the Goodwill Excel Center Adult High School, visit https://excelcenterhighschool.org
-Commitment to Excellence
-At The Excel Center, we are building a high-performing organization focused on transforming lives through the power of education and work and becoming the model of excellence for adult education across Texas. Our team members contribute to a culture grounded in our values of caring, innovation, and accountability and focused on strong graduate outcomes.
-All Excel team members:
-- Deliver Excellence - Uphold high standards of professionalism, execution, and service to students- Own the Outcome - Demonstrate accountability through ownership, reliability, follow-through, and continuous improvement.- Work as One Team - Collaborate and contribute positively to a solutions-oriented culture- Lead with Purpose - Align actions and decisions to the organization’s mission, vision, values, and strategic priorities- Strengthen the System - Support systems, processes, and practices that strengthen organizational effectiveness and student impact
-All team members demonstrate our standards through strong individual performance and a commitment to collective excellence.
-Important Retirement Information
-The Goodwill Excel Center for Adults is a Texas public charter school district. Employees in TRS-eligible positions participate in the Teacher Retirement System of Texas (TRS).
-Eligible employees are required to contribute a portion of their salary to TRS retirement and TRS-Care through automatic payroll deductions. TRS is a defined-benefit retirement system, and employees generally become vested after earning five years of TRS service credit.
-Candidates should consider these required retirement contributions when evaluating compensation and long-term employment with the district. Additional information about TRS eligibility, contributions, vesting, and retirement benefits is available through the Teacher Retirement System of Texas.
-Role:
-The primary role of the English Teacher is to implement, develop, and execute instruction of the Goodwill Excel Center English curriculum. The English Teacher will employ a student-centered approach, effectively tailoring the instructional strategies to the individual students’ needs and approaching instruction with creativity and innovation. Strategies may include but are not limited to direct instruction, one-on-one instruction, seminars, small group learning, self-paced lessons, blended learning and courses, and online learning tools. The English Teacher will work with the instructional team in meeting the educational objectives and adhering to the Texas Essential Knowledge and Skills (TEKS) standards.
-Role and Responsibilities
-- Provide instruction to students in the area of English Courses (Primarily English 1-4; Some Electives) that ensures mastery of Texas Essential Knowledge and Skills (TEKS).- Develop and revise a curriculum that includes lesson plans, projects, and assessments that are aligned with the standards of The Excel Center and TEKS.- Assess individual student’s progress and learning needs to build and shape instruction around student needs.- Utilize attendance, grades, and assessment data to refine lessons and inform instructional practices to achieve learning goals.- Implement a clear and consistent classroom management system that aligns to Instructional Team and Campus-wide initiatives while developing students’ character and sense of community in the classroom.- Support all students in achieving academic success and character growth.- Provide tutorials for students to ensure mastery of material.- Document and maintain attendance, grades, and progress records according to District policy.- Participate in collaborative curriculum development, grade/ability-level activities, and school-wide functions aimed at improving student retention, productivity, school culture, and new student on-boarding.- Attend and participate in all staff, team, and professional development meetings and activities.
-Other Duties and Responsibilities
-- Assist school team with outreach efforts and community integration events throughout the school year.- Perform other duties as assigned.   
-Supervisory Responsibilities
-This position does not have supervisory responsibilities.  
-Required Skills and Qualifications
-- Bachelor’s Degree in English, Fine Arts, Journalism or other related field.- Current Texas Teaching Certification in English Language Arts (HS grades) and English as a Second Language (ESL). - Must have a proven record of results that illustrate the teacher’s ability to increase student achievement utilizing subject-specific instructional strategies.- Experience working with students who receive Special Education/504 services, English Language Learners and immigrant students.- Must be able to understand work instructions in English.- Must have a broad knowledge of the principles and practices of current educational trends in English curriculum and instruction.- Must have working knowledge of computer programs and accessing internet applications such as Student Information Systems, Microsoft Products, Google Applications (Gmail), Excel, Microsoft Word, and Internet Explorer.- Must possess superior verbal and written communication skills.- Must be self-motivated willing to be a team player.- Must be adaptable to shifting priorities while maintaining a positive learning environment.- Must have the ability to embrace change positively and manage their workload independently.- Must possess the essential mindset that all students can achieve at high levels.- Must possess understanding of marginalization and how it impacts those Goodwill serves and employs.- Exhibit respect for diversity of thought and have experience to advance it in teams/organization.- Must demonstrate a maturity of practice using the 7 pillars and principles of servant leadership.- Must be able to successfully pass a background check and complete fingerprinting requirement.
-Preferred Qualifications
-- Master’s in English, Fine Arts, Journalism or other related field.- 1+ years of experience providing instruction to or working with adults.- Experience working with high school age students in urban, non-traditional, and/or adult education setting.- Bilingual in Spanish or Arabic and English.
-Compensation and Benefits
-Dependent on experience and qualifications 
-What We Offer
-Comprehensive Health Coverage: We provide top-tier medical, dental, and vision insurance to ensure you and your family stay healthy and happy.
-Generous Paid Time Off: Recharge with our generous PTO policy, which includes vacation days, personal days, and company-wide holidays.
-Teacher Retirement System & 403b Participation
-Paid Parental Leave: We understand the importance of family. We offer a generous parental leave policy to support you during this significant life event.
-Professional Development Opportunities: We believe in continuous growth! Take advantage of our access to workshops and online courses & tuition/certification support.
-Wellness Programs: Prioritize your well-being with our wellness initiatives, including gym memberships and free mental health support.
-Employee Recognition Programs: We celebrate our team members’ achievements with recognition awards.
-Diverse and Inclusive Culture: Join a workplace that values diversity and inclusion, with regular team-building activities and events that foster a sense of belonging.
-Equal Employment Opportunity
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to a workplace where everyone feels included. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, age, disability, veteran status, gender identity, sexual orientation, or any other protected characteristic.
-Background Check
-Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
-#IND1
-
-### English Teacher
-
 - **Location:** Excel Billy Moore Campus, Overton, TX, US
 - **Type:** Full Time
 - **Salary:** $54,574.00 - $83,081.00
@@ -604,88 +552,6 @@ Excess Hours - $30/hour**
 Equal Employment Opportunity
 Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to a workplace where everyone feels included. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, age, disability, veteran status, gender identity, sexual orientation, or any other protected characteristic.
 Background Check
-Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
-
-### Early Childhood Teacher
-
-- **Location:** Excel Exploration Center, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $51,701.00 - $65,892.00
-- **Posted:** Jul 16, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=582351)**
-
-#### Job Description
-
-Company:
-For more than six decades, **Goodwill Central Texas** has been relentlessly focused on empowering thousands of people to work. We transform revenue from over 37 retail locations into a combination of education, career training, job placement, career coaching and support, and more. Every time you shop or support Goodwill, you are helping fund our greater mission to serve our community. Goodwill’s vision extends far beyond our retail stores and your generous donations: We envision a Central Texas where everyone has the opportunity to thrive.
-The **Goodwill Excel Center for Adults** opened in 2014 as an open-enrollment public charter high school for adults ages 18 to 50. The Excel Center Adult High School transforms lives in a supportive and holistic learning environment where all students are empowered to achieve. 
-For more information on the Goodwill Excel Center Adult High School, visit https://excelcenterhighschool.org
-Commitment to Excellence
-At The Excel Center, we are building a high-performing organization focused on transforming lives through the power of education and work and becoming the model of excellence for adult education across Texas. Our team members contribute to a culture grounded in our values of caring, innovation, and accountability and focused on strong graduate outcomes.
-All Excel team members:
-- Deliver Excellence - Uphold high standards of professionalism, execution, and service to students- Own the Outcome - Demonstrate accountability through ownership, reliability, follow-through, and continuous improvement.- Work as One Team - Collaborate and contribute positively to a solutions-oriented culture- Lead with Purpose - Align actions and decisions to the organization’s mission, vision, values, and strategic priorities- Strengthen the System - Support systems, processes, and practices that strengthen organizational effectiveness and student impact
-All team members demonstrate our standards through strong individual performance and a commitment to collective excellence.
-Important Retirement Information
-The Goodwill Excel Center for Adults is a **Texas public charter school district**. Employees in TRS-eligible positions participate in the **Teacher Retirement System of Texas (TRS)**.
-Eligible employees are required to contribute a portion of their salary to TRS retirement and TRS-Care through automatic payroll deductions. TRS is a defined-benefit retirement system, and employees generally become vested after earning **five years of TRS service credit**.
-Candidates should consider these required retirement contributions when evaluating compensation and long-term employment with the district. Additional information about TRS eligibility, contributions, vesting, and retirement benefits is available through the Teacher Retirement System of Texas.
-The Goodwill Excel Center Adult High School is currently recruiting for a **Early Childhood Teacher** for our Norwood Campus located at 1015 Norwood Park Blvd Austin, TX 78753. 
-POSITION SUMMARY:
-The Early Childhood Teacher is responsible for developing and implementing a high-quality, developmentally appropriate program for children from birth to age five within the Exploration Center. Guided by NAEYC Professional Standards, Texas Rising Star requirements, and program policies, this position creates a safe, nurturing, and inclusive learning environment that supports each child's physical, social-emotional, cognitive, and language development. The Early Childhood Teacher provides exceptional care and education while ensuring the overall well-being of all children in the classroom. This role is responsible for designing engaging learning environments, planning and delivering intentional instruction, assessing children's progress, and modeling positive, responsive interactions that foster curiosity, confidence, and lifelong learning. Through collaboration with families and colleagues, the Early Childhood Teacher promotes the growth and development of every child and advances the center's mission of excellence in early childhood education.
-ESSENTIAL DUTIES AND RESPONSIBILITIES:
-1. Develop, implement, and evaluate developmentally appropriate curriculum and lesson plans aligned with NAEYC Developmentally Appropriate Practice (DAP) principles, early learning standards, and program goals.
-2. Provide high-quality learning experiences that support the holistic development of children across cognitive, language, literacy, social-emotional, physical, and creative domains.
-3. Incorporate play-based learning, emergent curriculum approaches, and individualized teaching strategies to meet the unique needs, interests, and abilities of each child.
-4. Use intentional teaching practices, including open-ended questioning, guided exploration, and instructional scaffolding, to promote critical thinking, problem-solving, and deeper learning.
-5. Monitor children's developmental progress, identify milestones and potential concerns, and collaborate with families, specialists, and the teaching team to support early intervention efforts when appropriate.
-6. Establish and maintain consistent classroom routines and environments that promote safety, security, independence, and positive learning experiences.
-7. Implement positive behavior guidance strategies that foster self-regulation, social competence, conflict resolution, and emotional well-being.
-8. Build strong partnerships with families by encouraging participation in classroom activities, family events, conferences, and home-school learning connections.
-9. Ensure compliance with all applicable licensing, accreditation, and quality standards, including NAEYC, Texas Rising Star (TRS), Texas School Ready (TSR), Texas Healthy Building Blocks (THBB), and Child Care Regulation (CCR) requirements.
-10. Uphold the NAEYC Code of Ethical Conduct by demonstrating professionalism, integrity, respect, confidentiality, and ethical decision-making in all interactions.
-11. Design and maintain engaging, developmentally appropriate learning environments that encourage exploration, discovery, creativity, and conceptual understanding.
-12. Support continuous quality improvement initiatives and inclusive practices that enhance program effectiveness and child outcomes.
-13. Foster open, respectful, and collaborative communication with families to support children's learning, development, and consistency between home and school environments.
-14. Conduct regular family conferences and maintain ongoing communication regarding children's progress, developmental milestones, and classroom experiences.
-15. Utilize formal and informal assessment methods to monitor children's growth and development, maintain accurate documentation, collect work samples, and develop individualized portfolios.
-16. Participate in ongoing program evaluation and collaborate with the Coordinator to implement current research, best practices, and continuous improvement strategies within the classroom.
-17. Communicate effectively and professionally with children, families, colleagues, and community partners while maintaining a positive and supportive learning environment.
-OTHER DUTIES AND RESPONSIBILITIES
-1. Maintain a clean, safe, healthy, and organized classroom environment through routine cleaning, sanitizing, and organization of materials and learning spaces.
-2. Collaborate as an active member of the teaching team by sharing ideas, providing feedback,
-and contributing to program planning and improvement efforts.
-3. Provide guidance, mentoring, and support to Teacher Aides/Floaters, Child Development Specialists, Assistant Teachers, substitutes, and other classroom support staff by modeling effective teaching and caregiving practices.
-4. Ensure curriculum plans, classroom schedules, and learning experiences provide a balanced mix of child-initiated exploration and adult-guided instruction that reflects children's interests and developmental needs.
-5. Communicate center policies, procedures, and program expectations to staff and families in a clear, respectful, and professional manner.
-6. Perform additional duties as assigned to support the overall success, quality, and mission of the Exploration Center.
-SUPERVISORY RESPONSIBILITY:
-This position may supervise Assistant Teachers, Child Development Specialist, Aides/Floaters, volunteers, substitutes and/or practicum students.
-REQUIRED QUALIFICATIONS:
-1. Bachelor’s Degree in any discipline with a minimum of 36 college credits in a related field. (Related field is considered early childhood education, early childhood special education, elementary education, or child development OR anything that includes at least 36 early childhood related credits.)
-1. Accredited, in-person Pediatric CPR/First Aid certification (must obtain within 30 days of hire).
-2. Three years of experience as a classroom teacher of young children in a child development center or other educational facility working with children from birth to kindergarten age.
-3. Must be able to understand work instructions in English.
-4. Must have a working knowledge of computer programs and accessing internet applications such as Microsoft Products, Google Applications (Gmail), Excel, Microsoft Word, and Internet Explorer.
-5. Communication skills to be able to work on a team as well as interact with parents in a professional manner.
-6. Ability to work cooperatively within a multidisciplinary team.
-7. Ability to engage in physical activity with children (bending, lifting up to 40 lbs., standing for extended periods).
-8. Must possess an understanding of marginalization and how it impacts those Goodwill serves and employs.
-PREFERRED QUALIFICATIONS:
-Bilingual in English and Spanish, Arabic, Pashto, American Sign Language (ASL)
-**Compensation & Schedule:**
-- Based on experience and qualifications.
-**What We Offer**
-**Comprehensive Health Coverage:** We provide top-tier medical, dental, and vision insurance to ensure you and your family stay healthy and happy.
-**Generous Paid Time Off:** Recharge with our generous PTO policy, which includes vacation days, personal days, and company-wide holidays.
-**Teacher Retirement System & 403b Participation**
-**Paid Parental Leave:** We understand the importance of family. We offer a generous parental leave policy to support you during this significant life event.
-**Professional Development Opportunities:** We believe in continuous growth! Take advantage of our access to workshops and online courses & tuition/certification support.
-**Wellness Programs:** Prioritize your well-being with our wellness initiatives, including gym memberships and free mental health support.
-**Employee Recognition Programs:** We celebrate our team members’ achievements with recognition awards.
-**Diverse and Inclusive Culture:** Join a workplace that values diversity and inclusion, with regular team-building activities and events that foster a sense of belonging.
-**Equal Employment Opportunity**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to a workplace where everyone feels included. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, age, disability, veteran status, gender identity, sexual orientation, or any other protected characteristic.
-**Background Check**
 Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
 
 ### ESL Teacher (Night)
@@ -1485,46 +1351,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 #IND2
 
-### Senior Manager, Marketing Operations
-
-- **Location:** GCC HQ, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $78,000.00 - $85,000.00
-- **Posted:** Sep 18, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=587309)**
-
-#### Job Description
-
-The Goodwill Central Texas Marketing team supports a diverse and complex organization, serving internal stakeholders and community members across Retail, Commercial Services, Goodwill Staffing Group, GCTA Technical College, Excel Center Adult High School, Business and Community Engagement, Workforce Advancement Programs, and Development.
-The **Senior Manager, Marketing Operations** serves as Chief of Staff for the Goodwill Central Texas Marketing organization and is a key liaison between the marketing team, organizational stakeholders, and external clients.
-**Role and Responsibilities**
-**Marketing Operations and Project Management**
-- Oversees the marketing team's project portfolio, ensuring projects are appropriately prioritized, staffed, scheduled, resourced, and delivered on time and within budget. - Serves as a primary liaison between the marketing organization, internal clients, and external stakeholders, facilitating communication, managing expectations, resolving issues, and removing project blockers. - Develops, documents, implements, and continuously improves marketing processes, policies, and SOPs to increase efficiency, consistency, accountability, and scalability. - Leads operational onboarding for new marketing team members, coordinates ongoing training related to marketing processes, systems, tools, policies, and best practices.
-** **
-**Performance, Planning, and Accountability**
-- Monitors marketing team performance against quarterly and annual goals, providing ongoing reporting, accountability, and escalation to ensure long term objectives are achieved.- In partnership with VP Marketing and organizational stakeholders, coordinates annual and quarterly marketing planning, goal setting, and biannual performance reviews- Manages marketing budgets and financial operations, including budget tracking, forecasting, invoice approvals, purchasing, and reconciliation; partners with Finance and Accounting to monitor spending, ensure compliance, and identify variances.
-** **
-**Systems, Documentation, & Administration**
-- Owns the day-to-day operational infrastructure of the marketing organization, including documentation, records management, scheduling, contract administration, purchasing, and other administrative processes.- Owns the Marketing Team’s EOS (Enterprise Operating System) implementation
-**Vendor and Production Management**
-- Manages relationships with marketing vendors, agencies, partners, creators, and other external parties; directs inquiries, oversees vendor contract negotiations, deliverables, and timelines- Coordinates production and delivery of printed and digital marketing materials and assets, ensuring quality, accuracy, timely delivery, and brand compliance.- Coordinates marketing graphics, signage, and installation projects for retail locations, working with internal teams and external vendors to ensure timely and accurate execution.
-**Other Duties**
-- Provides operational and logistical support for organizational and marketing events, including vendor and venue coordination, materials, staffing, timelines, and on-site execution as needed.- Other duties as assigned.
-**Supervisory Responsibility**
-This role does not have direct reports but is responsible for assigning, coordinating, and prioritizing work across the full marketing team and providing functional leadership to team members.
-** **
-**Required Skills & Qualifications **
-This role requires a confident and capable project manager and cross-functional leader who is comfortable triaging complex workflows, coordinating cross-functional teams, interfacing with a variety of stakeholders, and making confident, sound decisions in a fast-paced environment.
-- Bachelor’s degree required- 5-8+ years of project management and team leadership experience in a marketing or communications setting, either agency or in-house.- Experience with workflow management and project management platforms required- Experience with Microsoft Office required- Experience managing budgets, vendor contracts, invoices, and financial reporting required- Experience with Hubspot strongly preferred- Experience with a large, multi-brand organization strongly preferred- Familiarity with AI tools, Adobe Creative Cloud, and other mar tech stack tools strongly preferred- Demonstrated ability to lead process improvements and organizational change- Exceptional interpersonal, written, verbal, and presentation skills, with the ability to communicate effectively with audiences at all levels of the organization- Demonstrated ability to build and maintain strong relationships with internal clients, external partners, and cross-functional stakeholders while providing a high level of service- Exceptional judgment, professionalism, adaptability, and problem-solving skills.- Exceptional organizational and time-management skills, with the ability to prioritize competing demands, manage multiple projects simultaneously, and maintain a high level of accuracy in a fast-paced environment.- Initiative to independently identify issues and develop effective solutions.
-**Physical Requirements**
-- Prolonged periods of sitting at a desk and working on a computer.- Must be able to lift to 15 pounds at times.- While performing the duties of this job, the employee is frequently required to walk; balance; stoop, kneel, crouch, and talk or hear.- The ability to cope with and tolerate moderate levels of stress is also a necessity. Specific vision abilities required by this job include close vision, distance vision, depth perception and ability to adjust focus.
-** **
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-#IND2
-
 ### Career Case Manager
 
 - **Location:**  Austin, TX, US
@@ -1692,6 +1518,93 @@ Employment is contingent upon the successful completion of a pre-employment back
 ---
 
 ## Other Positions
+
+### Donations Processor
+
+- **Location:** Airport Store, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $14.00 - $15.00
+- **Posted:** Dec 04, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591008)**
+
+#### Job Description
+
+This position is responsible for receiving donated goods while providing excellent customer service to Goodwill donors. Responsible for sorting donated goods and delivering them to the merchandise pricing and selecting staff to meet daily production standards and goals. Promotes and adheres to Goodwill Central Texas mission and values.
+** **
+**Store Operations**
+- Follows policies and procedures and executes directives in a timely manner.- Quickly and efficiently moves donors through the donation process and asks for assistance when necessary.- Maintains work station in a clean, organized and safe conditions.- Handles donations/products in accordance with donation guidelines.- Provides material handling assistance, as available, to support the merchandise pricing and selection team.- Follows processing guidelines. Accurately receives and sorts donations and purchased goods.- Consistently meets or exceeds production goals
+** **
+**Customer Service**
+- Creates a high level of customer service throughout the store ensuring customers experience a welcoming atmosphere.- Ensures donors follow our unloading donation process while providing excellent customer service.- Provides excellent customer service by greeting, assisting and thanking customers while meeting customer’s needs in a timely manner.- Maintains a favorable working relationship with other employees to foster and promote a cooperative and inclusive working climate.- Provides excellent customer service by greeting, assisting and thanking customers while meeting customer’s needs in a timely manner.- Ensures customer concerns and complaints are handled to the customers satisfaction.- Projects a favorable image of Goodwill Central Texas at all times.
+** **
+**Safety & Risk**
+- Follows and adheres to loss prevention and safety procedures and initiatives.- Uses and maintains personal protective equipment (PPE).- Participates in weekly safety huddles, monthly safety meetings, and drills.- Works to reduce worker’s compensation incidents and customer accidents.- Uses proper lifting techniques.- Uses power equipment responsibly and with appropriate certification.- Identifies recall products and properly removes them from processing.
+** **
+**Services & Programs**
+- Provide a work environment to train and develop participants in achieving their goals.- Executes job duties in a manner that promotes employment and a quality participant experience; assists in the training and development of participants.- Works respectfully and effectively across cultures.- Understands and actively supports the organization’s diversity and inclusion efforts.- Acts as a good role model.
+** **
+**Other Duties**
+- Responsible for being familiar with Goodwill Central Texas Team Member Handbook and organizational policies, as well as where to find the most up-to-date versions on the intranet- Other duties as assigned
+** **
+**Knowledge & Skills**
+- Ability to read, write and speak English sufficiently to communicate effectively with supervisors, employees and customers- Ability to work independently and coordinate multiple projects simultaneously- Excellent organizational skills; the ability to prioritize- Excellent decision-making skills- Strong attention to details- Ability and desire to provide excellent customer service- Ability to interact with a diverse population in a human services setting- High level of initiative and self-motivation- Perseverance and commitment to getting the job done
+** **
+**Prior Years Experience**
+- 0-3 years of relevant experience- High school diploma or equivalent preferred
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Retail Team Lead
+
+- **Location:** Leander Store, Leander, TX, US
+- **Type:** Full Time
+- **Salary:** $17.00 - $19.00
+- **Posted:** Dec 04, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591002)**
+
+#### Job Description
+
+The Retail Team Lead will assist management in the operation of the Goodwill retail store. This includes customer service, recordkeeping, cash management, facility operation, communications, merchandising, production, and inventory control. They will have a primary team they are responsible to work with when not assisting management with store operations (the retail sales floor team, or the back-room production team) as assigned by the Retail General Manager.
+**Role and Responsibilities**
+- Assist the store management team with the overall operation of the retail store when scheduled or assigned. - Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.- Coach and train associates on their assigned team (sales floor or production) as a subject matter expert. 
+**Supervisory Responsibility**
+This position is responsible for coaching and training the AI Merchandise Pricer, Merchandise Processor, and Sales Associate positions on their assigned team.  This position does not have any direct reports.  
+**Required Skills & Qualifications **
+- At least 1 year of supervisory, leading a team, or equivalent experience.- Work a flexible schedule in support of the store opening, production and closing operations.- Ability to effectively communicate in English with customers and GCT associates.- Keyholder responsibilities for open/closing securing the store as scheduled. 
+**Physical Requirements**
+- Ability to sit or stand for eight hours.- Ability to bend and twist.- Ability to lift and carry 30 pounds with or without a reasonable accommodation.- Moderate noise (i.e., business office with computers, phone, and printers, light traffic).- Must be big joe certified to load and unload trailers- While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.- Specific vision abilities required by this job include close vision requirements due to computer work.- Regular, predictable attendance is required as business demands dictate.
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+#IND2
+
+### Retail Team Lead
+
+- **Location:** Terra Vista Store, Round Rock, TX, US
+- **Type:** Full Time
+- **Salary:** $17.00 - $19.00
+- **Posted:** Dec 04, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591001)**
+
+#### Job Description
+
+The Retail Team Lead will assist management in the operation of the Goodwill retail store. This includes customer service, recordkeeping, cash management, facility operation, communications, merchandising, production, and inventory control. They will have a primary team they are responsible to work with when not assisting management with store operations (the retail sales floor team, or the back-room production team) as assigned by the Retail General Manager.
+**Role and Responsibilities**
+- Assist the store management team with the overall operation of the retail store when scheduled or assigned. - Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.- Coach and train associates on their assigned team (sales floor or production) as a subject matter expert. 
+**Supervisory Responsibility**
+This position is responsible for coaching and training the AI Merchandise Pricer, Merchandise Processor, and Sales Associate positions on their assigned team.  This position does not have any direct reports.  
+**Required Skills & Qualifications **
+- At least 1 year of supervisory, leading a team, or equivalent experience.- Work a flexible schedule in support of the store opening, production and closing operations.- Ability to effectively communicate in English with customers and GCT associates.- Keyholder responsibilities for open/closing securing the store as scheduled. 
+**Physical Requirements**
+- Ability to sit or stand for eight hours.- Ability to bend and twist.- Ability to lift and carry 30 pounds with or without a reasonable accommodation.- Moderate noise (i.e., business office with computers, phone, and printers, light traffic).- Must be big joe certified to load and unload trailers- While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.- Specific vision abilities required by this job include close vision requirements due to computer work.- Regular, predictable attendance is required as business demands dictate.
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+#IND2
 
 ### Senior Benefits Administrator
 
@@ -3367,32 +3280,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
-### Retail Team Lead
-
-- **Location:** Terra Vista Store, Round Rock, TX, US
-- **Type:** Full Time
-- **Salary:** $17.00 - $19.00
-- **Posted:** Oct 28, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=589376)**
-
-#### Job Description
-
-**                                                                                                   New Hire Bonus**
-Earn up to $350 in new hire bonuses! $250 after 60 days of employment + $100 after 90 days
-The Retail Team Lead will assist management in the operation of the Goodwill retail store. This includes customer service, recordkeeping, cash management, facility operation, communications, merchandising, production, and inventory control. They will have a primary team they are responsible to work with when not assisting management with store operations (the retail sales floor team, or the back-room production team) as assigned by the Retail General Manager.
-**Role and Responsibilities**
-- Assist the store management team with the overall operation of the retail store when scheduled or assigned. - Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.- Coach and train associates on their assigned team (sales floor or production) as a subject matter expert. 
-**Supervisory Responsibility**
-This position is responsible for coaching and training the AI Merchandise Pricer, Merchandise Processor, and Sales Associate positions on their assigned team.  This position does not have any direct reports.  
-**Required Skills & Qualifications **
-- At least 1 year of supervisory, leading a team, or equivalent experience.- Work a flexible schedule in support of the store opening, production and closing operations.- Ability to effectively communicate in English with customers and GCT associates.- Keyholder responsibilities for open/closing securing the store as scheduled. 
-**Physical Requirements**
-- Ability to sit or stand for eight hours.- Ability to bend and twist.- Ability to lift and carry 30 pounds with or without a reasonable accommodation.- Moderate noise (i.e., business office with computers, phone, and printers, light traffic).- Must be big joe certified to load and unload trailers- While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.- Specific vision abilities required by this job include close vision requirements due to computer work.- Regular, predictable attendance is required as business demands dictate.
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-
 ### Donations Processor
 
 - **Location:** Robinson Ranch Store, Round Rock, TX, US
@@ -4595,6 +4482,51 @@ Employment is contingent upon the successful completion of a pre-employment back
 ---
 
 ## eCommerce
+
+### E-Commerce Team Member
+
+- **Location:** Ecommerce, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $0.00 - $15.00
+- **Posted:** Dec 03, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590990)**
+
+#### Job Description
+
+**Summary of Position**
+The E-commerce Team Member works in a fast-paced environment performing a variety of critical operational and online tasks. Including but not limited to reviewing donations for authenticity and value, online research, tracking and processing of donations, creating accurate online item listings to advertise and sell high value donations, packaging and shipping of sold merchandise and providing excellent customer service at all times.
+**Job Description**
+**Role and Responsibilities**
+- Moves material within the E-commerce warehouse or office as needed using rolling carts, dollies or pallet jacks as needed.- Sorts and processes a wide variety of merchandise accordingly to department standards.- Tracks, labels, and records all processed merchandise using online tracking system.- Sorts jewelry and separates into precious metals, designer brands, costume jewelry, scrap jewelry or bulk lots according to department standards.- Tests precious metals and gemstones using assigned equipment accordingly to safety guidelines.- Photographs each item to visibly identify all critical details about each item to potential bidders/customers.- Writes clear and concise item listings that communicates all critical details about an item to potential bidders/customers.- Accurately uses grammar, spelling and punctuation in item listings.- Pulls sold orders from inventory shelves and stages in the correct area for packing or pick up.- Conducts inventory purges as needed.- Packages and ships each item in the most cost-effective manner to the correct customer.- Meets hourly and daily production goals of any assigned task.- Other duties as assigned.
+**Supervisory Responsibility**
+This position does not have supervisory responsibilities.
+**Required Skills & Qualifications**
+- Prior experience working in a warehouse environment preferred.- Basic computer skills.- Must be able to multi-task to meet daily production quotas.
+** Physical Requirements**
+- Ability to work in a non-climate-controlled environment.- Must be able to lift and carry up to 50 pounds at times.- Must be able to stand, bend and twist for eight hours.- While performing the duties of this job, the employee is frequently exposed to airborne particles.
+All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
+
+### eCommerce Lister
+
+- **Location:** Ecommerce, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $14.00 - $15.00
+- **Posted:** Dec 03, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590632)**
+
+#### Job Description
+
+**Summary of Position**
+The E-commerce Lister creates listings for products sold online to meet department standards and daily production and revenue goals. 
+**Role and Responsibilities**
+- Inspect each item to determine key details and flaws.- Photographs each item to visibly communicate all details about each item to potential bidders/customers.- Writes clear and concise item listings that communicates all critical details about an item to potential bidders/customers.- Researching products prior to listing as needed.- Accurately uses grammar, spelling and punctuation in item listings.- Assigns each product to relevant inventory location.- Meets department production goals for listing items.- Develops personal product base of knowledge to reduce need for detailed research.- Performs research as needed to provide accurate and robust product descriptions.- Adhere to the established standard of quality for item descriptions and item photographs.- Responds promptly to customer service requests as needed.- Cross-trains as necessary in other functions of store operations and assists as needed in other areas of the store.- Works schedule set by supervisor in support of department, including work on weekends and holidays as needed.- Provides exceptional customer service to all our donors and customers.- Maintains a professional demeanor at all times.- Maintains a clean, safe and organized work environment, including production area.- Maintains a professional appearance adhering to established dress code.- Complies with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Other duties as assigned.
+**Supervisory Responsibility**
+This position does not have supervisory responsibilities
+**Required Skills & Qualifications**
+- Prior experience working in a warehouse environment preferred.- Must be able to multi-task to meet daily production quotas.- Typing speed of 35 WPM or higher.- Must be able to read, write, understand and follow directions in English.- Ability to develop personal product knowledge base.- Prior eCommerce or online selling experience preferred.- Previous thrift industry experience preferred.- Prior experience with online research for identifying collectibles preferred.- Prior digital photography experience preferred.- Highly skilled with Windows PC and operating system.
+**Physical Requirements**
+- Ability to work in a non-climate-controlled environment.- Must be able to lift and carry up to 50 pounds at times.- Must be able to stand, bend and twist for eight hours.- While performing the duties of this job, the employee is frequently exposed to airborne particles.
+All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
 
 ### eCommerce Shipping Specialist
 
