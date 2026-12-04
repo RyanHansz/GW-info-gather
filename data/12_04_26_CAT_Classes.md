@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 04, 2026 at 05:30 AM
+**Generated:** December 04, 2026 at 03:17 PM
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
-| GRC (South Austin) | 11 | 51 | 97 |
-| GCC (North Austin) | 12 | 132 | 258 |
-| **TOTAL** | **23** | **183** | **355** |
+| GRC (South Austin) | 11 | 51 | 96 |
+| GCC (North Austin) | 12 | 123 | 250 |
+| **TOTAL** | **23** | **174** | **346** |
 
 ---
 
@@ -213,18 +213,18 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 8 total spots across 8 sessions
+> **✅ Spaces available!** 7 total spots across 7 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-job-preparation-11/
 
-**Total Sessions:** 11 | **Available Spaces:** 8
+**Total Sessions:** 11 | **Available Spaces:** 7
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
 | ~~12/03/2026~~ | ~~3:00PM-4:00PM~~ | Cindy | ~~0~~ | Past |
 | ~~12/04/2026~~ | ~~9:00AM-10:00AM~~ | Cindy | ~~0~~ | Past |
 | 12/07/2026 | 1:00PM-2:00PM | Cindy | 0 | **Full** |
-| 12/14/2026 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
+| 12/14/2026 | 1:00PM-2:00PM | Cindy | 0 | **Full** |
 | 12/15/2026 | 11:00AM-12:00PM | Cindy | 1 | **Available** |
 | 12/17/2026 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
 | 12/21/2026 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
@@ -351,15 +351,15 @@
 
 **Duration:** 3 hours/day (week-long) | **Requirements:** Completed Indeed Lab and signed checklist required.
 
-> **✅ Spaces available!** 6 total spots across 1 sessions
+> **✅ Spaces available!** 5 total spots across 1 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-career-advancement-essentials/
 
-**Total Sessions:** 1 | **Available Spaces:** 6
+**Total Sessions:** 1 | **Available Spaces:** 5
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| December 14 - 18 | 9:00am-12:00pm | Alex | 6 | **Available** |
+| December 14 - 18 | 9:00am-12:00pm | Alex | 5 | **Available** |
 
 ---
 
@@ -425,13 +425,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-digital-skills-11/
 
-**Total Sessions:** 16 | **Available Spaces:** 7
+**Total Sessions:** 13 | **Available Spaces:** 7
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/02/2026~~ | ~~1:30pm-2:30pm~~ | Alex | ~~0~~ | Past |
-| ~~12/02/2026~~ | ~~03:00PM-04:00PM~~ | Adryan | ~~0~~ | Past |
-| ~~12/03/2026~~ | ~~2:00pm-3:00pm~~ | Alex | ~~0~~ | Past |
 | ~~12/04/2026~~ | ~~2:00pm-3:00pm~~ | Alex | ~~0~~ | Past |
 | 12/07/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/08/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
@@ -503,11 +500,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-indeed-lab/
 
-**Total Sessions:** 5 | **Available Spaces:** 8
+**Total Sessions:** 4 | **Available Spaces:** 8
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/02/2026~~ | ~~9:00am-11:00am~~ | Alex | ~~0~~ | Past |
 | 12/08/2026 | 9:00am-11:00am | Alex | 0 | **Full** |
 | 12/10/2026 | 1:30pm-3:30pm | Alex | 0 | **Full** |
 | 12/14/2026 | 1:00pm-3:00pm | Alex | 4 | **Available** |
@@ -523,17 +519,16 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 23 total spots across 7 sessions
+> **✅ Spaces available!** 17 total spots across 5 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-interview-preparation-and-practice/
 
-**Total Sessions:** 7 | **Available Spaces:** 23
+**Total Sessions:** 6 | **Available Spaces:** 17
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/02/2026~~ | ~~1:00pm-3:00pm~~ | Doug | ~~2~~ | Past |
 | 12/07/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
-| 12/08/2026 | 1:00pm-3:00pm | Alex | 4 | **Available** |
+| 12/08/2026 | 1:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/14/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 | 12/16/2026 | 2:00pm-4:00pm | Alex | 4 | **Available** |
 | 12/18/2026 | 1:00pm-3:00pm | Alex | 4 | **Available** |
@@ -549,18 +544,14 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 5 total spots across 5 sessions
+> **✅ Spaces available!** 4 total spots across 4 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 21 | **Available Spaces:** 5
+**Total Sessions:** 17 | **Available Spaces:** 4
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/02/2026~~ | ~~11:30am-12:30pm~~ | Alex | ~~0~~ | Past |
-| ~~12/02/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
-| ~~12/03/2026~~ | ~~1:00pm-2:00pm~~ | Alex | ~~0~~ | Past |
-| ~~12/03/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | ~~12/04/2026~~ | ~~1:00pm-2:00pm~~ | Alex | ~~0~~ | Past |
 | ~~12/04/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | 12/07/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
@@ -568,7 +559,7 @@
 | 12/09/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/09/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/10/2026 | 9:00am-10:00am | Alex | 0 | **Full** |
-| 12/17/2026 | 3:00pm-4:00pm | Alex | 1 | **Available** |
+| 12/17/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/18/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/21/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/21/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |

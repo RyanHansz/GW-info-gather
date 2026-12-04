@@ -1,6 +1,6 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 04, 2026 at 05:29 AM
+**Last Updated:** December 04, 2026 at 03:16 PM
 
 **Total Positions:** 135
 
@@ -9,10 +9,10 @@
 ## Quick Navigation
 
 - [Child Development](#child-development) (1)
-- [Custodial Services](#custodial-services) (7)
+- [Custodial Services](#custodial-services) (8)
 - [Education & Training](#education-training) (10)
-- [Management & Leadership](#management-leadership) (21)
-- [Other Positions](#other-positions) (79)
+- [Management & Leadership](#management-leadership) (19)
+- [Other Positions](#other-positions) (80)
 - [Sales](#sales) (1)
 - [Warehouse & Transportation](#warehouse-transportation) (13)
 - [eCommerce](#ecommerce) (3)
@@ -99,6 +99,64 @@ Goodwill Excel Center is a public school and pre-employment background check and
 ---
 
 ## Custodial Services
+
+### Custodian
+
+- **Location:**  Austin, TX, US
+- **Type:** Part Time
+- **Salary:** $0.00 - $16.00
+- **Posted:** Dec 05, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591106)**
+
+#### Job Description
+
+As a Mobile Custodian, you will be an essential part of our team that travels to various retail stores throughout the week to provide top-notch cleaning services. This role requires a strong work ethic, attention to detail, and a commitment to teamwork.
+**Role and Responsibilities**
+- Perform a variety of cleaning tasks, including sweeping, mopping, vacuuming, dusting, and sanitizing all areas of retail stores. - Clean and disinfect restrooms, breakroom, and other common areas. - Empty trash and recycling receptacles. - Ensure that all surfaces are clean and free of debris. - Clean windows, mirrors, and glass surfaces.- Ensure proper handling and disposal of cleaning chemicals.- Work effectively as part of a team to complete cleaning tasks efficiently. - Collaborate with team members and supervisors to ensure all areas are cleaned to the highest standards. - Communicate effectively with team members and supervisors. - Follow all safety procedures and guidelines. - Use cleaning products and equipment safely and responsibly. - Report any safety hazards to the supervisor immediately. - Be prepared to travel to different retail locations throughout the week. - Adapts to different cleaning environments and tasks as needed. - Maintain a professional appearance and demeanor at all times. - Represent the company in a positive and respectful manner.- Other duties as required.
+**Supervisory Responsibility**
+This position does not have supervisory responsibilities 
+**Required Skills & Qualifications **
+- Previous cleaning experience preferred, but not required. - Keen eye for detail and a commitment to maintaining high standards of cleanliness. - Ability to work effectively as part of a team. - Good communication skills to interact with team members and supervisors. - Must be reliable and punctual with a strong work ethic. - Clean driving record and a valid driver license are required. - Ability to travel across multiple locations.
+**Physical Requirements **
+- Ability to work in both a climate controlled and non-climate-controlled environment.- Must be able to lift and carry up to 35 pounds at times.- Ability to perform physical tasks associated with cleaning such as walking, standing, bending, lifting and carrying for duration of shift.- Ability to work with various cleaning tools and equipment.
+**What We Offer**
+- **Comprehensive Health Coverage**: We provide top-tier medical, dental, and vision insurance to ensure you and your family stay healthy and happy.- **Generous Paid Time Off**: Recharge with our generous PTO policy, which includes vacation days, personal days, and company-wide holidays.- **Paid Parental Leave:** We understand the importance of family. We offer a generous parental leave policy to support you during this significant life event.- **Professional Development Opportunities**: We believe in continuous growth! Take advantage of our access to workshops and online courses.- **Wellness Programs**: Prioritize your well-being with our wellness initiatives, including gym memberships and mental health support.- **Employee Recognition Programs**: We celebrate our team members’ achievements with recognition awards.- **Diverse and Inclusive Culture**: Join a workplace that values diversity and inclusion, with regular team-building activities and events that foster a sense of belonging.
+All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Pre-employment background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
+#IND2
+
+### IRS Overnight Custodian
+
+- **Location:**  Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $17.75 - $22.84
+- **Posted:** Dec 04, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591099)**
+
+#### Job Description
+
+**About the Role**
+Goodwill Central Texas Commercial Services provides janitorial and related contract services while creating meaningful employment opportunities through purpose-driven workforce programs.
+As an Overnight Custodian, you will help maintain a clean, safe, and welcoming environment at an IRS facility. This role requires someone who can work independently, take pride in their work, and has strong hands-on experience with floor care and carpet extraction.
+**Important Program Eligibility Requirement**
+This position is part of a federal AbilityOne Program contract. The program provides employment opportunities for individuals who meet specific eligibility requirements, including individuals with a documented medical condition. 
+During the recruiter screening process, candidates will be asked to disclose details of the medical condition relevant to AbilityOne eligibility and provide medical documentation to verify program eligibility. 
+If you do not meet the AbilityOne eligibility requirement, please explore other career opportunities with Goodwill Central Texas that are not designated AbilityOne positions. 
+**Role & Responsibilities**
+- Clean and maintain restrooms, fixtures, floors, and other assigned areas using approved products and procedures.- Sweep and mop floors daily; strip, wax, and buff floors as required.- Perform independent floor care, including operating floor machines and completing required floor-care tasks.- Vacuum carpets daily and perform carpet shampooing/extraction as required by the contract.- Spot-clean doors, walls, windows, and other surfaces.- Restock cleaning and restroom supplies as needed.- Empty trash and transport waste to designated disposal areas.- Safely mix, handle, and use cleaning chemicals according to established safety procedures.- Maintain assigned areas in accordance with contract standards and Goodwill expectations.- Maintain reliable attendance and consistently report for assigned overnight shifts.- Complete required training and follow all applicable safety, security, and facility procedures.- Represent Goodwill Central Texas professionally while working at the customer facility.
+**Required Qualifications**
+- 1–3 months of custodial experience or completion of an approved custodial training program.- Strong, hands-on experience with floor care and the ability to perform floor-care duties independently.- Ability to operate or learn to operate buffers, floor machines, and carpet extractors.- Ability to lift up to 50 pounds and regularly push, pull, bend, reach, and move throughout the facility during the shift.- Ability to work the assigned overnight schedule with reliable and predictable attendance.- Ability to pass a contract-required background check.- Valid government-issued photo identification.- Selective Service registration or applicable exemption, if required.- AbilityOne Program eligibility based on a documented medical condition. Medical documentation will be required upon hire.
+**Preferred Qualifications**
+- High school diploma or GED.- At least one year of commercial or federal-contract custodial experience.- Previous experience operating buffers, floor machines, and carpet extractors.- Experience working independently while maintaining established cleaning and quality standards.
+**Compensation & Benefits**
+Goodwill Central Texas offers a competitive hourly wage based on experience, along with a Health & Wellness Benefit.
+Eligible employees may also have access to:
+- 403(b) retirement plan with employer match- Medical, dental, and vision insurance- Company-paid life insurance- Paid time off and personal days- Six weeks of paid parental leave- Tuition support- Free mental health counseling- Employee discounts
+**Equal Employment Opportunity**
+Goodwill Central Texas is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive workplace where all employees are respected and valued. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability, protected veteran status, gender identity, sexual orientation, or any other status protected by applicable law.
+**Background Check**
+Employment is contingent upon the successful completion of a pre-employment background check, which may include verification of employment history, education, criminal history, and other information relevant to the position.
+#IND2
+9:00pm-5:30am
 
 ### Daytime Custodian — IRS Site, Blue Solutions
 
@@ -335,40 +393,6 @@ All qualified applicants will receive consideration for employment without regar
 - High School Diploma/GED.- One year of previous custodial experience in a federal contract or commercial cleaning site.- Ability to operate a variety of buffing machines.
 All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
 Monday-Fridays: 8:00am-2:00pm
-
-### IRS Overnight Custodian
-
-- **Location:**  Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $17.75 - $22.84
-- **Posted:** Sep 01, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=586504)**
-
-#### Job Description
-
-**About the Role**
-Goodwill Central Texas Commercial Services provides janitorial and related contract services while creating meaningful employment opportunities through purpose-driven workforce programs.
-As an Overnight Custodian, you will help maintain a clean, safe, and welcoming environment at an IRS facility. This role requires someone who can work independently, take pride in their work, and has strong hands-on experience with floor care and carpet extraction.
-**Important Program Eligibility Requirement**
-This position is part of a federal AbilityOne Program contract. The program provides employment opportunities for individuals who meet specific eligibility requirements, including individuals with a documented medical condition. 
-During the recruiter screening process, candidates will be asked to disclose details of the medical condition relevant to AbilityOne eligibility and provide medical documentation to verify program eligibility. 
-If you do not meet the AbilityOne eligibility requirement, please explore other career opportunities with Goodwill Central Texas that are not designated AbilityOne positions. 
-**Role & Responsibilities**
-- Clean and maintain restrooms, fixtures, floors, and other assigned areas using approved products and procedures.- Sweep and mop floors daily; strip, wax, and buff floors as required.- Perform independent floor care, including operating floor machines and completing required floor-care tasks.- Vacuum carpets daily and perform carpet shampooing/extraction as required by the contract.- Spot-clean doors, walls, windows, and other surfaces.- Restock cleaning and restroom supplies as needed.- Empty trash and transport waste to designated disposal areas.- Safely mix, handle, and use cleaning chemicals according to established safety procedures.- Maintain assigned areas in accordance with contract standards and Goodwill expectations.- Maintain reliable attendance and consistently report for assigned overnight shifts.- Complete required training and follow all applicable safety, security, and facility procedures.- Represent Goodwill Central Texas professionally while working at the customer facility.
-**Required Qualifications**
-- 1–3 months of custodial experience or completion of an approved custodial training program.- Strong, hands-on experience with floor care and the ability to perform floor-care duties independently.- Ability to operate or learn to operate buffers, floor machines, and carpet extractors.- Ability to lift up to 50 pounds and regularly push, pull, bend, reach, and move throughout the facility during the shift.- Ability to work the assigned overnight schedule with reliable and predictable attendance.- Ability to pass a contract-required background check.- Valid government-issued photo identification.- Selective Service registration or applicable exemption, if required.- AbilityOne Program eligibility based on a documented medical condition. Medical documentation will be required upon hire.
-**Preferred Qualifications**
-- High school diploma or GED.- At least one year of commercial or federal-contract custodial experience.- Previous experience operating buffers, floor machines, and carpet extractors.- Experience working independently while maintaining established cleaning and quality standards.
-**Compensation & Benefits**
-Goodwill Central Texas offers a competitive hourly wage based on experience, along with a Health & Wellness Benefit.
-Eligible employees may also have access to:
-- 403(b) retirement plan with employer match- Medical, dental, and vision insurance- Company-paid life insurance- Paid time off and personal days- Six weeks of paid parental leave- Tuition support- Free mental health counseling- Employee discounts
-**Equal Employment Opportunity**
-Goodwill Central Texas is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive workplace where all employees are respected and valued. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability, protected veteran status, gender identity, sexual orientation, or any other status protected by applicable law.
-**Background Check**
-Employment is contingent upon the successful completion of a pre-employment background check, which may include verification of employment history, education, criminal history, and other information relevant to the position.
-#IND2
-9:00pm-5:30am
 
 ---
 
@@ -882,26 +906,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
-### Retail Supervisor
-
-- **Location:** Shadow Glen Store, Manor, TX, US
-- **Type:** Full Time
-- **Salary:** $17.00 - $19.00
-- **Posted:** Nov 30, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590811)**
-
-#### Job Description
-
-**Summary of Position**
-Retail Supervisors will assist management in the operation of the Goodwill retail store. This includes customer service, record keeping, cash management, facility operation, communications, merchandising, and inventory control.
-**Role and Responsibilities**
-- Assist the store manager with the overall operation of the retail store.- Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.- Supervise and train retail sales associates.- Monitor sales transactions associated with purchases and ensure proper sales procedures are followed by sales associates.
-**Supervisory Responsibility**
-- This position is responsible for supervising and training the Donation Attendant, Merchandise Processor & Sales Associate positions.- Required Skills & Qualifications - At least 1 year of supervisory experience.- Ability to perform continuous walking, stooping, standing, bending, kneeling, and climbing for prolonged periods of time (up to 7 hours per 8-hour shift.)- Ability to lift 35 pounds frequently.- Work a flexible schedule in support of the store opening, production and closing operations.- Ability to effectively communicate in English with customers and GCT associates.
-**Physical Requirements**
-- Ability to sit or stand for eight hours.- Ability to bend and twist.- Ability to lift and carry 30 pounds with or without a reasonable accommodation.- Moderate noise (i.e., business office with computers, phone, and printers, light traffic).- Ability to work in a confined area.- While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.- Specific vision abilities required by this job include close vision requirements due to computer work.- Regular, predictable attendance is required as business demands dictate
-All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate
-
 ### Senior Safety & Compliance Manager
 
 - **Location:**  Austin, TX, US
@@ -1255,26 +1259,6 @@ Apply today and help us turn donations into opportunities!
 Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-
-### Assistant Site Manager
-
-- **Location:** GRC Outlet Recyc Transp, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $55,000.00 - $65,000.00
-- **Posted:** Oct 15, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=588873)**
-
-#### Job Description
-
-Start strong and get rewarded. When you join our team, you’ll earn a $750 bonus after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
-The Assistant Site Manager supports their manager with all Post Retail Outlet and Operations in their assigned building. The Assistant Site Manager supervises all employees assigned to the Operations and Outlet team to include all day-to-day operations and administrative functions.
-**Role and Responsibilities**
-- Assists in managing all aspects of outlet, recycling, and dock operations.- Assists in managing equipment status, repairs, maintenance, and safety within Post Retail.- Recruit, select, develop, evaluate and counsel assigned employee(s). Terminate employees in accordance with Goodwill policies and in coordination with the Human Resources department.- Manage and supervise staff activities to ensure departmental goals, budgets and objectives are met.- Manage all personnel in accordance with applicable company local, state, and federal policies including ensuring compliance with all applicable OSHA requirements.- Attend meetings with other GCT departments, outside agencies, or other organizations as required.- Maintain a professional work environment and appropriate standards of safety, cleanliness and organization of both fleet and warehouse operations.- Ensures monthly revenue and expenses are in line with budget and adjust operations as necessary to meet goals.- Provide leadership, guidance, and professional development for assigned team and model expected behavior for staff. Maintain a positive relationship with management, peers, and subordinates; encourage interactions between all departments. Promote the Mission of Goodwill.- Provide excellent customer service to all Display the highest ethical standards when making decisions related to our people and business.- Other duties as assigned.
-**Supervisory Responsibility**
-This position has supervisory responsibilities over all hourly Post-Retail team members.
-**Required Skills & Qualifications **
-- Minimum 5 years’ experience in logistics, recycling, or similar field with supervisory responsibilities of 50+ employees.- Must have excellent communication skills. Bilingual preferred.- Must have excellent analytical, creative, and flexible problem-solving and decision-making skills.- Must demonstrate a maturity of practice using the 5 pillars and principles of servant leadership.- Must possess understanding of marginalization and how it impacts those Goodwill serves and employs.- Exhibit respect for diversity of thought and have experience to advance it in teams/organization.- High School Diploma or equivalent.- Must have a valid Texas Driver’s License.- Physical Requirements- Prolonged periods of sitting at a desk and working on a computer.- Must be able to lift to 50 pounds at times.- While performing the duties of this job, the employee is frequently required to walk; balance; stoop, kneel, crouch, and talk or hear. - The ability to cope with and tolerate moderate levels of stress is also a necessity. Specific vision abilities required by this job include close vision, distance vision, depth perception and ability to adjust focus.
-All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
 
 ### Retail Regional Director
 
@@ -1749,6 +1733,30 @@ This position is responsible for fast, friendly, and accurate transactions at th
 - Ability to read, write, and speak English sufficiently to communicate effectively with supervisors, employees, and customers- Ability to work independently and coordinate multiple projects simultaneously- Excellent organizational skills, ability to prioritize- Excellent decision-making skills- Strong attention to details- Ability and desire to provide excellent customer service- Ability to interact with a diverse population in a human-services setting- High level of initiative and self-motivation- Perseverance and commitment to getting the job done- Knowledge/expertise in working with persons with disadvantages and/or disabilities and barriers
 **Prior Years Experience**
 - 0-3 years of relevant experience- High school diploma or equivalent preferred
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Retail Team Lead
+
+- **Location:** Shadow Glen Store, Manor, TX, US
+- **Type:** Full Time
+- **Salary:** $17.00 - $19.00
+- **Posted:** Nov 30, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590811)**
+
+#### Job Description
+
+The Retail Team Lead will assist management in the operation of the Goodwill retail store. This includes customer service, recordkeeping, cash management, facility operation, communications, merchandising, production, and inventory control. They will have a primary team they are responsible to work with when not assisting management with store operations (the retail sales floor team, or the back-room production team) as assigned by the Retail General Manager.
+**Role and Responsibilities**
+- Assist the store management team with the overall operation of the retail store when scheduled or assigned. - Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.- Coach and train associates on their assigned team (sales floor or production) as a subject matter expert. 
+**Supervisory Responsibility**
+This position is responsible for coaching and training the AI Merchandise Pricer, Merchandise Processor, and Sales Associate positions on their assigned team.  This position does not have any direct reports.  
+**Required Skills & Qualifications **
+- At least 1 year of supervisory, leading a team, or equivalent experience.- Work a flexible schedule in support of the store opening, production and closing operations.- Ability to effectively communicate in English with customers and GCT associates.- Keyholder responsibilities for open/closing securing the store as scheduled. 
+**Physical Requirements**
+- Ability to sit or stand for eight hours.- Ability to bend and twist.- Ability to lift and carry 30 pounds with or without a reasonable accommodation.- Moderate noise (i.e., business office with computers, phone, and printers, light traffic).- Must be big joe certified to load and unload trailers- While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.- Specific vision abilities required by this job include close vision requirements due to computer work.- Regular, predictable attendance is required as business demands dictate.
 **Equal Employment Opportunity Statement:**
 Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
 **Background Check Requirement:**
@@ -3246,7 +3254,7 @@ Employment is contingent upon the successful completion of a pre-employment back
 
 ### Retail Team Lead
 
-- **Location:** Star Ranch Store, Pflugerville, TX, US
+- **Location:** Star Ranch Store
 - **Type:** Full Time
 - **Salary:** $17.00 - $19.00
 - **Posted:** Oct 28, 2026
@@ -3270,7 +3278,7 @@ Employment is contingent upon the successful completion of a pre-employment back
 
 ### Customer Service Associate
 
-- **Location:** Star Ranch Store, Pflugerville, TX, US
+- **Location:** Star Ranch Store
 - **Type:** Part Time
 - **Salary:** $14.00 - $15.00
 - **Posted:** Oct 28, 2026
@@ -3694,7 +3702,7 @@ Employment is contingent upon the successful completion of a pre-employment back
 
 ### Donations Processor
 
-- **Location:** Star Ranch Store, Pflugerville, TX, US
+- **Location:** Star Ranch Store
 - **Type:** Part Time
 - **Salary:** $14.00 - $15.00
 - **Posted:** Oct 16, 2026
