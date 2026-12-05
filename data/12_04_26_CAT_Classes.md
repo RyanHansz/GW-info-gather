@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 04, 2026 at 03:17 PM
+**Generated:** December 04, 2026 at 09:45 PM
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
-| GRC (South Austin) | 11 | 51 | 96 |
-| GCC (North Austin) | 12 | 123 | 250 |
-| **TOTAL** | **23** | **174** | **346** |
+| GRC (South Austin) | 11 | 46 | 91 |
+| GCC (North Austin) | 12 | 123 | 246 |
+| **TOTAL** | **23** | **169** | **337** |
 
 ---
 
@@ -142,16 +142,14 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 9 total spots across 9 sessions
+> **✅ Spaces available!** 8 total spots across 8 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-11-financial-empowerment-trainings/
 
-**Total Sessions:** 10 | **Available Spaces:** 9
+**Total Sessions:** 8 | **Available Spaces:** 8
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/03/2026~~ | ~~11:30AM-12:30PM~~ | Cindy | ~~1~~ | Past |
-| ~~12/04/2026~~ | ~~11:00AM-12:00PM~~ | Cindy | ~~0~~ | Past |
 | 12/07/2026 | TBD | Cindy | 1 | **Available** |
 | 12/14/2026 | TBD | Cindy | 1 | **Available** |
 | 12/17/2026 | TBD | Cindy | 1 | **Available** |
@@ -171,15 +169,14 @@
 
 **Duration:** 2 hours | **Requirements:** Access to Indeed and email account.
 
-> **✅ Spaces available!** 12 total spots across 3 sessions
+> **✅ Spaces available!** 8 total spots across 2 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-indeed-lab/
 
-**Total Sessions:** 3 | **Available Spaces:** 12
+**Total Sessions:** 2 | **Available Spaces:** 8
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/03/2026~~ | ~~TBD~~ | Cindy | ~~4~~ | Past |
 | 12/15/2026 | TBD | Cindy | 4 | **Available** |
 | 12/22/2026 | TBD | Cindy | 4 | **Available** |
 
@@ -217,12 +214,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-job-preparation-11/
 
-**Total Sessions:** 11 | **Available Spaces:** 7
+**Total Sessions:** 9 | **Available Spaces:** 7
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/03/2026~~ | ~~3:00PM-4:00PM~~ | Cindy | ~~0~~ | Past |
-| ~~12/04/2026~~ | ~~9:00AM-10:00AM~~ | Cindy | ~~0~~ | Past |
 | 12/07/2026 | 1:00PM-2:00PM | Cindy | 0 | **Full** |
 | 12/14/2026 | 1:00PM-2:00PM | Cindy | 0 | **Full** |
 | 12/15/2026 | 11:00AM-12:00PM | Cindy | 1 | **Available** |
@@ -291,11 +286,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 27 total spots across 8 sessions
+> **✅ Spaces available!** 26 total spots across 8 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/zjgi3bu0u7t757/
 
-**Total Sessions:** 10 | **Available Spaces:** 27
+**Total Sessions:** 10 | **Available Spaces:** 26
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -304,7 +299,7 @@
 | ~~12/01/2026~~ | ~~12:30PM-02:00PM~~ | TBD | ~~0~~ | Past |
 | 12/07/2026 | 12:30PM-02:00PM | Adryan | 3 | **Available** |
 | 12/14/2026 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
-| 12/15/2026 | 10:30AM-12:00PM | Adryan | 2 | **Available** |
+| 12/15/2026 | 10:30AM-12:00PM | Adryan | 1 | **Available** |
 | 12/17/2026 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
 | 12/22/2026 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
 | 12/23/2026 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
@@ -320,11 +315,11 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 29 total spots across 9 sessions
+> **✅ Spaces available!** 28 total spots across 9 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-budgeting-basics/
 
-**Total Sessions:** 12 | **Available Spaces:** 29
+**Total Sessions:** 12 | **Available Spaces:** 28
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -338,7 +333,7 @@
 | 12/08/2026 | 1:00PM-3:00PM | Doug | 3 | **Available** |
 | 12/09/2026 | 9:30AM-11:30AM | Doug | 4 | **Available** |
 | 12/10/2026 | 1:30PM-3:30PM | TBD | 0 | **Full** |
-| 12/17/2026 | 1:00PM-3:00PM | Doug | 4 | **Available** |
+| 12/17/2026 | 1:00PM-3:00PM | Doug | 3 | **Available** |
 | 12/18/2026 | 1:00PM-3:00PM | Doug | 4 | **Available** |
 
 ---
@@ -519,15 +514,15 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 17 total spots across 5 sessions
+> **✅ Spaces available!** 16 total spots across 5 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-interview-preparation-and-practice/
 
-**Total Sessions:** 6 | **Available Spaces:** 17
+**Total Sessions:** 6 | **Available Spaces:** 16
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| 12/07/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
+| 12/07/2026 | 1:00pm-3:00pm | Doug | 2 | **Available** |
 | 12/08/2026 | 1:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/14/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 | 12/16/2026 | 2:00pm-4:00pm | Alex | 4 | **Available** |
@@ -544,11 +539,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 4 total spots across 4 sessions
+> **✅ Spaces available!** 3 total spots across 3 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 17 | **Available Spaces:** 4
+**Total Sessions:** 17 | **Available Spaces:** 3
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -565,7 +560,7 @@
 | 12/21/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/22/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/22/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
-| 12/28/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
+| 12/28/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/28/2026 | 3:00pm-4:00pm | Alex | 1 | **Available** |
 | 12/29/2026 | 1:00pm-2:00pm | Alex | 1 | **Available** |
 | 12/29/2026 | 3:00pm-4:00pm | Alex | 1 | **Available** |
