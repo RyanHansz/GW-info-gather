@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T21:20:08.563975",
+  "scraped_at": "2026-12-10T04:07:57.734460",
   "source": "Goodwill Central Texas - Career Advancement Training Wufoo Forms",
   "total_classes": 22,
   "total_sessions": 154,
@@ -36,7 +36,7 @@
           "raw_text": "12/22/26, 1–3 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:18:51.239193",
+      "last_updated": "2026-12-10T04:06:42.819924",
       "total_sessions": 1,
       "available_sessions": 1
     },
@@ -71,7 +71,7 @@
           "raw_text": "December 7-10, 9:00am-Noon, Cindy\n\t\t\t\t\t\t\t\t\t -- 8 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:18:54.614279",
+      "last_updated": "2026-12-10T04:06:46.186182",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -142,7 +142,7 @@
           "raw_text": "12/28/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:18:58.008800",
+      "last_updated": "2026-12-10T04:06:49.538470",
       "total_sessions": 4,
       "available_sessions": 3
     },
@@ -201,7 +201,7 @@
           "raw_text": "06/25/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:01.337990",
+      "last_updated": "2026-12-10T04:06:52.932295",
       "total_sessions": 3,
       "available_sessions": 0
     },
@@ -344,7 +344,7 @@
           "raw_text": "12/30/2026, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:04.838928",
+      "last_updated": "2026-12-10T04:06:56.310588",
       "total_sessions": 10,
       "available_sessions": 6
     },
@@ -451,7 +451,7 @@
           "raw_text": "12/30/26, 3–4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:08.364915",
+      "last_updated": "2026-12-10T04:06:59.670355",
       "total_sessions": 7,
       "available_sessions": 5
     },
@@ -498,7 +498,7 @@
           "raw_text": "12/22/26, 9-11 AM; Cindy\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:11.849545",
+      "last_updated": "2026-12-10T04:07:03.008017",
       "total_sessions": 2,
       "available_sessions": 2
     },
@@ -533,7 +533,7 @@
           "raw_text": "12/03/26, 9–11 AM; Cindy\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:15.242927",
+      "last_updated": "2026-12-10T04:07:06.395000",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -652,7 +652,7 @@
           "raw_text": "12/30/26, 1:00–2:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:18.732604",
+      "last_updated": "2026-12-10T04:07:09.802920",
       "total_sessions": 8,
       "available_sessions": 5
     },
@@ -735,7 +735,7 @@
           "raw_text": "12/28/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:22.252503",
+      "last_updated": "2026-12-10T04:07:13.126829",
       "total_sessions": 5,
       "available_sessions": 3
     },
@@ -874,7 +874,7 @@
           "instructor": null,
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/10/26, 1:30-3:30 PM; Doug"
         },
         {
@@ -902,7 +902,7 @@
           "raw_text": "12/18/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:29.063177",
+      "last_updated": "2026-12-10T04:07:19.797269",
       "total_sessions": 12,
       "available_sessions": 2
     },
@@ -925,7 +925,7 @@
           "raw_text": "December 14 - 18, 9:00am - 12:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:32.541804",
+      "last_updated": "2026-12-10T04:07:23.156336",
       "total_sessions": 1,
       "available_sessions": 1
     },
@@ -1140,7 +1140,7 @@
           "raw_text": "12/30/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:35.998646",
+      "last_updated": "2026-12-10T04:07:26.545980",
       "total_sessions": 15,
       "available_sessions": 8
     },
@@ -1163,7 +1163,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:39.460959",
+      "last_updated": "2026-12-10T04:07:29.888380",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -1294,7 +1294,7 @@
           "raw_text": "12/30/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:42.925142",
+      "last_updated": "2026-12-10T04:07:33.263618",
       "total_sessions": 9,
       "available_sessions": 5
     },
@@ -1529,7 +1529,7 @@
           "instructor": "Doug",
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/10/26, 9:00-10:00 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
@@ -1605,7 +1605,7 @@
           "raw_text": "12/21/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:46.394008",
+      "last_updated": "2026-12-10T04:07:36.675729",
       "total_sessions": 24,
       "available_sessions": 2
     },
@@ -1624,7 +1624,7 @@
           "instructor": "Alex",
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/10/26, 1:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
@@ -1652,7 +1652,7 @@
           "raw_text": "12/17/26, 1:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:49.883849",
+      "last_updated": "2026-12-10T04:07:40.017185",
       "total_sessions": 3,
       "available_sessions": 1
     },
@@ -1723,7 +1723,7 @@
           "raw_text": "12/21/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:53.342833",
+      "last_updated": "2026-12-10T04:07:43.366735",
       "total_sessions": 4,
       "available_sessions": 4
     },
@@ -1778,7 +1778,7 @@
           "instructor": "Alex",
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/10/26, 9:00-10:00am; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
@@ -1902,7 +1902,7 @@
           "raw_text": "12/29/26, 3:00-4:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:19:56.883878",
+      "last_updated": "2026-12-10T04:07:46.754540",
       "total_sessions": 13,
       "available_sessions": 1
     },
@@ -2021,7 +2021,7 @@
           "raw_text": "12/21/26, 9:30–11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 7 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:20:00.355377",
+      "last_updated": "2026-12-10T04:07:50.163303",
       "total_sessions": 8,
       "available_sessions": 2
     },
@@ -2164,7 +2164,7 @@
           "raw_text": "12/30/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:20:03.939475",
+      "last_updated": "2026-12-10T04:07:53.490631",
       "total_sessions": 10,
       "available_sessions": 5
     },
@@ -2343,7 +2343,7 @@
           "raw_text": "12/30/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-09T21:20:07.503246",
+      "last_updated": "2026-12-10T04:07:56.697161",
       "total_sessions": 13,
       "available_sessions": 7
     }
