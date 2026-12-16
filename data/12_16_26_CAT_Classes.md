@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 16, 2026 at 04:24 AM
+**Generated:** December 16, 2026 at 03:47 PM
 
 ---
 
@@ -10,8 +10,8 @@
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
 | GRC (South Austin) | 10 | 36 | 72 |
-| GCC (North Austin) | 12 | 106 | 188 |
-| **TOTAL** | **22** | **142** | **260** |
+| GCC (North Austin) | 12 | 159 | 185 |
+| **TOTAL** | **22** | **195** | **257** |
 
 ---
 
@@ -337,11 +337,11 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 54 total spots across 15 sessions
+> **✅ Spaces available!** 53 total spots across 15 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-computer-basics/
 
-**Total Sessions:** 15 | **Available Spaces:** 54
+**Total Sessions:** 15 | **Available Spaces:** 53
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -354,7 +354,7 @@
 | ~~12/08/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~3~~ | Past |
 | ~~12/14/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~4~~ | Past |
 | ~~12/15/2026~~ | ~~09:00AM-10:00AM~~ | Adryan | ~~4~~ | Past |
-| 12/17/2026 | 10:00AM-11:00AM | Adryan | 3 | **Available** |
+| 12/17/2026 | 10:00AM-11:00AM | Adryan | 2 | **Available** |
 | 12/21/2026 | 10:00AM-11:00AM | Adryan | 4 | **Available** |
 | 12/22/2026 | 10:00AM-11:00AM | Adryan | 4 | **Available** |
 | 12/23/2026 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
@@ -391,11 +391,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-digital-skills-11/
 
-**Total Sessions:** 8 | **Available Spaces:** 2
+**Total Sessions:** 29 | **Available Spaces:** 2
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/14/2026~~ | ~~03:00PM-04:00PM~~ | Adryan | ~~0~~ | Past |
 | 12/21/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/22/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/22/2026 | 03:00PM-04:00PM | Adryan | 0 | **Full** |
@@ -403,6 +402,28 @@
 | 12/28/2026 | 2:00pm-3:00pm | Alex | 1 | **Available** |
 | 12/29/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/30/2026 | 02:00PM-03:00PM | Adryan | 1 | **Available** |
+| 01/04/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/05/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/05/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/06/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/07/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/07/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/11/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/12/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/12/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/13/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/13/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/15/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/15/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/19/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/20/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/20/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/21/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/25/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/26/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/27/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/28/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/29/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
 
 ---
 
@@ -477,15 +498,14 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 8 total spots across 3 sessions
+> **✅ Spaces available!** 6 total spots across 2 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-interview-preparation-and-practice/
 
-**Total Sessions:** 4 | **Available Spaces:** 8
+**Total Sessions:** 3 | **Available Spaces:** 6
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/14/2026~~ | ~~1:00pm-3:00pm~~ | Doug | ~~2~~ | Past |
 | ~~12/16/2026~~ | ~~2:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | 12/18/2026 | 1:00pm-3:00pm | Alex | 3 | **Available** |
 | 12/21/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
@@ -504,7 +524,7 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 10 | **Available Spaces:** 0
+**Total Sessions:** 43 | **Available Spaces:** 0
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -518,6 +538,39 @@
 | 12/28/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/29/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/29/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/04/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/04/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/05/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/05/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/05/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/06/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/06/2027 | 3:30pm-4:30pm | Alex | 0 | **Full** |
+| 01/07/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/07/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/07/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/08/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/11/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/11/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/12/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/12/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/12/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/13/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/13/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/13/2027 | 3:30pm-4:30pm | Alex | 0 | **Full** |
+| 01/15/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/15/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/15/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/19/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/19/2027 | 3:00pm-4:00pm | Alex | 0 | **Full** |
+| 01/20/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/20/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/20/2027 | 3:30pm-4:30pm | Alex | 0 | **Full** |
+| 01/21/2027 | 9:00am-10:00am | Alex | 0 | **Full** |
+| 01/25/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/26/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/27/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/28/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
+| 01/29/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 
 ---
 
