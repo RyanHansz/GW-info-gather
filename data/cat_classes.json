@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-17T12:38:53.030797",
+  "scraped_at": "2026-12-17T19:01:28.126341",
   "source": "Goodwill Central Texas - Career Advancement Training Wufoo Forms",
-  "total_classes": 22,
-  "total_sessions": 228,
-  "available_sessions": 72,
+  "total_classes": 21,
+  "total_sessions": 250,
+  "available_sessions": 165,
   "classes": [
     {
       "class_name": "Budgeting Basics",
@@ -156,7 +156,7 @@
           "raw_text": "01/27/27, 2-4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:44.153901",
+      "last_updated": "2026-12-17T19:00:12.557947",
       "total_sessions": 11,
       "available_sessions": 11
     },
@@ -191,7 +191,7 @@
           "raw_text": "January 11-15, 9:00am-Noon, Cindy\n\t\t\t\t\t\t\t\t\t -- 10 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:47.186454",
+      "last_updated": "2026-12-17T19:00:16.061349",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -212,30 +212,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/09/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-16",
-          "date_display": "12/16/2026",
-          "time_start": "09:30",
-          "time_end": "10:30",
-          "time_display": "09:30AM-10:30AM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/16/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         },
         {
           "date": "2026-12-18",
@@ -260,11 +236,83 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/28/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-06",
+          "date_display": "01/06/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/06/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-13",
+          "date_display": "01/13/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/13/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-20",
+          "date_display": "01/20/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/20/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-28",
+          "date_display": "01/28/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/28/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:50.336821",
-      "total_sessions": 4,
-      "available_sessions": 2
+      "last_updated": "2026-12-17T19:00:19.507170",
+      "total_sessions": 8,
+      "available_sessions": 8
     },
     {
       "class_name": "Credit Basics",
@@ -321,7 +369,7 @@
           "raw_text": "06/25/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:53.357265",
+      "last_updated": "2026-12-17T19:00:22.836850",
       "total_sessions": 3,
       "available_sessions": 0
     },
@@ -416,6 +464,18 @@
           "raw_text": "01/04/27, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-06",
           "date_display": "01/06/2027",
           "time_start": "14:00",
@@ -440,6 +500,18 @@
           "raw_text": "01/08/27, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/11/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-12",
           "date_display": "01/12/2027",
           "time_start": "14:00",
@@ -450,6 +522,18 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "01/12/27, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-13",
+          "date_display": "01/13/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/13/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
           "date": "2027-01-19",
@@ -474,11 +558,35 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "01/25/27, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-28",
+          "date_display": "01/28/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/28/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:56.493164",
-      "total_sessions": 11,
-      "available_sessions": 10
+      "last_updated": "2026-12-17T19:00:26.326156",
+      "total_sessions": 16,
+      "available_sessions": 15
     },
     {
       "class_name": "Financial Empowerment Training",
@@ -703,7 +811,7 @@
           "raw_text": "01/25/27, 3–4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:37:59.603214",
+      "last_updated": "2026-12-17T19:00:29.808263",
       "total_sessions": 17,
       "available_sessions": 16
     },
@@ -738,7 +846,7 @@
           "raw_text": "12/22/26, 9-11 AM; Cindy\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:02.596574",
+      "last_updated": "2026-12-17T19:00:33.102274",
       "total_sessions": 1,
       "available_sessions": 1
     },
@@ -761,7 +869,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:05.884073",
+      "last_updated": "2026-12-17T19:00:36.544821",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -976,7 +1084,7 @@
           "raw_text": "01/27/27, 1:00–2:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:08.988095",
+      "last_updated": "2026-12-17T19:00:40.036395",
       "total_sessions": 16,
       "available_sessions": 12
     },
@@ -997,42 +1105,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-24",
-          "date_display": "11/24/2026",
-          "time_start": "14:30",
-          "time_end": "15:30",
-          "time_display": "02:30PM-03:30PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/24/2026, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/09/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-16",
-          "date_display": "12/16/2026",
-          "time_start": "11:00",
-          "time_end": "12:00",
-          "time_display": "11:00AM-12:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/16/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         },
         {
           "date": "2026-12-18",
@@ -1057,11 +1129,47 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/28/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/11/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:12.013324",
+      "last_updated": "2026-12-17T19:00:43.176363",
       "total_sessions": 5,
-      "available_sessions": 2
+      "available_sessions": 5
     },
     {
       "class_name": "Budgeting Basics",
@@ -1082,153 +1190,189 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
-          "date": "2026-11-19",
-          "date_display": "11/19/2026",
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
           "time_start": "13:00",
           "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/19/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-20",
-          "date_display": "11/20/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 2,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/20/26, 9:30-11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
-        },
-        {
-          "date": "2026-11-20",
-          "date_display": "11/20/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/20/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-30",
-          "date_display": "11/30/2026",
-          "time_start": "14:00",
-          "time_end": "16:00",
-          "time_display": "2:00PM-4:00PM",
+          "time_display": "1:00pm-3:00pm",
           "instructor": "Doug",
           "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/30/26, 2:00-4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-01",
-          "date_display": "12/01/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 1,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/01/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
-        },
-        {
-          "date": "2026-12-02",
-          "date_display": "12/02/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/02/26, 9:30-11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-07",
-          "date_display": "12/07/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/07/26, 9:30-11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 2,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/08/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/09/26, 9:30-11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-10",
-          "date_display": "12/10/2026",
-          "time_start": "13:30",
-          "time_end": "15:30",
-          "time_display": "1:30PM-3:30PM",
-          "instructor": null,
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/10/26, 1:30-3:30 PM; Doug"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/17/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-18",
-          "date_display": "12/18/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 2,
           "is_full": false,
           "is_past": false,
-          "raw_text": "12/18/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
+          "raw_text": "01/04/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-05",
+          "date_display": "01/05/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/05/27, 9:30 - 11:30am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-06",
+          "date_display": "01/06/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/06/27, 9:30 - 11:30am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-07",
+          "date_display": "01/07/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/07/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/11/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-12",
+          "date_display": "01/12/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/12/27, 9:30 - 11:30am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-19",
+          "date_display": "01/19/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/19/27, 9:30 - 11:30am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-20",
+          "date_display": "01/20/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/20/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-22",
+          "date_display": "01/22/2027",
+          "time_start": "09:00",
+          "time_end": "11:00",
+          "time_display": "9:00am-11:00am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/22/27, 9:00 - 11:00 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-25",
+          "date_display": "01/25/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/25/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-26",
+          "date_display": "01/26/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/26/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-28",
+          "date_display": "01/28/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/28/27, 9:30-11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/27, 9:30-11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:18.147363",
-      "total_sessions": 12,
-      "available_sessions": 1
+      "last_updated": "2026-12-17T19:00:49.757644",
+      "total_sessions": 15,
+      "available_sessions": 15
     },
     {
       "class_name": "Career Advancement Essentials",
@@ -1249,7 +1393,7 @@
           "raw_text": "December 14 - 18, 9:00am - 12:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:21.203781",
+      "last_updated": "2026-12-17T19:00:53.052361",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -1270,138 +1414,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-23",
-          "date_display": "11/23/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/23/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-11-25",
-          "date_display": "11/25/2026",
-          "time_start": "09:00",
-          "time_end": "10:00",
-          "time_display": "09:00AM-10:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/25/2026, 09:00-10:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": null,
-          "date_display": "-- 4 remaining",
-          "time_start": null,
-          "time_end": null,
-          "time_display": null,
-          "instructor": null,
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": false,
-          "raw_text": "-- 4 remaining"
-        },
-        {
-          "date": "2026-12-02",
-          "date_display": "12/02/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/02/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-03",
-          "date_display": "12/03/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/03/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-04",
-          "date_display": "12/04/2026",
-          "time_start": "14:30",
-          "time_end": "15:30",
-          "time_display": "2:30PM-3:30PM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/04/2026, 2:30-3:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-07",
-          "date_display": "12/07/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/07/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/08/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-14",
-          "date_display": "12/14/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/14/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-15",
-          "date_display": "12/15/2026",
-          "time_start": "09:00",
-          "time_end": "10:00",
-          "time_display": "09:00AM-10:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/15/2026, 09:00-10:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "10:00",
-          "time_end": "11:00",
-          "time_display": "10:00AM-11:00AM",
-          "instructor": "Adryan",
-          "spots_remaining": 2,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/17/2026, 10:00-11:00 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
         },
         {
           "date": "2026-12-21",
@@ -1462,11 +1474,71 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/30/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-05",
+          "date_display": "01/05/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/05/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-12",
+          "date_display": "01/12/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/12/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-19",
+          "date_display": "01/19/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/19/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-22",
+          "date_display": "01/22/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/22/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-25",
+          "date_display": "01/25/2027",
+          "time_start": "09:30",
+          "time_end": "10:30",
+          "time_display": "09:30AM-10:30AM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/25/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:24.333321",
-      "total_sessions": 15,
-      "available_sessions": 5
+      "last_updated": "2026-12-17T19:00:56.497984",
+      "total_sessions": 10,
+      "available_sessions": 10
     },
     {
       "class_name": "Credit Basics",
@@ -1487,7 +1559,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:27.490958",
+      "last_updated": "2026-12-17T19:00:59.839190",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -1630,6 +1702,18 @@
           "raw_text": "01/05/27, 2:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
+          "date": "2027-01-05",
+          "date_display": "01/05/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/05/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-06",
           "date_display": "01/06/2027",
           "time_start": "14:00",
@@ -1664,6 +1748,18 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "01/07/27, 2:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+        },
+        {
+          "date": "2027-01-07",
+          "date_display": "01/07/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/07/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
           "date": "2027-01-11",
@@ -1726,6 +1822,18 @@
           "raw_text": "01/13/27, 2:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
+          "date": "2027-01-14",
+          "date_display": "01/14/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/14/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-15",
           "date_display": "01/15/2027",
           "time_start": "10:30",
@@ -1748,6 +1856,18 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "01/15/27, 2:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+        },
+        {
+          "date": "2027-01-15",
+          "date_display": "01/15/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/15/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
           "date": "2027-01-19",
@@ -1798,6 +1918,30 @@
           "raw_text": "01/21/27, 10:30-11:30am; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-22",
+          "date_display": "01/22/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/22/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-25",
           "date_display": "01/25/2027",
           "time_start": "14:30",
@@ -1808,6 +1952,18 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "01/25/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+        },
+        {
+          "date": "2027-01-25",
+          "date_display": "01/25/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/25/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
           "date": "2027-01-26",
@@ -1822,6 +1978,18 @@
           "raw_text": "01/26/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
+          "date": "2027-01-26",
+          "date_display": "01/26/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/26/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
           "date": "2027-01-27",
           "date_display": "01/27/2027",
           "time_start": "14:30",
@@ -1832,6 +2000,18 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "01/27/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "14:30",
+          "time_end": "15:30",
+          "time_display": "02:30PM-03:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
           "date": "2027-01-28",
@@ -1858,9 +2038,9 @@
           "raw_text": "01/29/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:30.499888",
-      "total_sessions": 29,
-      "available_sessions": 1
+      "last_updated": "2026-12-17T19:01:03.348772",
+      "total_sessions": 38,
+      "available_sessions": 10
     },
     {
       "class_name": "Financial Empowerment Training",
@@ -1879,258 +2059,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-18",
-          "date_display": "11/18/2026",
-          "time_start": "15:30",
-          "time_end": "16:30",
-          "time_display": "3:30PM-4:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/18/26, 3:30-4:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-19",
-          "date_display": "11/19/2026",
-          "time_start": "11:00",
-          "time_end": "12:00",
-          "time_display": "11:00AM-12:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/19/26, 11:00 AM - 12:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-19",
-          "date_display": "11/19/2026",
-          "time_start": "15:30",
-          "time_end": "16:30",
-          "time_display": "3:30PM-4:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 1,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/19/26, 3:30-4:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
-        },
-        {
-          "date": "2026-11-20",
-          "date_display": "11/20/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/20/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-24",
-          "date_display": "11/24/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/24/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-30",
-          "date_display": "11/30/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/30/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-01",
-          "date_display": "12/01/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/01/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-01",
-          "date_display": "12/01/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/01/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-02",
-          "date_display": "12/02/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/02/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-03",
-          "date_display": "12/03/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/03/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-03",
-          "date_display": "12/03/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/03/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-07",
-          "date_display": "12/07/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/07/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-07",
-          "date_display": "12/07/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/07/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/08/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 1,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/08/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "11:30",
-          "time_end": "12:30",
-          "time_display": "11:30AM-12:30PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/09/26, 11:30 AM - 12:30 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/09/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-10",
-          "date_display": "12/10/2026",
-          "time_start": "09:00",
-          "time_end": "10:00",
-          "time_display": "9:00AM-10:00AM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/10/26, 9:00-10:00 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-14",
-          "date_display": "12/14/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/14/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-16",
-          "date_display": "12/16/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/16/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00PM-4:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/17/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
           "date": "2026-12-18",
@@ -2167,34 +2095,335 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "12/21/26, 3:00 - 4:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        }
-      ],
-      "last_updated": "2026-12-17T12:38:33.645975",
-      "total_sessions": 24,
-      "available_sessions": 0
-    },
-    {
-      "class_name": "Indeed Lab",
-      "location": "GCC",
-      "location_full": "Goodwill Community Center (North Austin)",
-      "form_url": "https://gwcareeradvancement.wufoo.com/forms/gcc-indeed-lab/",
-      "sessions": [
+        },
         {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00pm-3:00pm",
-          "instructor": "Alex",
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-05",
+          "date_display": "01/05/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/05/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-06",
+          "date_display": "01/06/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/06/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-06",
+          "date_display": "01/06/2027",
+          "time_start": "16:00",
+          "time_end": "17:00",
+          "time_display": "4:00pm-5:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/06/27, 4:00 - 5:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-07",
+          "date_display": "01/07/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/07/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-08",
+          "date_display": "01/08/2027",
+          "time_start": "09:00",
+          "time_end": "10:00",
+          "time_display": "9:00am-10:00am",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/08/27, 9:00 - 10:00 am; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/11/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": true,
-          "raw_text": "12/17/26, 1:00-3:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+          "is_past": false,
+          "raw_text": "01/11/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
+        },
+        {
+          "date": "2027-01-12",
+          "date_display": "01/12/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/12/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-13",
+          "date_display": "01/13/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/13/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-13",
+          "date_display": "01/13/2027",
+          "time_start": "16:00",
+          "time_end": "17:00",
+          "time_display": "4:00pm-5:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/13/27, 4:00 - 5:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-14",
+          "date_display": "01/14/2027",
+          "time_start": "09:00",
+          "time_end": "10:00",
+          "time_display": "9:00am-10:00am",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/14/27, 9:00 - 10:00 am; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-14",
+          "date_display": "01/14/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/14/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-14",
+          "date_display": "01/14/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/14/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-19",
+          "date_display": "01/19/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/19/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-20",
+          "date_display": "01/20/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/20/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-20",
+          "date_display": "01/20/2027",
+          "time_start": "16:00",
+          "time_end": "17:00",
+          "time_display": "4:00pm-5:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/20/27, 4:00 - 5:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-22",
+          "date_display": "01/22/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00am-12:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/22/27, 11:00 am - 12:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-26",
+          "date_display": "01/26/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "3:00pm-4:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/26/27, 3:00 - 4:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "16:00",
+          "time_end": "17:00",
+          "time_display": "4:00pm-5:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/27, 4:00 - 5:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-28",
+          "date_display": "01/28/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/28/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "11:30",
+          "time_end": "12:30",
+          "time_display": "11:30am-12:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/27, 11:30 am - 12:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+        },
+        {
+          "date": "2027-01-29",
+          "date_display": "01/29/2027",
+          "time_start": "13:00",
+          "time_end": "14:00",
+          "time_display": "1:00pm-2:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 1,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/29/27, 1:00 - 2:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:36.637714",
-      "total_sessions": 1,
-      "available_sessions": 0
+      "last_updated": "2026-12-17T19:01:06.905787",
+      "total_sessions": 30,
+      "available_sessions": 26
     },
     {
       "class_name": "Interview Preparation & Practice",
@@ -2213,18 +2442,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-16",
-          "date_display": "12/16/2026",
-          "time_start": "14:00",
-          "time_end": "16:00",
-          "time_display": "2:00pm-4:00pm",
-          "instructor": "Alex",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/16/26, 2:00-4:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
           "date": "2026-12-18",
@@ -2251,8 +2468,8 @@
           "raw_text": "12/21/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:39.630281",
-      "total_sessions": 3,
+      "last_updated": "2026-12-17T19:01:13.720120",
+      "total_sessions": 2,
       "available_sessions": 2
     },
     {
@@ -2272,18 +2489,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "15:00",
-          "time_end": "16:00",
-          "time_display": "3:00pm-4:00pm",
-          "instructor": "Alex",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/17/26, 3:00-4:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
           "date": "2026-12-18",
@@ -2790,8 +2995,8 @@
           "raw_text": "01/29/27, 1:00-2:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:42.663923",
-      "total_sessions": 43,
+      "last_updated": "2026-12-17T19:01:17.096221",
+      "total_sessions": 42,
       "available_sessions": 0
     },
     {
@@ -2813,90 +3018,6 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
-          "date": "2026-11-24",
-          "date_display": "11/24/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/24/26, 9:30–11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-11-30",
-          "date_display": "11/30/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 6,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/30/26, 9:30-11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 6 remaining"
-        },
-        {
-          "date": "2026-12-01",
-          "date_display": "12/01/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 7,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/01/26, 9:30–11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 7 remaining"
-        },
-        {
-          "date": "2026-12-03",
-          "date_display": "12/03/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 6,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/03/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 6 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "09:30",
-          "time_end": "11:30",
-          "time_display": "9:30AM-11:30AM",
-          "instructor": "Doug",
-          "spots_remaining": 5,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/08/26, 9:30–11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 5 remaining"
-        },
-        {
-          "date": "2026-12-09",
-          "date_display": "12/09/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/09/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-16",
-          "date_display": "12/16/2026",
-          "time_start": "13:00",
-          "time_end": "15:00",
-          "time_display": "1:00PM-3:00PM",
-          "instructor": "Doug",
-          "spots_remaining": 5,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/16/26, 1:00-3:00 PM; Doug\n\t\t\t\t\t\t\t\t\t -- 5 remaining"
-        },
-        {
           "date": "2026-12-21",
           "date_display": "12/21/2026",
           "time_start": "09:30",
@@ -2907,11 +3028,107 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/21/26, 9:30–11:30 AM; Doug\n\t\t\t\t\t\t\t\t\t -- 6 remaining"
+        },
+        {
+          "date": "2027-01-04",
+          "date_display": "01/04/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/04/27; 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-06",
+          "date_display": "01/06/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/06/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-08",
+          "date_display": "01/08/2027",
+          "time_start": "12:00",
+          "time_end": "14:00",
+          "time_display": "12:00pm-2:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/08/27, 12:00 - 2:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-11",
+          "date_display": "01/11/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/11/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-13",
+          "date_display": "01/13/2027",
+          "time_start": "13:00",
+          "time_end": "15:00",
+          "time_display": "1:00pm-3:00pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/13/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": null,
+          "date_display": "01; 22/27",
+          "time_start": "12:30",
+          "time_end": "14:30",
+          "time_display": "12:30pm-2:30pm",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01; 22/27, 12:30 - 2:30 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "09:30",
+          "time_end": "11:30",
+          "time_display": "9:30am-11:30am",
+          "instructor": "Doug",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:45.776645",
+      "last_updated": "2026-12-17T19:01:20.412435",
       "total_sessions": 8,
-      "available_sessions": 1
+      "available_sessions": 8
     },
     {
       "class_name": "AI Basics",
@@ -2930,90 +3147,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-19",
-          "date_display": "11/19/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/19/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-23",
-          "date_display": "11/23/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 1,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/23/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
-        },
-        {
-          "date": "2026-12-01",
-          "date_display": "12/01/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": null,
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/01/2026, 12:30-02:00 PM; Adryan"
-        },
-        {
-          "date": "2026-12-07",
-          "date_display": "12/07/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/07/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-14",
-          "date_display": "12/14/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/14/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-15",
-          "date_display": "12/15/2026",
-          "time_start": "10:30",
-          "time_end": "12:00",
-          "time_display": "10:30AM-12:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "12/15/2026, 10:30 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "12:30",
-          "time_end": "14:00",
-          "time_display": "12:30PM-02:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/17/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         },
         {
           "date": "2026-12-22",
@@ -3050,11 +3183,107 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/30/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-07",
+          "date_display": "01/07/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/07/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-08",
+          "date_display": "01/08/2027",
+          "time_start": "13:00",
+          "time_end": "14:30",
+          "time_display": "01:00PM-02:30PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/08/2027, 01:00-02:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-12",
+          "date_display": "01/12/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/12/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-15",
+          "date_display": "01/15/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/15/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-19",
+          "date_display": "01/19/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/19/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-21",
+          "date_display": "01/21/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/21/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-26",
+          "date_display": "01/26/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/26/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "12:30",
+          "time_end": "14:00",
+          "time_display": "12:30PM-02:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:48.880649",
-      "total_sessions": 10,
-      "available_sessions": 3
+      "last_updated": "2026-12-17T19:01:23.748496",
+      "total_sessions": 11,
+      "available_sessions": 11
     },
     {
       "class_name": "Online Safety",
@@ -3073,102 +3302,6 @@
           "is_full": true,
           "is_past": false,
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-11-19",
-          "date_display": "11/19/2026",
-          "time_start": "11:00",
-          "time_end": "12:00",
-          "time_display": "11:00AM-12:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 1,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/19/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
-        },
-        {
-          "date": "2026-11-23",
-          "date_display": "11/23/2026",
-          "time_start": "14:30",
-          "time_end": "15:30",
-          "time_display": "02:30PM-03:30PM",
-          "instructor": "Adryan",
-          "spots_remaining": 2,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "11/23/2026, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 2 remaining"
-        },
-        {
-          "date": "2026-11-30",
-          "date_display": "11/30/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 0,
-          "is_full": true,
-          "is_past": true,
-          "raw_text": "11/30/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
-        },
-        {
-          "date": "2026-12-02",
-          "date_display": "12/02/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/02/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-03",
-          "date_display": "12/03/2026",
-          "time_start": "12:30",
-          "time_end": "13:30",
-          "time_display": "12:30PM-01:30PM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/03/2026, 12:30-01:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-08",
-          "date_display": "12/08/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/08/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
-        },
-        {
-          "date": "2026-12-14",
-          "date_display": "12/14/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 3,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/14/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
-        },
-        {
-          "date": "2026-12-17",
-          "date_display": "12/17/2026",
-          "time_start": "14:00",
-          "time_end": "15:00",
-          "time_display": "02:00PM-03:00PM",
-          "instructor": "Adryan",
-          "spots_remaining": 4,
-          "is_full": false,
-          "is_past": true,
-          "raw_text": "12/17/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         },
         {
           "date": "2026-12-21",
@@ -3229,11 +3362,131 @@
           "is_full": false,
           "is_past": false,
           "raw_text": "12/30/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-05",
+          "date_display": "01/05/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/05/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-07",
+          "date_display": "01/07/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/07/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-08",
+          "date_display": "01/08/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "03:00PM-04:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/08/2027, 03:00-04:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-14",
+          "date_display": "01/14/2027",
+          "time_start": "15:00",
+          "time_end": "16:00",
+          "time_display": "03:00PM-04:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/14/2027, 03:00-04:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-15",
+          "date_display": "01/15/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/15/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-19",
+          "date_display": "01/19/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/19/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-22",
+          "date_display": "01/22/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/22/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-25",
+          "date_display": "01/25/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/25/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-26",
+          "date_display": "01/26/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/26/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+        },
+        {
+          "date": "2027-01-27",
+          "date_display": "01/27/2027",
+          "time_start": "11:00",
+          "time_end": "12:00",
+          "time_display": "11:00AM-12:00PM",
+          "instructor": "Adryan",
+          "spots_remaining": 4,
+          "is_full": false,
+          "is_past": false,
+          "raw_text": "01/27/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-17T12:38:51.997234",
-      "total_sessions": 13,
-      "available_sessions": 5
+      "last_updated": "2026-12-17T19:01:27.070404",
+      "total_sessions": 15,
+      "available_sessions": 15
     }
   ]
 }

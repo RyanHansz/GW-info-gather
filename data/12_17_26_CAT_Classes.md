@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 17, 2026 at 12:38 PM
+**Generated:** December 17, 2026 at 07:01 PM
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
-| GRC (South Austin) | 10 | 69 | 138 |
-| GCC (North Austin) | 12 | 159 | 184 |
-| **TOTAL** | **22** | **228** | **322** |
+| GRC (South Austin) | 10 | 78 | 160 |
+| GCC (North Austin) | 11 | 172 | 273 |
+| **TOTAL** | **21** | **250** | **433** |
 
 ---
 
@@ -77,18 +77,22 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 14 total spots across 4 sessions
+> **✅ Spaces available!** 31 total spots across 8 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-computer-basics/
 
-**Total Sessions:** 4 | **Available Spaces:** 14
+**Total Sessions:** 8 | **Available Spaces:** 31
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/09/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~4~~ | Past |
-| ~~12/16/2026~~ | ~~09:30AM-10:30AM~~ | Adryan | ~~3~~ | Past |
 | 12/18/2026 | 09:30AM-10:30AM | Adryan | 3 | **Available** |
 | 12/28/2026 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/04/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/06/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/13/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/20/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/28/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/29/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
 
 ---
 
@@ -122,11 +126,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 10 total spots across 10 sessions
+> **✅ Spaces available!** 15 total spots across 15 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-digital-skills-11/
 
-**Total Sessions:** 11 | **Available Spaces:** 10
+**Total Sessions:** 16 | **Available Spaces:** 15
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -136,11 +140,16 @@
 | 12/29/2026 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
 | 12/30/2026 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
 | 01/04/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
+| 01/04/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/06/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
 | 01/08/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
+| 01/11/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/12/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
+| 01/13/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/19/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
 | 01/25/2027 | 02:00PM-03:00PM | Cindy | 1 | **Available** |
+| 01/28/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
+| 01/29/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 
 ---
 
@@ -267,11 +276,11 @@
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/24/2026~~ | ~~02:30PM-03:30PM~~ | Adryan | ~~4~~ | Past |
-| ~~12/09/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~4~~ | Past |
-| ~~12/16/2026~~ | ~~11:00AM-12:00PM~~ | Adryan | ~~4~~ | Past |
 | 12/18/2026 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
 | 12/28/2026 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/04/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/11/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/29/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
 
 ---
 
@@ -287,24 +296,25 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 20 total spots across 7 sessions
+> **✅ Spaces available!** 40 total spots across 11 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/zjgi3bu0u7t757/
 
-**Total Sessions:** 10 | **Available Spaces:** 20
+**Total Sessions:** 11 | **Available Spaces:** 40
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/19/2026~~ | ~~12:30PM-02:00PM~~ | Adryan | ~~0~~ | Past |
-| ~~11/23/2026~~ | ~~12:30PM-02:00PM~~ | Adryan | ~~1~~ | Past |
-| ~~12/01/2026~~ | ~~12:30PM-02:00PM~~ | TBD | ~~0~~ | Past |
-| ~~12/07/2026~~ | ~~12:30PM-02:00PM~~ | Adryan | ~~3~~ | Past |
-| ~~12/14/2026~~ | ~~12:30PM-02:00PM~~ | Adryan | ~~4~~ | Past |
-| ~~12/15/2026~~ | ~~10:30AM-12:00PM~~ | Adryan | ~~0~~ | Past |
-| ~~12/17/2026~~ | ~~12:30PM-02:00PM~~ | Adryan | ~~4~~ | Past |
 | 12/22/2026 | 12:30PM-02:00PM | Adryan | 1 | **Available** |
 | 12/23/2026 | 12:30PM-02:00PM | Adryan | 3 | **Available** |
 | 12/30/2026 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/07/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/08/2027 | 01:00PM-02:30PM | Adryan | 4 | **Available** |
+| 01/12/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/15/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/19/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/21/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/26/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
+| 01/27/2027 | 12:30PM-02:00PM | Adryan | 4 | **Available** |
 
 ---
 
@@ -316,26 +326,29 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 25 total spots across 9 sessions
+> **✅ Spaces available!** 60 total spots across 15 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-budgeting-basics/
 
-**Total Sessions:** 12 | **Available Spaces:** 25
+**Total Sessions:** 15 | **Available Spaces:** 60
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/19/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~0~~ | Past |
-| ~~11/20/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~2~~ | Past |
-| ~~11/20/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~0~~ | Past |
-| ~~11/30/2026~~ | ~~2:00PM-4:00PM~~ | Doug | ~~4~~ | Past |
-| ~~12/01/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~1~~ | Past |
-| ~~12/02/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~4~~ | Past |
-| ~~12/07/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~3~~ | Past |
-| ~~12/08/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~2~~ | Past |
-| ~~12/09/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~4~~ | Past |
-| ~~12/10/2026~~ | ~~1:30PM-3:30PM~~ | TBD | ~~0~~ | Past |
-| ~~12/17/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~3~~ | Past |
-| 12/18/2026 | 1:00PM-3:00PM | Doug | 2 | **Available** |
+| 01/04/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/05/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/06/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/07/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/11/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/12/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/19/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/20/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/21/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/22/2027 | 9:00am-11:00am | Doug | 4 | **Available** |
+| 01/25/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/26/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/27/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/28/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/29/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
 
 ---
 
@@ -367,29 +380,24 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 53 total spots across 15 sessions
+> **✅ Spaces available!** 40 total spots across 10 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-computer-basics/
 
-**Total Sessions:** 15 | **Available Spaces:** 53
+**Total Sessions:** 10 | **Available Spaces:** 40
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/23/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~4~~ | Past |
-| ~~11/25/2026~~ | ~~09:00AM-10:00AM~~ | Adryan | ~~4~~ | Past |
-| ~~12/02/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~3~~ | Past |
-| ~~12/03/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~3~~ | Past |
-| ~~12/04/2026~~ | ~~2:30PM-3:30PM~~ | Adryan | ~~3~~ | Past |
-| ~~12/07/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~3~~ | Past |
-| ~~12/08/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~3~~ | Past |
-| ~~12/14/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~4~~ | Past |
-| ~~12/15/2026~~ | ~~09:00AM-10:00AM~~ | Adryan | ~~4~~ | Past |
-| ~~12/17/2026~~ | ~~10:00AM-11:00AM~~ | Adryan | ~~2~~ | Past |
 | 12/21/2026 | 10:00AM-11:00AM | Adryan | 4 | **Available** |
 | 12/22/2026 | 10:00AM-11:00AM | Adryan | 4 | **Available** |
 | 12/23/2026 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
 | 12/29/2026 | 10:00AM-11:00AM | Adryan | 4 | **Available** |
 | 12/30/2026 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/05/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/12/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/19/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/22/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
+| 01/25/2027 | 09:30AM-10:30AM | Adryan | 4 | **Available** |
 
 ---
 
@@ -417,11 +425,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 1 total spots across 1 sessions
+> **✅ Spaces available!** 10 total spots across 10 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-digital-skills-11/
 
-**Total Sessions:** 29 | **Available Spaces:** 1
+**Total Sessions:** 38 | **Available Spaces:** 10
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -435,23 +443,32 @@
 | 01/04/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/05/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/05/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/05/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/06/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/07/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/07/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/07/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/11/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/12/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/12/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/13/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/13/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/14/2027 | 11:00AM-12:00PM | Adryan | 1 | **Available** |
 | 01/15/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/15/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/15/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/19/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/20/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/20/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/21/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/21/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
+| 01/22/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/25/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/25/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/26/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/26/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/27/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
+| 01/27/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
 | 01/28/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
 | 01/29/2027 | 2:30pm-3:30pm | Alex | 0 | **Full** |
 
@@ -465,58 +482,44 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 2 total spots across 2 sessions
+> **✅ Spaces available!** 26 total spots across 26 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-11-financial-empowerment-trainings/
 
-**Total Sessions:** 24 | **Available Spaces:** 2
+**Total Sessions:** 30 | **Available Spaces:** 26
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/18/2026~~ | ~~3:30PM-4:30PM~~ | Doug | ~~0~~ | Past |
-| ~~11/19/2026~~ | ~~11:00AM-12:00PM~~ | Doug | ~~0~~ | Past |
-| ~~11/19/2026~~ | ~~3:30PM-4:30PM~~ | Doug | ~~1~~ | Past |
-| ~~11/20/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~11/24/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~11/30/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/01/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/01/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/02/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/03/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/03/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/07/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/07/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/08/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/08/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~1~~ | Past |
-| ~~12/09/2026~~ | ~~11:30AM-12:30PM~~ | Doug | ~~0~~ | Past |
-| ~~12/09/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/10/2026~~ | ~~9:00AM-10:00AM~~ | Doug | ~~0~~ | Past |
-| ~~12/14/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/16/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/17/2026~~ | ~~3:00PM-4:00PM~~ | Doug | ~~0~~ | Past |
 | 12/18/2026 | 3:00PM-4:00PM | Doug | 0 | **Full** |
 | 12/21/2026 | 11:30AM-12:30PM | Doug | 0 | **Full** |
 | 12/21/2026 | 3:00PM-4:00PM | Doug | 0 | **Full** |
-
----
-
-### Indeed Lab
-
-**Location:** GCC - Goodwill Community Center (North Austin) — 6505 Burleson Rd, Austin, TX 78744
-
-*Group training designed to help clients enhance their digital resumes and job search skills, with a focus on best practices that can be applied across all job search platforms. Clients work closely with a trainer to build and/or refine their resumes.*
-
-**Duration:** 2 hours | **Requirements:** Access to Indeed and email account.
-
-> **📢 All sessions are currently full.** Check back for new openings!
-
-**Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-indeed-lab/
-
-**Total Sessions:** 1 | **Available Spaces:** 0
-
-| Date | Time | Instructor | Spaces | Status |
-|------|------|------------|--------|--------|
-| ~~12/17/2026~~ | ~~1:00pm-3:00pm~~ | Alex | ~~0~~ | Past |
+| 01/04/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/04/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/05/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/06/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/06/2027 | 4:00pm-5:00pm | Doug | 1 | **Available** |
+| 01/07/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/08/2027 | 9:00am-10:00am | Doug | 1 | **Available** |
+| 01/11/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/11/2027 | 3:00pm-4:00pm | Doug | 0 | **Full** |
+| 01/12/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/13/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/13/2027 | 4:00pm-5:00pm | Doug | 1 | **Available** |
+| 01/14/2027 | 9:00am-10:00am | Doug | 1 | **Available** |
+| 01/14/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/14/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/19/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/20/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/20/2027 | 4:00pm-5:00pm | Doug | 1 | **Available** |
+| 01/21/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/21/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/22/2027 | 11:00am-12:00pm | Doug | 1 | **Available** |
+| 01/26/2027 | 3:00pm-4:00pm | Doug | 1 | **Available** |
+| 01/27/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/27/2027 | 4:00pm-5:00pm | Doug | 1 | **Available** |
+| 01/28/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/29/2027 | 11:30am-12:30pm | Doug | 1 | **Available** |
+| 01/29/2027 | 1:00pm-2:00pm | Doug | 1 | **Available** |
 
 ---
 
@@ -532,11 +535,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-interview-preparation-and-practice/
 
-**Total Sessions:** 3 | **Available Spaces:** 6
+**Total Sessions:** 2 | **Available Spaces:** 6
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/16/2026~~ | ~~2:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | 12/18/2026 | 1:00pm-3:00pm | Alex | 3 | **Available** |
 | 12/21/2026 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 
@@ -554,11 +556,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 43 | **Available Spaces:** 0
+**Total Sessions:** 42 | **Available Spaces:** 0
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/17/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | 12/18/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
 | 12/21/2026 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 12/21/2026 | 3:00pm-4:00pm | Alex | 0 | **Full** |
@@ -612,27 +613,29 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 38 total spots across 12 sessions
+> **✅ Spaces available!** 57 total spots across 15 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/zs43hn608egpxa/
 
-**Total Sessions:** 13 | **Available Spaces:** 38
+**Total Sessions:** 15 | **Available Spaces:** 57
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/19/2026~~ | ~~11:00AM-12:00PM~~ | Adryan | ~~1~~ | Past |
-| ~~11/23/2026~~ | ~~02:30PM-03:30PM~~ | Adryan | ~~2~~ | Past |
-| ~~11/30/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~0~~ | Past |
-| ~~12/02/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~4~~ | Past |
-| ~~12/03/2026~~ | ~~12:30PM-01:30PM~~ | Adryan | ~~3~~ | Past |
-| ~~12/08/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~4~~ | Past |
-| ~~12/14/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~3~~ | Past |
-| ~~12/17/2026~~ | ~~02:00PM-03:00PM~~ | Adryan | ~~4~~ | Past |
 | 12/21/2026 | 02:00PM-03:00PM | Adryan | 3 | **Available** |
 | 12/22/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
 | 12/23/2026 | 11:00AM-12:00PM | Adryan | 2 | **Available** |
 | 12/29/2026 | 02:00PM-03:00PM | Adryan | 4 | **Available** |
 | 12/30/2026 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/05/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/07/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/08/2027 | 03:00PM-04:00PM | Adryan | 4 | **Available** |
+| 01/14/2027 | 03:00PM-04:00PM | Adryan | 4 | **Available** |
+| 01/15/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/19/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/22/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/25/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/26/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
+| 01/27/2027 | 11:00AM-12:00PM | Adryan | 4 | **Available** |
 
 ---
 
@@ -644,22 +647,22 @@
 
 **Duration:** 2 hours
 
-> **✅ Spaces available!** 39 total spots across 7 sessions
+> **✅ Spaces available!** 34 total spots across 8 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-wonderlic-prep-and-practice/
 
-**Total Sessions:** 8 | **Available Spaces:** 39
+**Total Sessions:** 8 | **Available Spaces:** 34
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~11/24/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~4~~ | Past |
-| ~~11/30/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~6~~ | Past |
-| ~~12/01/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~7~~ | Past |
-| ~~12/03/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~6~~ | Past |
-| ~~12/08/2026~~ | ~~9:30AM-11:30AM~~ | Doug | ~~5~~ | Past |
-| ~~12/09/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~0~~ | Past |
-| ~~12/16/2026~~ | ~~1:00PM-3:00PM~~ | Doug | ~~5~~ | Past |
 | 12/21/2026 | 9:30AM-11:30AM | Doug | 6 | **Available** |
+| 01/04/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/06/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/08/2027 | 12:00pm-2:00pm | Doug | 4 | **Available** |
+| 01/11/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/13/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
+| 01/21/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/27/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
 
 ---
 
