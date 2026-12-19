@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 18, 2026 at 12:22 PM
+**Generated:** December 18, 2026 at 07:01 PM
 
 ---
 
@@ -10,8 +10,8 @@
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
 | GRC (South Austin) | 10 | 78 | 160 |
-| GCC (North Austin) | 11 | 173 | 319 |
-| **TOTAL** | **21** | **251** | **479** |
+| GCC (North Austin) | 11 | 173 | 318 |
+| **TOTAL** | **21** | **251** | **478** |
 
 ---
 
@@ -425,11 +425,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 31 total spots across 31 sessions
+> **✅ Spaces available!** 30 total spots across 30 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-digital-skills-11/
 
-**Total Sessions:** 38 | **Available Spaces:** 31
+**Total Sessions:** 38 | **Available Spaces:** 30
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -439,7 +439,7 @@
 | 12/23/2026 | 02:00PM-03:00PM | Adryan | 0 | **Full** |
 | 12/28/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 12/29/2026 | 2:00pm-3:00pm | Alex | 0 | **Full** |
-| 12/30/2026 | 02:00PM-03:00PM | Adryan | 1 | **Available** |
+| 12/30/2026 | 02:00PM-03:00PM | Adryan | 0 | **Full** |
 | 01/04/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/05/2027 | 10:30am-11:30am | Alex | 1 | **Available** |
 | 01/05/2027 | 2:00pm-3:00pm | Alex | 1 | **Available** |
