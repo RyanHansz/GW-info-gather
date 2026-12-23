@@ -1,8 +1,8 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 22, 2026 at 01:42 PM
+**Last Updated:** December 22, 2026 at 07:52 PM
 
-**Total Positions:** 118
+**Total Positions:** 119
 
 ---
 
@@ -10,8 +10,8 @@
 
 - [Child Development](#child-development) (1)
 - [Custodial Services](#custodial-services) (6)
-- [Education & Training](#education-training) (10)
-- [Management & Leadership](#management-leadership) (14)
+- [Education & Training](#education-training) (9)
+- [Management & Leadership](#management-leadership) (16)
 - [Merchandise Processing](#merchandise-processing) (1)
 - [Other Positions](#other-positions) (70)
 - [Sales](#sales) (1)
@@ -815,52 +815,119 @@ Background Check
 Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
 #IND1
 
-### Substitute Teacher
-
-- **Location:** Excel Coleman Campus, Lockhart, TX, US
-- **Type:** Part Time
-- **Posted:** Oct 06, 2025
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=566844)**
-
-#### Job Description
-
-Pipeline Notification
-The Goodwill Excel Center is currently seeking passionate educators to join our Substitute Teacher pipeline. This is an evergreen posting designed to identify and engage talented instructors for future openings across our campuses. By applying, you are expressing interest in being considered for upcoming opportunities as they arise.
-Company:
-For more than six decades, Goodwill Central Texas has been relentlessly focused on empowering thousands of people to work. We transform revenue from over 37 retail locations into a combination of education, career training, job placement, career coaching and support, and more. Every time you shop or support Goodwill, you are helping fund our greater mission to serve our community. Goodwill’s vision extends far beyond our retail stores and your generous donations: We envision a Central Texas where everyone has the opportunity to thrive.
-The Goodwill Excel Center for Adults opened in 2014 as an open-enrollment public charter high school for adults ages 18 to 50. The Excel Center Adult High School transforms lives in a supportive and holistic learning environment where all students are empowered to achieve. 
-For more information on the Goodwill Excel Center Adult High School, visit https://excelcenterhighschool.org
-Commitment to Excellence
-At The Excel Center, we are building a high-performing organization focused on transforming lives through the power of education and work and becoming the model of excellence for adult education across Texas. Our team members contribute to a culture grounded in our values of caring, innovation, and accountability and focused on strong graduate outcomes.
-All Excel team members:
-- Deliver Excellence - Uphold high standards of professionalism, execution, and service to students- Own the Outcome - Demonstrate accountability through ownership, reliability, follow-through, and continuous improvement.- Work as One Team - Collaborate and contribute positively to a solutions-oriented culture- Lead with Purpose - Align actions and decisions to the organization’s mission, vision, values, and strategic priorities- Strengthen the System - Support systems, processes, and practices that strengthen organizational effectiveness and student impact
-All team members demonstrate our standards through strong individual performance and a commitment to collective excellence.
-**Important Retirement Information**
-The Goodwill Excel Center for Adults is a **Texas public charter school district**. Employees in TRS-eligible positions participate in the **Teacher Retirement System of Texas (TRS)**.
-Eligible employees are required to contribute a portion of their salary to TRS retirement and TRS-Care through automatic payroll deductions. TRS is a defined-benefit retirement system, and employees generally become vested after earning **five years of TRS service credit**.
-Candidates should consider these required retirement contributions when evaluating compensation and long-term employment with the district. Additional information about TRS eligibility, contributions, vesting, and retirement benefits is available through the Teacher Retirement System of Texas.
-The Substitute High School Teacher for a Correctional Facility Campus is responsible for providing and implementing the daily lesson plans in the assigned courses according to the district’s requirements. The Substitute High School Teacher will manage the classroom environment, provide activities, materials, and promote student learning in the absence of the regular classroom teacher. 
-Please note that this Substitute position is for a campus located within a Correctional Facility. In addition to passing the background check and completing fingerprinting for The Excel Center, the applicant will be required to pass the background check and additional training required by MTC and TDCJ. 
-REQUIRED QUALIFICATIONS:
-- A minimum of 60+ college credit hours, Bachelor’s or higher degree from an accredited university is required. 
-- All substitute teacher applicants must submit proof of an official accredited college transcript (showing the degree conferred or the minimum of 60+ college hours) OR a valid Texas Teacher Certificate from the Texas Education Agency (TEA)
-- General knowledge of possible assigned subject areas. - Strong organizational, communication, and interpersonal skills. - General knowledge of curriculum and instruction. - Ability to instruct students and manage their behavior in a correctional facility setting. - Ability to follow oral and written directions. - Ability to maintain effective classroom management strategies. - Must be able to understand work instructions in English.- Must possess the essential mindset that all students can achieve at high levels.- Must possess understanding of marginalization and how it impacts those Goodwill serves and employs.- Must be able to successfully pass a background check and complete fingerprinting requirement.
-PREFERRED QUALIFICATIONS:
-- Current Texas Teaching Certification. - 1+ years of experience providing instruction to adults.
-Compensation:
-Compensation for this position is a daily rate of:
-Full Days - $160 (4 or more hours)
-Half Days - $75 (Less than 4 hours)
-Long Term - $170*
-Excess Hours - $30/hour**
-Equal Employment Opportunity
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to a workplace where everyone feels included. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, age, disability, veteran status, gender identity, sexual orientation, or any other protected characteristic.
-Background Check
-Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
-
 ---
 
 ## Management & Leadership
+
+### Retail Assistant Manager
+
+- **Location:** Brodie Lane Store, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $50,000.00 - $55,000.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592844)**
+
+#### Job Description
+
+**Assistant Store Manager – Lead With Purpose **
+Start strong and get rewarded. When you join our team, you’ll earn a **$750 bonus** after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
+Compensation is based on the store's annual revenue classification, with salary ranges varying by position and store revenue band. The approximate annual salary ranges are outlined below:
+**Store Revenue Band**
+**Annual Store Revenue**
+**Assistant Store Manager**
+Band 2
+Under $2.0MM - $2.99MM
+$50,000-$55,000
+**Quarterly Bonus Potential: Assistant Store Managers have the potential to earn up to a max of 12.5% of their quarterly salary based on performance in key metrics in their department.**
+Looking to grow your retail career *and* earn a bonus while making a real difference in your community? We're hiring an enthusiastic, hands-on **Assistant Store Manager** to help lead our retail team. You’ll partner with the Retail General Manager to oversee daily operations, guide an amazing team, and create outstanding customer experience. When the GM’s away, you step in to keep everything running smoothly. 
+**What You’ll Be Doing:**
+- Support the Retail GM in leading store operations, staffing, merchandising, and customer service.- Supervise and mentor retail, donation, and production staff.- Manage scheduling, inventory control, cash handling, and store opening/closing.- Jump in on the floor when needed—assist donors, sort inventory, and serve customers.- Drive store productivity while maintaining safety, cleanliness, and compliance.- Take the lead on all store operations in the absence of the General Manager.
+**Who You’ll Supervise:**
+Sales Associates, Merchandise Processors and Retail Supervisors. Your leadership will make a real impact on team performance and morale.
+**What You Bring:**
+- High School diploma or equivalent; college a plus- 5+ years of experience in retail or similar roles- 2+ years in a supervisory or management position- Strong organizational, scheduling, and communication skills- A customer-first attitude and team-focused mindset- Ability to lift up to 35 lbs and stay active throughout your shift
+**What You’ll Get:**
+- **Health Benefits** – Medical, dental, and vision coverage- **Generous PTO** – Paid vacation, holidays, and personal days- **Paid Parental Leave** – Support when your family grows- **Career Growth** – Leadership development and training opportunities- **Wellness Support** – Mental health resources and gym memberships- **Recognition Programs** – We celebrate your wins and contributions- **Inclusive Culture** – A welcoming, diverse, and mission-driven team
+**Weekend and holiday availability is a must**—we’re looking for a leader who thrives in a fast-paced retail environment.
+**Ready to lead with heart and hustle?**
+Apply today and help us turn donations into opportunities!
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Retail Assistant Manager
+
+- **Location:** Dripping Springs Store, Dripping Springs, TX, US
+- **Type:** Full Time
+- **Salary:** $45,000.00 - $50,000.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592843)**
+
+#### Job Description
+
+**Assistant Store Manager – Lead With Purpose **
+Start strong and get rewarded. When you join our team, you’ll earn a $750 bonus after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
+Compensation is based on the store's annual revenue classification, with salary ranges varying by position and store revenue band. The approximate annual salary ranges are outlined below:
+Store Revenue BandAnnual Store RevenueAssistant Store ManagerBand 1Under $2.0M$45,000-$50,000
+**Quarterly Bonus Potential: Assistant Store Managers have the potential to earn up to a max of 12.5% of their quarterly salary based on performance in key metrics in their department.**
+Looking to grow your retail career *and* earn a bonus while making a real difference in your community? We're hiring an enthusiastic, hands-on **Assistant Store Manager** to help lead our retail team. You’ll partner with the Retail General Manager to oversee daily operations, guide an amazing team, and create outstanding customer experience. When the GM’s away, you step in to keep everything running smoothly. 
+**What You’ll Be Doing:**
+- Support the Retail GM in leading store operations, staffing, merchandising, and customer service.- Supervise and mentor retail, donation, and production staff.- Manage scheduling, inventory control, cash handling, and store opening/closing.- Jump in on the floor when needed—assist donors, sort inventory, and serve customers.- Drive store productivity while maintaining safety, cleanliness, and compliance.- Take the lead on all store operations in the absence of the General Manager.
+**Who You’ll Supervise:**
+Sales Associates, Merchandise Processors and Retail Supervisors. Your leadership will make a real impact on team performance and morale.
+**What You Bring:**
+- High School diploma or equivalent; college a plus- 5+ years of experience in retail or similar roles- 2+ years in a supervisory or management position- Strong organizational, scheduling, and communication skills- A customer-first attitude and team-focused mindset- Ability to lift up to 35 lbs and stay active throughout your shift
+**What You’ll Get:**
+- **Health Benefits** – Medical, dental, and vision coverage- **Generous PTO** – Paid vacation, holidays, and personal days- **Paid Parental Leave** – Support when your family grows- **Career Growth** – Leadership development and training opportunities- **Wellness Support** – Mental health resources and gym memberships- **Recognition Programs** – We celebrate your wins and contributions- **Inclusive Culture** – A welcoming, diverse, and mission-driven team
+**Weekend and holiday availability is a must**—we’re looking for a leader who thrives in a fast-paced retail environment.
+**Ready to lead with heart and hustle?**
+Apply today and help us turn donations into opportunities!
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Logistics Assistant Manager
+
+- **Location:** GRC Outlet Recyc Transp, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $60,000.00 - $65,000.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592836)**
+
+#### Job Description
+
+- Start strong and get rewarded. When you join our team, you’ll earn a $750 bonus after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
+Compensation is based on the store's annual revenue classification, with salary ranges varying by position and store revenue band. The approximate annual salary ranges are outlined below:
+**Store Revenue Band**
+**Annual Store Revenue**
+**Assistant Store Manager**
+Band 4
+$4M and up
+$60,000-$65,000
+**Join Our Team as Logistics Assistant Manager**
+Are you a skilled logistics leader with a passion for safety, technology, and team development? Do you thrive in a fast-paced environment where you can drive operational excellence and make a daily impact? Goodwill Central Texas is seeking a Logistics Assistant Manager to lead and inspire our logistics team while ensuring safe, efficient, and compliant fleet operations that deliver exceptional service to our retail locations.
+**What You’ll Do:**
+As the Logistics Assistant Manager, you’ll oversee assigned logistics staff and equipment to ensure smooth and safe day-to-day operations. You’ll take ownership of fleet performance, compliance, and scheduling, using modern logistics technology to improve safety, efficiency, and service quality. Your leadership will empower drivers and dispatchers to succeed, while keeping our fleet operations running at top performance.
+**Key Responsibilities:**
+- Coach and train drivers with a strong focus on safety, accuracy, and service — including conducting regular ride-alongs.- Monitor and report on all incidents in accordance with company safety protocols.- Inspect and maintain assigned fleet equipment (trucks, trailers, GPS units, etc.) and coordinate repairs and preventative maintenance.- Lead scheduling and attendance tracking for assigned staff to ensure timely delivery execution.- Model and promote exceptional customer service across logistics and partner departments.- Conduct inventory checks on logistics equipment, supplies, and rentals.- Monitor fuel card usage and fueling procedures.- Audit logistics processes with a focus on retail, warehouse, and E-Commerce operations.- Support the development and implementation of strategies to improve logistics performance, safety, and cost-efficiency.- Track key performance indicators including delivery timeliness, safety metrics, and fleet utilization.- Partner with cross-functional teams to ensure smooth product flow across departments.- Recruit, train, supervise, and evaluate logistics employees while fostering a positive, professional team environment.- Enforce high standards for workplace safety, cleanliness, and organization.- Recommend staffing and fleet adjustments to improve operations and support budget goals.- Maintain consistent communication and a strong team atmosphere across all departments.- Attend all required meetings and training sessions.
+**Who You’ll Lead:**
+You’ll directly supervise dispatchers, CDL drivers, and non-CDL drivers — guiding their development, performance, and contributions to team success.
+**What You Bring:**
+**Required Qualifications:**
+- 5+ years of experience in logistics, warehousing, or distribution center leadership.- Valid Texas driver’s license.- Proficiency with fleet telematics software for real-time driver and safety management.- Experience with Warehouse Management Systems (WMS), inventory tracking, and logistics software tools.- Strong communication skills — both verbal and written.- Analytical thinker with a knack for using data and technology to solve problems creatively and effectively.
+** **
+**Preferred Qualifications:**
+- Valid Class A CDL with 5+ years of safe driving experience.- Bilingual in English and Spanish.- Certification in Smith System or a similar defensive driving program.
+**Physical Requirements:**
+- Ability to lift up to 50 pounds and work in non-climate-controlled environments.- Frequent walking, kneeling, crouching, and balancing.- Ability to focus on detailed tasks and adjust to varying work conditions.- Exposure to airborne particles may occur during normal operations.
+**Why Join Goodwill Central Texas?**
+We offer more than just a job — we offer meaningful work that impacts lives across our community. As part of our team, you’ll help create brighter futures while growing your own career in a purpose-driven, inclusive organization.
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
 ### Assistant Manager, ADC
 
@@ -1057,43 +1124,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check to ensure the applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
 #IND2
-
-### Retail Assistant Manager
-
-- **Location:** Brodie Lane Store, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $50,000.00 - $55,000.00
-- **Posted:** Nov 18, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590406)**
-
-#### Job Description
-
-**Assistant Store Manager – Lead With Purpose **
-**Start strong and get rewarded. When you join our team, you’ll earn a $750 bonus** after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
-Compensation is based on the store's annual revenue classification, with salary ranges varying by position and store revenue band. The approximate annual salary ranges are outlined below:
-**Store Revenue Band**
-**Annual Store Revenue**
-**Assistant Store Manager**
-Band 2
-Under $2.0MM - $2.99MM
-$50,000-$55,000
-**Quarterly Bonus Potential: Assistant Store Managers have the potential to earn up to a max of 12.5% of their quarterly salary based on performance in key metrics in their department.**
-Looking to grow your retail career *and* earn a bonus while making a real difference in your community? We're hiring an enthusiastic, hands-on **Assistant Store Manager** to help lead our retail team. You’ll partner with the Retail General Manager to oversee daily operations, guide an amazing team, and create outstanding customer experience. When the GM’s away, you step in to keep everything running smoothly. 
-**What You’ll Be Doing:**
-- Support the Retail GM in leading store operations, staffing, merchandising, and customer service.- Supervise and mentor retail, donation, and production staff.- Manage scheduling, inventory control, cash handling, and store opening/closing.- Jump in on the floor when needed—assist donors, sort inventory, and serve customers.- Drive store productivity while maintaining safety, cleanliness, and compliance.- Take the lead on all store operations in the absence of the General Manager.
-**Who You’ll Supervise:**
-Sales Associates, Merchandise Processors and Retail Supervisors. Your leadership will make a real impact on team performance and morale.
-**What You Bring:**
-- High School diploma or equivalent; college a plus- 5+ years of experience in retail or similar roles- 2+ years in a supervisory or management position- Strong organizational, scheduling, and communication skills- A customer-first attitude and team-focused mindset- Ability to lift up to 35 lbs and stay active throughout your shift
-**What You’ll Get:**
-- **Health Benefits** – Medical, dental, and vision coverage- **Generous PTO** – Paid vacation, holidays, and personal days- **Paid Parental Leave** – Support when your family grows- **Career Growth** – Leadership development and training opportunities- **Wellness Support** – Mental health resources and gym memberships- **Recognition Programs** – We celebrate your wins and contributions- **Inclusive Culture** – A welcoming, diverse, and mission-driven team
-**Weekend and holiday availability is a must**—we’re looking for a leader who thrives in a fast-paced retail environment.
-**Ready to lead with heart and hustle?**
-Apply today and help us turn donations into opportunities!
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
 ### Retail General Manager
 
@@ -1367,6 +1397,84 @@ All qualified applicants will receive consideration for employment without regar
 ---
 
 ## Other Positions
+
+### Operations Team Lead
+
+- **Location:** North Outlet, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $17.00 - $19.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592847)**
+
+#### Job Description
+
+The Operations Team Lead supports daily execution of Distribution Center operations by serving as a working lead and subject-matter expert across outlet, warehouse, and dock functions. This role provides on-the-floor guidance, training support, and task coordination during assigned shifts while reinforcing safety, standard operating procedures, and productivity expectations. This position does not have direct supervisory or employee relations responsibilities.
+**Role and Responsibilities**
+- Provide shift-level coordination and direction for assigned work areas, including organizing workflow, prioritizing tasks, and ensuring execution aligns with operational goals. - Serve as a subject-matter expert on Distribution Center processes, equipment, and safety standards.- Train, coach, and mentor team members by modeling correct procedures, reinforcing SOPs, and supporting new employee onboarding.- Provide real-time feedback and guidance to employees to reinforce performance expectations and adherence to standards. - Monitor workflow and identify operational issues, escalating concerns and recommending solutions to management.- Conduct daily safety checks of distribution centers and report findings to manager.- Conduct daily equipment inspections of forklifts, balers, cart tippers, and other material handling equipment and report findings to manager. Take appropriate action from manager as directed (e.g. using equipment tag-outs for equipment in need of service or repair).- Conduct opening and closing procedures for the outlet and warehouse in support of the manager.- Ensure a safe and clean environment for customers and staff within the distribution center.- Assist with customer questions or escalations on the sales floor.- Assist in coordinating Logistics activities within the Distribution Center.- Support shift continuity in the absence of the Assistant Site Manager by escalating issues, maintaining communication, and ensuring safe and efficient operations.- Other duties as assigned.
+**Supervisory Responsibility**
+This role does not have direct reports and does not perform employee relations functions such as hiring, corrective action, performance evaluations, or terminations. The Team Lead may provide day-to-day work direction and operational guidance during shifts.
+** **
+**Required Skills & Qualifications **
+- High School diploma or equivalent.- Forklift certification or ability to be certified within 30 days in role.- Minimum 2 years of relevant experience in retail, warehousing, logistics, or recycling operations- Proficiency in Microsoft Office Suite, including writing and reading emails, Excel, and familiarity with D365 or similar ERP systems.- Proficient written and verbal communication skills; bilingual English/Spanish a plus.- Valid Texas Driver License.- Experience working with or advocating for marginalized communities is highly valued.- Physical Requirements- Ability to lift 50 lbs as needed and walk warehouse floors and outdoor lots.- Frequent standing, walking, bending, stooping, or crouching in operational areas.- Exposure to dust, heat/cold and outdoor work areas.- Must be able to safely navigate GCT outlet and post-retail facilities.- Ability to work in a non-climate-controlled facility.
+** **
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Operations Team Lead
+
+- **Location:** GRC Outlet Recyc Transp, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $17.00 - $19.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592845)**
+
+#### Job Description
+
+The Operations Team Lead supports daily execution of Distribution Center operations by serving as a working lead and subject-matter expert across outlet, warehouse, and dock functions. This role provides on-the-floor guidance, training support, and task coordination during assigned shifts while reinforcing safety, standard operating procedures, and productivity expectations. This position does not have direct supervisory or employee relations responsibilities.
+**Role and Responsibilities**
+- Provide shift-level coordination and direction for assigned work areas, including organizing workflow, prioritizing tasks, and ensuring execution aligns with operational goals. - Serve as a subject-matter expert on Distribution Center processes, equipment, and safety standards.- Train, coach, and mentor team members by modeling correct procedures, reinforcing SOPs, and supporting new employee onboarding.- Provide real-time feedback and guidance to employees to reinforce performance expectations and adherence to standards. - Monitor workflow and identify operational issues, escalating concerns and recommending solutions to management.- Conduct daily safety checks of distribution centers and report findings to manager.- Conduct daily equipment inspections of forklifts, balers, cart tippers, and other material handling equipment and report findings to manager. Take appropriate action from manager as directed (e.g. using equipment tag-outs for equipment in need of service or repair).- Conduct opening and closing procedures for the outlet and warehouse in support of the manager.- Ensure a safe and clean environment for customers and staff within the distribution center.- Assist with customer questions or escalations on the sales floor.- Assist in coordinating Logistics activities within the Distribution Center.- Support shift continuity in the absence of the Assistant Site Manager by escalating issues, maintaining communication, and ensuring safe and efficient operations.- Other duties as assigned.
+**Supervisory Responsibility**
+This role does not have direct reports and does not perform employee relations functions such as hiring, corrective action, performance evaluations, or terminations. The Team Lead may provide day-to-day work direction and operational guidance during shifts.
+** **
+**Required Skills & Qualifications **
+- High School diploma or equivalent.- Forklift certification or ability to be certified within 30 days in role.- Minimum 2 years of relevant experience in retail, warehousing, logistics, or recycling operations- Proficiency in Microsoft Office Suite, including writing and reading emails, Excel, and familiarity with D365 or similar ERP systems.- Proficient written and verbal communication skills; bilingual English/Spanish a plus.- Valid Texas Driver License.- Experience working with or advocating for marginalized communities is highly valued.- Physical Requirements- Ability to lift 50 lbs as needed and walk warehouse floors and outdoor lots.- Frequent standing, walking, bending, stooping, or crouching in operational areas.- Exposure to dust, heat/cold and outdoor work areas.- Must be able to safely navigate GCT outlet and post-retail facilities.- Ability to work in a non-climate-controlled facility.
+** **
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Customer Service Associate
+
+- **Location:** Anderson Lane Store, Austin, TX, US
+- **Type:** Part Time
+- **Salary:** $14.00 - $15.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592842)**
+
+#### Job Description
+
+This position is responsible for fast, friendly, and accurate transactions at the point of sale. Responsible for providing positive customer experience to Goodwill customers. Responsible for stocking and maintaining merchandising standards on the sales floor while maintaining a clean and safe environment. Promotes and adheres to Goodwill Central Texas mission and values.
+**Customer Service**
+- Creates a high level of customer service throughout the store ensuring all customers experience a welcoming atmosphere.- Communicates current and upcoming sales promotions and events- Provides excellent customer service by greeting, assisting, and thanking customers while meeting customer’s needs in a timely manner; ensures customer concerns and complaints are handled to the customer’s satisfaction- Projects a favorable image of Goodwill Central Texas at all times- Maintains a favorable working relationship with other employees to foster and promote a cooperative and inclusive working climate
+**Store Operations**
+- Follows policies and procedures and executes directives in a timely manner.- Processes all forms of payments, refunds, and promotional discounts according to procedure- Maintain workstation in a clean and organized manner- May be asked to assist in the training process for new customer service associates and other staff cross-trained to use the point of sale system- Responsible for executing merchandising standards- Follows pricing and price check guidelines- Responsible for executing salvaging standards
+**Safety & Risk**
+- Follows and adheres to safety and risk procedures and initiatives.- Uses and maintains personal protective equipment- Participates in weekly safety huddles, monthly safety meetings and drills- Works to reduce worker’s compensation incidents and customer accidents- Uses proper lifting techniques- Uses power equipment responsibly and with appropriate certification- Identifies recall products and properly removes them from processing
+**Services & Programs**
+- Provides a work environment to train and develop participants in achieving their goals.- Executes job duties in a manner that promotes employment and a quality participant experience; assists in the training and development of participants- Works respectfully and effectively across cultures- Understands and actively supports the organization’s diversity and inclusion efforts- Acts as a good role model
+**Other Duties**
+- Responsible for being familiar with Team Member Handbook, and organizational policies, as well as where to find the most up-to-date versions on the intranet- Other duties as assigned
+**Knowledge & Skills**
+- Ability to read, write, and speak English sufficiently to communicate effectively with supervisors, employees, and customers- Ability to work independently and coordinate multiple projects simultaneously- Excellent organizational skills, ability to prioritize- Excellent decision-making skills- Strong attention to details- Ability and desire to provide excellent customer service- Ability to interact with a diverse population in a human-services setting- High level of initiative and self-motivation- Perseverance and commitment to getting the job done- Knowledge/expertise in working with persons with disadvantages and/or disabilities and barriers
+**Prior Years Experience**
+- 0-3 years of relevant experience- High school diploma or equivalent preferred
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
 ### Retail Team Lead
 
@@ -2620,16 +2728,14 @@ Employment is contingent upon the successful completion of a pre-employment back
 ### Donations Processor
 
 - **Location:** Clock Tower Store, Austin, TX, US
-- **Type:** Full Time
+- **Type:** Part Time
 - **Salary:** $14.00 - $15.00
 - **Posted:** Dec 16, 2026
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592087)**
 
 #### Job Description
 
-**                                                                                                                                            New Hire Bonus!**
-**                                                          Earn up to $350 in new hire bonuses! $250 bonus** after 60 days of employment **+ another $100** after an additional 30 days!
-*Terms and conditions apply
+**                                                               **
 This position is responsible for receiving donated goods while providing excellent customer service to Goodwill donors. Responsible for sorting donated goods and delivering them to the merchandise pricing and selecting staff to meet daily production standards and goals. Promotes and adheres to Goodwill Central Texas mission and values.
 ** **
 **Store Operations**
@@ -2744,8 +2850,8 @@ Employment is contingent upon the successful completion of a pre-employment back
 
 #### Job Description
 
-**                                                                                                     New Hire Bonus!**
-**                                    Earn up to $350 in new hire bonuses! $250 bonus** after 60 days of employment **+ another $100** after an additional 30 days!
+**                                                                                                                            New Hire Bonus!**
+**                                                              Earn up to $350 in new hire bonuses! $250 bonus** after 60 days of employment **+ another $100** after an additional 30 days!
 *Terms and conditions apply
 This position is responsible for receiving donated goods while providing excellent customer service to Goodwill donors. Responsible for sorting donated goods and delivering them to the merchandise pricing and selecting staff to meet daily production standards and goals. Promotes and adheres to Goodwill Central Texas mission and values.
 ** **
@@ -3633,46 +3739,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement**
 Employment is contingent upon successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
-### Data Engineer
-
-- **Location:**  Austin, TX, US
-- **Type:** Full Time
-- **Posted:** Nov 18, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590197)**
-
-#### Job Description
-
-Goodwill Central Texas is seeking a Data Engineer to design, build, and support the data pipelines, integrations, and data models that make trusted information available for reporting, analytics, and operational use. This role will work with business stakeholders, application owners, software developers, and data visualization professionals to connect data from enterprise systems and turn it into reliable, well-documented data products. Microsoft Fabric, Azure, and Power BI are important parts of Goodwill's evolving data environment. Candidates may bring experience from those technologies or from comparable cloud, data, integration, software development, or automation platforms. Success in this role requires strong engineering fundamentals and the ability to apply existing experience to new tools and technologies.
-**Data Pipelines and Integration**
-- Design, build, test, and maintain data pipelines that ingest and transform data from enterprise applications, databases, APIs, files, cloud services, and external partners.- Develop reliable batch, scheduled, incremental, or event-driven data flows using the approach appropriate to each source and business need.- Integrate structured and semi-structured data, including relational data, JSON, CSV, Excel, and API payloads.- Work with application owners, developers, and vendors to understand source systems, define mappings, manage dependencies, and resolve integration issues.- Build reusable components and patterns that improve the consistency, maintainability, and speed of future data integrations.
-** **
-**Data Platforms and Modeling**
-- Build and maintain data solutions using Microsoft Fabric, Azure, and related technologies as Goodwill's data platform evolves.- Organize and transform raw data into trusted, reusable structures for reporting, analytics, and operational use.- Develop and maintain data models, transformation logic, metadata, and documentation that make data understandable and usable across the organization.- Partner with data visualization professionals to provide reliable datasets and semantic models for Power BI reports, dashboards, and self-service analytics.- Evaluate appropriate use of lakehouse, warehouse, relational, and other data-storage patterns based on business and technical requirements.
-** **
-**Automation and Engineering Practices**
-- Apply software development and automation practices to data engineering, including source control, code review, testing, deployment, logging, and technical documentation.- Use code, low-code tools, or a combination of approaches to automate data movement, transformation, validation, monitoring, and operational tasks.- Build on experience with platforms such as Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, AWS data services, Snowflake, Power Automate, Logic Apps, or comparable technologies.- Contribute to shared engineering standards, reusable templates, naming conventions, and deployment practices.- Participate in technical design reviews and help evaluate tools, services, and implementation options.
-** **
-**Data Quality, Governance, and Reliability**
-- Implement validation, reconciliation, and data-quality controls that identify incomplete, inconsistent, duplicated, stale, or invalid data.- Monitor pipelines and data processes, troubleshoot failures and performance issues, and implement corrective and preventive improvements.- Maintain clear data lineage, mappings, schedules, ownership information, operational procedures, and support documentation.- Apply appropriate security, privacy, access, retention, and governance requirements throughout the data lifecycle.- Design solutions that are reliable, scalable, supportable, and cost-conscious.
-** **
-**Business and Cross-Functional Collaboration**
-- Work with business stakeholders and subject-matter experts to understand processes, reporting needs, business rules, and measures of success.- Translate business requirements into technical data designs, explaining options, dependencies, risks, and tradeoffs in clear language.- Collaborate with data visualization, software development, infrastructure, security, and application teams to deliver complete solutions.- Provide clear updates on progress, issues, data-quality concerns, and decisions requiring stakeholder input.- Support knowledge transfer and help colleagues use data products effectively and responsibly.
-** **
-**Continuous Improvement and Support**
-- Investigate data incidents and reporting discrepancies, identify root causes, and implement lasting solutions.- Review pipeline performance, platform usage, and support trends to improve reliability, efficiency, and maintainability.- Stay current with modern data engineering, integration, automation, and Microsoft Fabric capabilities, recommending practical improvements when they provide value.- Participate in release planning, production support, and post-launch reviews for data solutions.
-** **
-**Required Qualifications**
-- Bachelor's degree in Computer Science, Information Systems, Data Analytics, Engineering, or a related field, or an equivalent combination of education and relevant experience.- Three or more years of experience in data engineering, data integration, software development, application integration, automation, business intelligence, or a related technical field.- Experience building data pipelines, integrations, automated workflows, or software processes using at least one modern cloud or enterprise platform.- Strong SQL skills and experience working with relational data and databases.- Experience integrating data through APIs, databases, files, connectors, or other application interfaces.- Experience with a scripting, programming, query, or automation language or tool, such as Python, PowerShell, SQL, Power Automate, or a comparable technology.- Understanding of data modeling, transformation, quality, security, and governance principles.- Ability to troubleshoot technical and data issues, document solutions, and communicate effectively with technical and nontechnical stakeholders.- Ability and willingness to apply experience from other platforms while developing proficiency in Microsoft Fabric, Azure, and Power BI technologies.
-**Preferred Qualifications**
-- Hands-on experience with Microsoft Fabric capabilities such as OneLake, Lakehouse, Warehouse, Data Factory, pipelines, notebooks, or semantic models.- Experience with Azure data services such as Azure Data Factory, Azure Synapse Analytics, Azure SQL, Data Lake Storage, Databricks, or Logic Apps.- Experience with comparable platforms or services such as AWS S3, Glue, Lambda, Redshift, Snowflake, or other cloud data technologies.- Experience preparing governed datasets or semantic models for Power BI or another business-intelligence platform.- Experience with Power Automate, Power Apps, or other low-code automation and integration tools.- Experience with source control, automated testing, deployment pipelines, and development, test, and production environments.- Experience integrating enterprise platforms such as Microsoft Dynamics 365, HubSpot, ADP, SharePoint, or comparable systems.- DP-700: Microsoft Certified: Fabric Data Engineer Associate, or another relevant Microsoft, AWS, data engineering, analytics, or related technical certification.- Experience in retail, workforce services, distributed operations, or nonprofit environments.- Key Attributes- Practical and curious problem solver- Logical and structured thinker- Collaborative and approachable partner- Attentive to data quality and technical detail- Comfortable learning new platforms and applying transferable experience- Able to connect business needs with reliable technical solutions- Committed to clear documentation and maintainable engineering practices
-**Physical Requirements**
-- Prolonged periods of sitting at a desk and working on a computer.- Must be able to lift up to 15 pounds at times.- While performing the duties of this position, the employee may frequently be required to walk, balance, stoop, kneel, crouch, talk, or hear.- The position requires the ability to manage moderate levels of workplace stress.- Specific vision abilities required include close vision, distance vision, depth perception, and the ability to adjust focus.
-** **
-**Equal Employment Opportunity**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by applicable law.
-**Background Check Requirement**
-Employment is contingent upon successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other
-
 ### Loss Prevention Investigator
 
 - **Location:**  Austin, TX, US
@@ -3727,56 +3793,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
-### Operations Team Lead
-
-- **Location:** GRC Outlet Recyc Transp, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $17.00 - $19.00
-- **Posted:** Aug 09, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=583932)**
-
-#### Job Description
-
-The Operations Team Lead supports daily execution of Distribution Center operations by serving as a working lead and subject-matter expert across outlet, warehouse, and dock functions. This role provides on-the-floor guidance, training support, and task coordination during assigned shifts while reinforcing safety, standard operating procedures, and productivity expectations. This position does not have direct supervisory or employee relations responsibilities.
-**Role and Responsibilities**
-- Provide shift-level coordination and direction for assigned work areas, including organizing workflow, prioritizing tasks, and ensuring execution aligns with operational goals. - Serve as a subject-matter expert on Distribution Center processes, equipment, and safety standards.- Train, coach, and mentor team members by modeling correct procedures, reinforcing SOPs, and supporting new employee onboarding.- Provide real-time feedback and guidance to employees to reinforce performance expectations and adherence to standards. - Monitor workflow and identify operational issues, escalating concerns and recommending solutions to management.- Conduct daily safety checks of distribution centers and report findings to manager.- Conduct daily equipment inspections of forklifts, balers, cart tippers, and other material handling equipment and report findings to manager. Take appropriate action from manager as directed (e.g. using equipment tag-outs for equipment in need of service or repair).- Conduct opening and closing procedures for the outlet and warehouse in support of the manager.- Ensure a safe and clean environment for customers and staff within the distribution center.- Assist with customer questions or escalations on the sales floor.- Assist in coordinating Logistics activities within the Distribution Center.- Support shift continuity in the absence of the Assistant Site Manager by escalating issues, maintaining communication, and ensuring safe and efficient operations.- Other duties as assigned.
-**Supervisory Responsibility**
-This role does not have direct reports and does not perform employee relations functions such as hiring, corrective action, performance evaluations, or terminations. The Team Lead may provide day-to-day work direction and operational guidance during shifts.
-** **
-**Required Skills & Qualifications **
-- High School diploma or equivalent.- Forklift certification or ability to be certified within 30 days in role.- Minimum 2 years of relevant experience in retail, warehousing, logistics, or recycling operations- Proficiency in Microsoft Office Suite, including writing and reading emails, Excel, and familiarity with D365 or similar ERP systems.- Proficient written and verbal communication skills; bilingual English/Spanish a plus.- Valid Texas Driver License.- Experience working with or advocating for marginalized communities is highly valued.- Physical Requirements- Ability to lift 50 lbs as needed and walk warehouse floors and outdoor lots.- Frequent standing, walking, bending, stooping, or crouching in operational areas.- Exposure to dust, heat/cold and outdoor work areas.- Must be able to safely navigate GCT outlet and post-retail facilities.- Ability to work in a non-climate-controlled facility.
-** **
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-#IND2
-
-### Operations Team Lead
-
-- **Location:** North Outlet, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $17.00 - $19.00
-- **Posted:** Aug 09, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=583931)**
-
-#### Job Description
-
-The Operations Team Lead supports daily execution of Distribution Center operations by serving as a working lead and subject-matter expert across outlet, warehouse, and dock functions. This role provides on-the-floor guidance, training support, and task coordination during assigned shifts while reinforcing safety, standard operating procedures, and productivity expectations. This position does not have direct supervisory or employee relations responsibilities.
-**Role and Responsibilities**
-- Provide shift-level coordination and direction for assigned work areas, including organizing workflow, prioritizing tasks, and ensuring execution aligns with operational goals. - Serve as a subject-matter expert on Distribution Center processes, equipment, and safety standards.- Train, coach, and mentor team members by modeling correct procedures, reinforcing SOPs, and supporting new employee onboarding.- Provide real-time feedback and guidance to employees to reinforce performance expectations and adherence to standards. - Monitor workflow and identify operational issues, escalating concerns and recommending solutions to management.- Conduct daily safety checks of distribution centers and report findings to manager.- Conduct daily equipment inspections of forklifts, balers, cart tippers, and other material handling equipment and report findings to manager. Take appropriate action from manager as directed (e.g. using equipment tag-outs for equipment in need of service or repair).- Conduct opening and closing procedures for the outlet and warehouse in support of the manager.- Ensure a safe and clean environment for customers and staff within the distribution center.- Assist with customer questions or escalations on the sales floor.- Assist in coordinating Logistics activities within the Distribution Center.- Support shift continuity in the absence of the Assistant Site Manager by escalating issues, maintaining communication, and ensuring safe and efficient operations.- Other duties as assigned.
-**Supervisory Responsibility**
-This role does not have direct reports and does not perform employee relations functions such as hiring, corrective action, performance evaluations, or terminations. The Team Lead may provide day-to-day work direction and operational guidance during shifts.
-** **
-**Required Skills & Qualifications **
-- High School diploma or equivalent.- Forklift certification or ability to be certified within 30 days in role.- Minimum 2 years of relevant experience in retail, warehousing, logistics, or recycling operations- Proficiency in Microsoft Office Suite, including writing and reading emails, Excel, and familiarity with D365 or similar ERP systems.- Proficient written and verbal communication skills; bilingual English/Spanish a plus.- Valid Texas Driver License.- Experience working with or advocating for marginalized communities is highly valued.- Physical Requirements- Ability to lift 50 lbs as needed and walk warehouse floors and outdoor lots.- Frequent standing, walking, bending, stooping, or crouching in operational areas.- Exposure to dust, heat/cold and outdoor work areas.- Must be able to safely navigate GCT outlet and post-retail facilities.- Ability to work in a non-climate-controlled facility.
-** **
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-#IND2
-
 ---
 
 ## Sales
@@ -3810,6 +3826,40 @@ All qualified applicants will receive consideration for employment without regar
 ---
 
 ## Warehouse & Transportation
+
+### Local CDL Tractor Trailer Driver
+
+- **Location:**  Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $24.00 - $29.00
+- **Posted:** Dec 23, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592831)**
+
+#### Job Description
+
+Are you a skilled and safety-focused CDL driver looking for a meaningful career? Goodwill Central Texas is looking for a Tractor Trailer Driver to help transport goods that support our life-changing programs and services. If you value professionalism, take pride in your driving skills, and are ready to make a real impact, we want to hear from you!
+**Important Note:**
+As part of our interview and hiring process, all candidates must successfully complete a pre-employment drug screening and road test. DOT regulations also require an annual drug test.
+**What You’ll Do:**
+As a Tractor Trailer Driver, you'll be responsible for transporting store deliveries, donation pickups, and materials between our facilities. This is more than just a driving job, it's a role that helps change lives through the power of work.
+**Key Responsibilities:**
+- Safely operate a Class A tractor trailer across designated routes- Load, secure, and protect cargo, including donations, retail goods, and raw materials- Maintain clear, consistent communication with dispatch- Complete all required paperwork, including vehicle logs and inspection reports- Conduct daily maintenance checks and report any issues promptly- Uphold all safety and operational protocols- Represent Goodwill Central Texas with professionalism and customer service excellence
+**What We’re Looking For:**
+- **Age:** 21+- **License:** Valid Texas Class A CDL and current DOT Medical Card- **Experience:** Proven ability to operate a tractor trailer safely and efficiently- **Communication:** Ability to speak, read, and write in English
+**Physical Requirements:** Able to lift/carry up to 50 lbs., stand, bend, and twist for up to 8 hours
+**Environment:** Must be comfortable working in non-climate-controlled environments
+**Why Join Us?**
+At Goodwill Central Texas, your work helps fuel education, job training, and employment opportunities for thousands in our community. We offer:
+- Competitive pay- Mission-driven culture- Opportunities for advancement- A diverse and inclusive workplace- Earn up to $1,000 in bonuses during your first quarter as a driver.
+**Additional Information:**
+- Employment is contingent upon a background check- This is a non-supervisory position- Full-time availability required
+Ready to drive your career forward with purpose? Apply today and be part of something bigger at Goodwill Central Texas!
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+#IND2
+6am-4:00pm or 6am-2:00pm
 
 ### Material Handler I
 
@@ -4060,40 +4110,6 @@ The Material Handler III performs advanced warehouse operations utilizing indust
 Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-
-### Local CDL Tractor Trailer Driver
-
-- **Location:**  Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $24.00 - $29.00
-- **Posted:** Nov 16, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590353)**
-
-#### Job Description
-
-Are you a skilled and safety-focused CDL driver looking for a meaningful career? Goodwill Central Texas is looking for a Tractor Trailer Driver to help transport goods that support our life-changing programs and services. If you value professionalism, take pride in your driving skills, and are ready to make a real impact, we want to hear from you!
-**Important Note:**
-As part of our interview and hiring process, all candidates must successfully complete a pre-employment drug screening and road test. DOT regulations also require an annual drug test.
-**What You’ll Do:**
-As a Tractor Trailer Driver, you'll be responsible for transporting store deliveries, donation pickups, and materials between our facilities. This is more than just a driving job, it's a role that helps change lives through the power of work.
-**Key Responsibilities:**
-- Safely operate a Class A tractor trailer across designated routes- Load, secure, and protect cargo, including donations, retail goods, and raw materials- Maintain clear, consistent communication with dispatch- Complete all required paperwork, including vehicle logs and inspection reports- Conduct daily maintenance checks and report any issues promptly- Uphold all safety and operational protocols- Represent Goodwill Central Texas with professionalism and customer service excellence
-**What We’re Looking For:**
-- **Age:** 21+- **License:** Valid Texas Class A CDL and current DOT Medical Card- **Experience:** Proven ability to operate a tractor trailer safely and efficiently- **Communication:** Ability to speak, read, and write in English
-**Physical Requirements:** Able to lift/carry up to 50 lbs., stand, bend, and twist for up to 8 hours
-**Environment:** Must be comfortable working in non-climate-controlled environments
-**Why Join Us?**
-At Goodwill Central Texas, your work helps fuel education, job training, and employment opportunities for thousands in our community. We offer:
-- Competitive pay- Mission-driven culture- Opportunities for advancement- A diverse and inclusive workplace- Earn up to $1,000 in bonuses during your first quarter as a driver.
-**Additional Information:**
-- Employment is contingent upon a background check- This is a non-supervisory position- Full-time availability required
-Ready to drive your career forward with purpose? Apply today and be part of something bigger at Goodwill Central Texas!
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-#IND2
-6am-4:00pm or 6am-2:00pm
 
 ### Box Truck Driver
 
