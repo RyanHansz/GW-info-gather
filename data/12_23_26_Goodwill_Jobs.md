@@ -1,8 +1,8 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 23, 2026 at 01:38 PM
+**Last Updated:** December 23, 2026 at 08:00 PM
 
-**Total Positions:** 116
+**Total Positions:** 117
 
 ---
 
@@ -15,7 +15,7 @@
 - [Merchandise Processing](#merchandise-processing) (1)
 - [Other Positions](#other-positions) (68)
 - [Sales](#sales) (1)
-- [Warehouse & Transportation](#warehouse-transportation) (12)
+- [Warehouse & Transportation](#warehouse-transportation) (13)
 - [eCommerce](#ecommerce) (2)
 
 ---
@@ -866,14 +866,13 @@ Goodwill Excel Center is a public school and pre-employment background check and
 
 - **Location:**  Austin, TX, US
 - **Type:** Full Time
-- **Salary:** $58,000.00 - $74,999.00
+- **Salary:** $60,000.00 - $85,000.00
 - **Posted:** Dec 23, 2026
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592891)**
 
 #### Job Description
 
 **General Manager in Training (GMIT) - North**
-Start strong and get rewarded. When you join our team, you’ll earn a $1,000 bonus.  $500 is payable after your first 30 days of employment, and $500 is payable after 6 months of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
 Goodwill Central Texas’ **General Manager in Training (GMIT) - North** position is designed to prepare individuals for leadership roles within Retail Operations. This training program emphasizes hands-on experience, team development, and alignment with Goodwill's mission to transform lives through the power of education and work.
 **Key Responsibilities**
 **Retail Operations & Store Management**
@@ -919,7 +918,6 @@ Employment is contingent upon the successful completion of a pre-employment back
 #### Job Description
 
 **Lead With Purpose as the Retail General Manager for our Chimney Corners Store**
-Start strong and get rewarded. J**oin our team and earn a $1,000 bonus**. $500 is payable after your first 30 days of employment, and $500 is payable after 6 months of employment. It’s our way of saying welcome aboard and thanks for bringing your best**.**
 **Quarterly Bonus Potential: **Retail General Managers can earn up to a max of **25% of their quarterly salary** based on performance in key metrics in their department.
 Do you have proven results as a retail leader in a dynamic, mission-focused environment? Goodwill is seeking an experienced Retail General Manager (RGM) to lead operations at one of our thriving retail locations. This is more than a store—it's where lives change every day. As the RGM, you’ll oversee everything from sales floor operations to production efficiency. You will help create a culture of excellence, customer satisfaction, and team development. If you’re passionate about retail, leadership, and making a difference in your community, this role is for you.
 **What You’ll Do:**
@@ -928,7 +926,7 @@ Do you have proven results as a retail leader in a dynamic, mission-focused envi
 - A motivated, hands-on leader with **3–5 years of retail management experience**.- Comfortable managing both **sales operations** and **merchandise production**.- Experienced with **profit & loss statements**, team development, and performance coaching.- Someone who leads by example, knows how to inspire teams, and isn't afraid to roll up their sleeves.- A pro at balancing multiple priorities in a fast-paced retail environment.- Able to lift 35–50 lbs and perform physical tasks as needed (this is a boots-on-the-ground leadership role).- Flexible to work **weekends, evenings, and holidays** based on business needs.
 **Qualifications:**
 **Required:** 
-- High school diploma- 3-5 years of retail management experience- Experience having personal responsibility for profit & loss statements- Strong communication skills, basic math, and computer proficiency- Valid driver’s license
+- High school diploma- 3-5 years of retail management experience- Experience having personal responsibility for profit & loss statements- Strong communication skills, basic math, and computer proficiency- Willingness to work flexible hours, including evenings, weekends, and holidays- Valid driver’s license
 **Preferred:** 
 - Experience in the thrift/resale industry is a big plus- Associate’s degree
 **Why Join Us?**
@@ -1108,7 +1106,7 @@ Monday-Fridays: 8:30pm-4:30am
 
 - **Location:**  Austin, TX, US
 - **Type:** N/A
-- **Posted:** Nov 30, 2026
+- **Posted:** Dec 01, 2026
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590843)**
 
 #### Job Description
@@ -3762,6 +3760,36 @@ All qualified applicants will receive consideration for employment without regar
 ---
 
 ## Warehouse & Transportation
+
+### Box Truck Driver
+
+- **Location:**  Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $20.00 - $24.00
+- **Posted:** Dec 24, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592897)**
+
+#### Job Description
+
+Are you looking for a meaningful driving role that keeps you active and connects you with the community? Goodwill is seeking a reliable and safety-minded Box Truck Driver to join our logistics team! Help us deliver more than goods—help us deliver opportunities.
+**What You’ll Be Doing:**
+As a Box Truck Driver, you’ll be the critical link between our distribution centers, retail stores, and donation sites. Your job is to safely and efficiently operate a box truck while ensuring that all materials—whether donations, raw materials, or store deliveries—are secured and handled with care.
+**Day-to-day responsibilities include:**
+- Navigating designated routes to complete pickups and deliveries safely and on time- Maintaining clear communication with dispatch via radio, phone, or digital channels- Loading and unloading trucks with care—protecting merchandise and donated goods- Completing all required paperwork: manifests, vehicle logs, inspection reports, donation counts, and more- Conducting daily maintenance checks (fuel, fluids, tire condition, etc.)- Ensuring truck safety at docks (including tire chocking and general inspection)- Presenting a clean, professional appearance and a customer-friendly attitude- Delivering exceptional service to donors, stores, and the public
+**What You Bring to the Role:**
+- Valid Texas Driver’s License- Ability to understand and follow directions and safety protocols- Strong communication skills in English- Basic mechanical awareness for vehicle upkeep- 18 years or older with a solid driving record- Prior truck driving experience (box truck preferred)- Experience with pallet jacks, dock operations, or warehouse logistics is a plus- Ability to pass a pre-employment drug screen and road test as part of the interview process
+**Physical Requirements:**
+- Comfortable working in a non-climate controlled environment- Capable of lifting and carrying up to 50 lbs- Able to stand, bend, and twist for extended periods (up to 8 hours per shift)
+**Why Join Goodwill?**
+At Goodwill, every job creates opportunity. When you drive for us, you’re helping fuel our mission of transforming lives through the power of work. You'll enjoy:
+- A stable, full-time schedule- A supportive, team-first environment- The satisfaction of doing meaningful work every day
+**Apply today and drive the difference at Goodwill!**
+** **
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+#IND2
 
 ### Local CDL Tractor Trailer Driver
 
