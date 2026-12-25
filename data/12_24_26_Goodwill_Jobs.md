@@ -1,6 +1,6 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 24, 2026 at 01:15 PM
+**Last Updated:** December 24, 2026 at 07:57 PM
 
 **Total Positions:** 116
 
@@ -11,9 +11,9 @@
 - [Child Development](#child-development) (1)
 - [Custodial Services](#custodial-services) (6)
 - [Education & Training](#education-training) (10)
-- [Management & Leadership](#management-leadership) (14)
+- [Management & Leadership](#management-leadership) (13)
 - [Merchandise Processing](#merchandise-processing) (1)
-- [Other Positions](#other-positions) (68)
+- [Other Positions](#other-positions) (69)
 - [Sales](#sales) (1)
 - [Warehouse & Transportation](#warehouse-transportation) (13)
 - [eCommerce](#ecommerce) (2)
@@ -1049,35 +1049,6 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 **Background Check Requirement:**
 Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
-### Assistant Manager, ADC
-
-- **Location:**  Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $55,000.00 - $60,000.00
-- **Posted:** Dec 11, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=591447)**
-
-#### Job Description
-
-Start strong and get rewarded. When you join our team, you’ll earn a **$750 bonus** after your first 30 days of employment. It’s our way of saying welcome aboard and thanks for bringing your best.
-Compensation is based on the store's annual revenue classification, with salary ranges varying by position and store revenue band. The approximate annual salary ranges are outlined below:
-**Store Revenue Band**
-**Annual Store Revenue**
-**Assistant Store Manager**
-Band 3
-Under $3.0MM - $3.99MM
-$55,000-$60,000
-The Assistant Manager, Donations is responsible for all aspects of Goodwill Community Donations acquisition from prospecting, implementation, and acknowledgement. Additionally, this position will oversee the Attended Donation Sites and assist in acquiring new donation sites.
-**Role and Responsibilities**
-- Create a culture that drives engagement, fosters the growth and advancement of GCT’s workforce. - Demonstrates company values, foster continuous learning and team development, advances team through change and creating a positive work environment. - Builds a high-performance team through recruiting, continuous training, and development. Coaches, Mentors and Develops direct reports. - Implement and manage all donation acquisition programs and services including residential and corporate pick-ups, estate services, donation drives, donation bins and long-term given relationships.- Establish and cultivate partnerships in the community for goods donation drives, with a focus on corporations, schools, colleges & universities, youth groups, faith communities, neighborhood associations and sprots teams.- Collaborate with the Marketing Team to accomplish all donation acquisition marketing/advertising needs.- Ensure all ADC sites are visited personally at least weekly and that all staff are appropriately engaged and informed on department and company mission, strategy, and activities. Coordinate with Community Engagement department to ensure all ADC’s are properly branded with corporate colors, logos and posters and have all necessary collateral for marketing campaigns.- Work with District Director, on identification, location and set up of new ADC sites.- Other duties as assigned.
-**Supervisory Responsibility**
-This position has supervisory responsibilities over the ADC team members.   
-**Required Skills & Qualifications **
-- High school diploma and two years’ experience managing a program with proven growth.- Must be able to pass a Motor Vehicle Report.- Experience negotiating sales and commitments. - Excellent verbal communication skills; comfort with presenting and public speaking.- Experience using CRMs and online scheduling platforms. - Exceptional organizational skills.- Ability to effectively manage multiple priorities. - Valid driver license and reliable transportation. Travel is required at least 80% of the time with 20% office time. - Some evening and weekend availability required.
-**Physical Requirements **
-- Ability to work in a non-climate-controlled environment.- Must be able to lift and carry up to 30 pounds at times.- Must be able to stand, bend and twist for eight hours.
-All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
-
 ### Mobile Custodial Supervisor
 
 - **Location:**  Austin, TX, US
@@ -1362,6 +1333,46 @@ All qualified applicants will receive consideration for employment without regar
 
 ## Other Positions
 
+### Donations Processor
+
+- **Location:** South Park Meadows Store, Austin, TX, US
+- **Type:** Full Time
+- **Salary:** $14.00 - $15.00
+- **Posted:** Dec 25, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592754)**
+
+#### Job Description
+
+**                                                                                                                                     New Hire Bonus!**
+**                                                          Earn up to $350 in new hire bonuses! $250 bonus** after 60 days of employment **+ another $100** after an additional 30 days!
+*Terms and conditions apply
+This position is responsible for receiving donated goods while providing excellent customer service to Goodwill donors. Responsible for sorting donated goods and delivering them to the merchandise pricing and selecting staff to meet daily production standards and goals. Promotes and adheres to Goodwill Central Texas mission and values.
+** **
+**Store Operations**
+- Follows policies and procedures and executes directives in a timely manner.- Quickly and efficiently moves donors through the donation process and asks for assistance when necessary.- Maintains work station in a clean, organized and safe conditions.- Handles donations/products in accordance with donation guidelines.- Provides material handling assistance, as available, to support the merchandise pricing and selection team.- Follows processing guidelines. Accurately receives and sorts donations and purchased goods.- Consistently meets or exceeds production goals
+** **
+**Customer Service**
+- Creates a high level of customer service throughout the store ensuring customers experience a welcoming atmosphere.- Ensures donors follow our unloading donation process while providing excellent customer service.- Provides excellent customer service by greeting, assisting and thanking customers while meeting customer’s needs in a timely manner.- Maintains a favorable working relationship with other employees to foster and promote a cooperative and inclusive working climate.- Provides excellent customer service by greeting, assisting and thanking customers while meeting customer’s needs in a timely manner.- Ensures customer concerns and complaints are handled to the customers satisfaction.- Projects a favorable image of Goodwill Central Texas at all times.
+** **
+**Safety & Risk**
+- Follows and adheres to loss prevention and safety procedures and initiatives.- Uses and maintains personal protective equipment (PPE).- Participates in weekly safety huddles, monthly safety meetings, and drills.- Works to reduce worker’s compensation incidents and customer accidents.- Uses proper lifting techniques.- Uses power equipment responsibly and with appropriate certification.- Identifies recall products and properly removes them from processing.
+** **
+**Services & Programs**
+- Provide a work environment to train and develop participants in achieving their goals.- Executes job duties in a manner that promotes employment and a quality participant experience; assists in the training and development of participants.- Works respectfully and effectively across cultures.- Understands and actively supports the organization’s diversity and inclusion efforts.- Acts as a good role model.
+** **
+**Other Duties**
+- Responsible for being familiar with Goodwill Central Texas Team Member Handbook and organizational policies, as well as where to find the most up-to-date versions on the intranet- Other duties as assigned
+** **
+**Knowledge & Skills**
+- Ability to read, write and speak English sufficiently to communicate effectively with supervisors, employees and customers- Ability to work independently and coordinate multiple projects simultaneously- Excellent organizational skills; the ability to prioritize- Excellent decision-making skills- Strong attention to details- Ability and desire to provide excellent customer service- Ability to interact with a diverse population in a human services setting- High level of initiative and self-motivation- Perseverance and commitment to getting the job done
+** **
+**Prior Years Experience**
+- 0-3 years of relevant experience- High school diploma or equivalent preferred
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
 ### IRS Landscaper 
 
 - **Location:**  Austin, TX, US
@@ -1425,30 +1436,6 @@ Employment is contingent upon the successful completion of a pre-employment back
 - **Salary:** $17.00 - $19.00
 - **Posted:** Dec 23, 2026
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592847)**
-
-#### Job Description
-
-The Operations Team Lead supports daily execution of Distribution Center operations by serving as a working lead and subject-matter expert across outlet, warehouse, and dock functions. This role provides on-the-floor guidance, training support, and task coordination during assigned shifts while reinforcing safety, standard operating procedures, and productivity expectations. This position does not have direct supervisory or employee relations responsibilities.
-**Role and Responsibilities**
-- Provide shift-level coordination and direction for assigned work areas, including organizing workflow, prioritizing tasks, and ensuring execution aligns with operational goals. - Serve as a subject-matter expert on Distribution Center processes, equipment, and safety standards.- Train, coach, and mentor team members by modeling correct procedures, reinforcing SOPs, and supporting new employee onboarding.- Provide real-time feedback and guidance to employees to reinforce performance expectations and adherence to standards. - Monitor workflow and identify operational issues, escalating concerns and recommending solutions to management.- Conduct daily safety checks of distribution centers and report findings to manager.- Conduct daily equipment inspections of forklifts, balers, cart tippers, and other material handling equipment and report findings to manager. Take appropriate action from manager as directed (e.g. using equipment tag-outs for equipment in need of service or repair).- Conduct opening and closing procedures for the outlet and warehouse in support of the manager.- Ensure a safe and clean environment for customers and staff within the distribution center.- Assist with customer questions or escalations on the sales floor.- Assist in coordinating Logistics activities within the Distribution Center.- Support shift continuity in the absence of the Assistant Site Manager by escalating issues, maintaining communication, and ensuring safe and efficient operations.- Other duties as assigned.
-**Supervisory Responsibility**
-This role does not have direct reports and does not perform employee relations functions such as hiring, corrective action, performance evaluations, or terminations. The Team Lead may provide day-to-day work direction and operational guidance during shifts.
-** **
-**Required Skills & Qualifications **
-- High School diploma or equivalent.- Forklift certification or ability to be certified within 30 days in role.- Minimum 2 years of relevant experience in retail, warehousing, logistics, or recycling operations- Proficiency in Microsoft Office Suite, including writing and reading emails, Excel, and familiarity with D365 or similar ERP systems.- Proficient written and verbal communication skills; bilingual English/Spanish a plus.- Valid Texas Driver License.- Experience working with or advocating for marginalized communities is highly valued.- Physical Requirements- Ability to lift 50 lbs as needed and walk warehouse floors and outdoor lots.- Frequent standing, walking, bending, stooping, or crouching in operational areas.- Exposure to dust, heat/cold and outdoor work areas.- Must be able to safely navigate GCT outlet and post-retail facilities.- Ability to work in a non-climate-controlled facility.
-** **
-**Equal Employment Opportunity Statement:**
-Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
-**Background Check Requirement:**
-Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
-
-### Operations Team Lead
-
-- **Location:** GRC Outlet Recyc Transp, Austin, TX, US
-- **Type:** Full Time
-- **Salary:** $17.00 - $19.00
-- **Posted:** Dec 23, 2026
-- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=592845)**
 
 #### Job Description
 
@@ -3636,6 +3623,46 @@ Goodwill Central Texas is an equal opportunity employer. We celebrate diversity 
 ** **
 **Background Check Requirement**
 Employment is contingent upon successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
+
+### Data Engineer
+
+- **Location:**  Austin, TX, US
+- **Type:** Full Time
+- **Posted:** Nov 19, 2026
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=590197)**
+
+#### Job Description
+
+Goodwill Central Texas is seeking a Data Engineer to design, build, and support the data pipelines, integrations, and data models that make trusted information available for reporting, analytics, and operational use. This role will work with business stakeholders, application owners, software developers, and data visualization professionals to connect data from enterprise systems and turn it into reliable, well-documented data products. Microsoft Fabric, Azure, and Power BI are important parts of Goodwill's evolving data environment. Candidates may bring experience from those technologies or from comparable cloud, data, integration, software development, or automation platforms. Success in this role requires strong engineering fundamentals and the ability to apply existing experience to new tools and technologies.
+**Data Pipelines and Integration**
+- Design, build, test, and maintain data pipelines that ingest and transform data from enterprise applications, databases, APIs, files, cloud services, and external partners.- Develop reliable batch, scheduled, incremental, or event-driven data flows using the approach appropriate to each source and business need.- Integrate structured and semi-structured data, including relational data, JSON, CSV, Excel, and API payloads.- Work with application owners, developers, and vendors to understand source systems, define mappings, manage dependencies, and resolve integration issues.- Build reusable components and patterns that improve the consistency, maintainability, and speed of future data integrations.
+** **
+**Data Platforms and Modeling**
+- Build and maintain data solutions using Microsoft Fabric, Azure, and related technologies as Goodwill's data platform evolves.- Organize and transform raw data into trusted, reusable structures for reporting, analytics, and operational use.- Develop and maintain data models, transformation logic, metadata, and documentation that make data understandable and usable across the organization.- Partner with data visualization professionals to provide reliable datasets and semantic models for Power BI reports, dashboards, and self-service analytics.- Evaluate appropriate use of lakehouse, warehouse, relational, and other data-storage patterns based on business and technical requirements.
+** **
+**Automation and Engineering Practices**
+- Apply software development and automation practices to data engineering, including source control, code review, testing, deployment, logging, and technical documentation.- Use code, low-code tools, or a combination of approaches to automate data movement, transformation, validation, monitoring, and operational tasks.- Build on experience with platforms such as Microsoft Fabric, Azure Data Factory, Azure Synapse, Databricks, AWS data services, Snowflake, Power Automate, Logic Apps, or comparable technologies.- Contribute to shared engineering standards, reusable templates, naming conventions, and deployment practices.- Participate in technical design reviews and help evaluate tools, services, and implementation options.
+** **
+**Data Quality, Governance, and Reliability**
+- Implement validation, reconciliation, and data-quality controls that identify incomplete, inconsistent, duplicated, stale, or invalid data.- Monitor pipelines and data processes, troubleshoot failures and performance issues, and implement corrective and preventive improvements.- Maintain clear data lineage, mappings, schedules, ownership information, operational procedures, and support documentation.- Apply appropriate security, privacy, access, retention, and governance requirements throughout the data lifecycle.- Design solutions that are reliable, scalable, supportable, and cost-conscious.
+** **
+**Business and Cross-Functional Collaboration**
+- Work with business stakeholders and subject-matter experts to understand processes, reporting needs, business rules, and measures of success.- Translate business requirements into technical data designs, explaining options, dependencies, risks, and tradeoffs in clear language.- Collaborate with data visualization, software development, infrastructure, security, and application teams to deliver complete solutions.- Provide clear updates on progress, issues, data-quality concerns, and decisions requiring stakeholder input.- Support knowledge transfer and help colleagues use data products effectively and responsibly.
+** **
+**Continuous Improvement and Support**
+- Investigate data incidents and reporting discrepancies, identify root causes, and implement lasting solutions.- Review pipeline performance, platform usage, and support trends to improve reliability, efficiency, and maintainability.- Stay current with modern data engineering, integration, automation, and Microsoft Fabric capabilities, recommending practical improvements when they provide value.- Participate in release planning, production support, and post-launch reviews for data solutions.
+** **
+**Required Qualifications**
+- Bachelor's degree in Computer Science, Information Systems, Data Analytics, Engineering, or a related field, or an equivalent combination of education and relevant experience.- Three or more years of experience in data engineering, data integration, software development, application integration, automation, business intelligence, or a related technical field.- Experience building data pipelines, integrations, automated workflows, or software processes using at least one modern cloud or enterprise platform.- Strong SQL skills and experience working with relational data and databases.- Experience integrating data through APIs, databases, files, connectors, or other application interfaces.- Experience with a scripting, programming, query, or automation language or tool, such as Python, PowerShell, SQL, Power Automate, or a comparable technology.- Understanding of data modeling, transformation, quality, security, and governance principles.- Ability to troubleshoot technical and data issues, document solutions, and communicate effectively with technical and nontechnical stakeholders.- Ability and willingness to apply experience from other platforms while developing proficiency in Microsoft Fabric, Azure, and Power BI technologies.
+**Preferred Qualifications**
+- Hands-on experience with Microsoft Fabric capabilities such as OneLake, Lakehouse, Warehouse, Data Factory, pipelines, notebooks, or semantic models.- Experience with Azure data services such as Azure Data Factory, Azure Synapse Analytics, Azure SQL, Data Lake Storage, Databricks, or Logic Apps.- Experience with comparable platforms or services such as AWS S3, Glue, Lambda, Redshift, Snowflake, or other cloud data technologies.- Experience preparing governed datasets or semantic models for Power BI or another business-intelligence platform.- Experience with Power Automate, Power Apps, or other low-code automation and integration tools.- Experience with source control, automated testing, deployment pipelines, and development, test, and production environments.- Experience integrating enterprise platforms such as Microsoft Dynamics 365, HubSpot, ADP, SharePoint, or comparable systems.- DP-700: Microsoft Certified: Fabric Data Engineer Associate, or another relevant Microsoft, AWS, data engineering, analytics, or related technical certification.- Experience in retail, workforce services, distributed operations, or nonprofit environments.- Key Attributes- Practical and curious problem solver- Logical and structured thinker- Collaborative and approachable partner- Attentive to data quality and technical detail- Comfortable learning new platforms and applying transferable experience- Able to connect business needs with reliable technical solutions- Committed to clear documentation and maintainable engineering practices
+**Physical Requirements**
+- Prolonged periods of sitting at a desk and working on a computer.- Must be able to lift up to 15 pounds at times.- While performing the duties of this position, the employee may frequently be required to walk, balance, stoop, kneel, crouch, talk, or hear.- The position requires the ability to manage moderate levels of workplace stress.- Specific vision abilities required include close vision, distance vision, depth perception, and the ability to adjust focus.
+** **
+**Equal Employment Opportunity**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by applicable law.
+**Background Check Requirement**
+Employment is contingent upon successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other
 
 ### Loss Prevention Investigator
 
