@@ -1,8 +1,24 @@
 {
-  "scraped_at": "2026-12-28T16:58:06.495678",
+  "scraped_at": "2026-12-28T22:19:22.851411",
   "source": "Goodwill Central Texas (ADP Workforce Now API)",
-  "total_jobs": 123,
+  "total_jobs": 124,
   "jobs": [
+    {
+      "title": "Retail Team Lead",
+      "item_id": "9201946458606_291",
+      "client_requisition_id": "5648",
+      "posted_date": "2026-12-29T03:44:00",
+      "location": "Georgetown Store, Georgetown, TX, US",
+      "city": "Georgetown",
+      "state": "TX",
+      "postal_code": "78628",
+      "job_type": "Full Time",
+      "salary": "$17.00 - $19.00",
+      "salary_currency": "USD",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=593000",
+      "external_job_id": "593000",
+      "description": "<div><p data-pasted=\"true\">The Retail Team Lead will assist management in the operation of the Goodwill retail store. This includes customer service, recordkeeping, cash management, facility operation, communications, merchandising, production, and inventory control. They will have a primary team they are responsible to work with when not assisting management with store operations (the retail sales floor team, or the back-room production team) as assigned by the Retail General Manager.</p><p>&nbsp;</p><p><strong>Role and Responsibilities</strong></p><ul><li>Assist the store management team with the overall operation of the retail store when scheduled or assigned.&nbsp;</li><li>Ensure compliance with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.</li><li>Resolve customer complaints in a fair and impartial manner, referring all unsettled disputes to the store manager.</li><li>Coach and train associates on their assigned team (sales floor or production) as a subject matter expert.&nbsp;</li></ul><p><strong>Supervisory Responsibility</strong></p><p>This position is responsible for coaching and training the AI Merchandise Pricer, Merchandise Processor, and Sales Associate positions on their assigned team. &nbsp;This position does not have any direct reports. &nbsp;</p><p>&nbsp;</p><p><strong>Required Skills &amp; Qualifications&nbsp;</strong></p><ul><li>At least 1 year of supervisory, leading a team, or equivalent experience.</li><li>Work a flexible schedule in support of the store opening, production and closing operations.</li><li>Ability to effectively communicate in English with customers and GCT associates.</li><li>Keyholder responsibilities for open/closing securing the store as scheduled.&nbsp;</li></ul><p><strong>Physical Requirements</strong></p><ul><li>Ability to sit or stand for eight hours.</li><li>Ability to bend and twist.</li><li>Ability to lift and carry 30 pounds with or without a reasonable accommodation.</li><li>Moderate noise (i.e., business office with computers, phone, and printers, light traffic).</li><li>Must be big joe certified to load and unload trailers</li><li>While performing the duties of this job, the employee is regularly required to, stand, sit; talk, hear, and use hands and fingers to operate a computer and telephone, keyboard, reach, stoop and kneel.</li><li>Specific vision abilities required by this job include close vision requirements due to computer work.</li><li>Regular, predictable attendance is required as business demands dictate.</li></ul><p><strong>Equal Employment Opportunity Statement:</strong></p><p>Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.</p><p>&nbsp;</p><p><strong>Background Check Requirement:</strong></p><p>Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.</p><p>&nbsp;</p></div>\n"
+    },
     {
       "title": "Donations Processor",
       "item_id": "9201946458606_251",
