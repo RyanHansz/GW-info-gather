@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 29, 2026 at 02:36 PM
+**Generated:** December 29, 2026 at 08:46 PM
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
-| GRC (South Austin) | 10 | 68 | 149 |
+| GRC (South Austin) | 10 | 68 | 146 |
 | GCC (North Austin) | 11 | 162 | 318 |
-| **TOTAL** | **21** | **230** | **467** |
+| **TOTAL** | **21** | **230** | **464** |
 
 ---
 
@@ -27,15 +27,15 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 39 total spots across 10 sessions
+> **✅ Spaces available!** 38 total spots across 10 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-budgeting-basics/
 
-**Total Sessions:** 10 | **Available Spaces:** 39
+**Total Sessions:** 10 | **Available Spaces:** 38
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| 01/05/2027 | TBD | Cindy | 3 | **Available** |
+| 01/05/2027 | TBD | Cindy | 2 | **Available** |
 | 01/07/2027 | TBD | Cindy | 4 | **Available** |
 | 01/08/2027 | TBD | Cindy | 4 | **Available** |
 | 01/11/2027 | TBD | Cindy | 4 | **Available** |
@@ -157,18 +157,18 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 13 total spots across 13 sessions
+> **✅ Spaces available!** 12 total spots across 12 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-11-financial-empowerment-trainings/
 
-**Total Sessions:** 14 | **Available Spaces:** 13
+**Total Sessions:** 14 | **Available Spaces:** 12
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
 | ~~12/29/2026~~ | ~~TBD~~ | Cindy | ~~1~~ | Past |
 | 12/30/2026 | TBD | Cindy | 1 | **Available** |
 | 01/04/2027 | TBD | Cindy | 0 | **Full** |
-| 01/06/2027 | TBD | Cindy | 1 | **Available** |
+| 01/06/2027 | TBD | Cindy | 0 | **Full** |
 | 01/08/2027 | 11:30AM-12:30PM | Cindy | 1 | **Available** |
 | 01/08/2027 | 3:30PM-4:30PM | Cindy | 1 | **Available** |
 | 01/11/2027 | TBD | Cindy | 1 | **Available** |
@@ -222,11 +222,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 12 total spots across 12 sessions
+> **✅ Spaces available!** 11 total spots across 11 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/grc-job-preparation-11/
 
-**Total Sessions:** 14 | **Available Spaces:** 12
+**Total Sessions:** 14 | **Available Spaces:** 11
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -234,7 +234,7 @@
 | ~~12/29/2026~~ | ~~1:00PM-2:00PM~~ | Cindy | ~~1~~ | Past |
 | 12/30/2026 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
 | 01/04/2027 | 1:00PM-2:00PM | Cindy | 0 | **Full** |
-| 01/05/2027 | 11:30AM-12:30PM | Cindy | 1 | **Available** |
+| 01/05/2027 | 11:30AM-12:30PM | Cindy | 0 | **Full** |
 | 01/06/2027 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
 | 01/07/2027 | 11:30AM-12:30PM | Cindy | 1 | **Available** |
 | 01/08/2027 | 1:00PM-2:00PM | Cindy | 1 | **Available** |
