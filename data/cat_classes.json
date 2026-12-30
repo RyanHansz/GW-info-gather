@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-29T20:46:07.054598",
+  "scraped_at": "2026-12-30T14:01:33.675011",
   "source": "Goodwill Central Texas - Career Advancement Training Wufoo Forms",
   "total_classes": 21,
   "total_sessions": 230,
-  "available_sessions": 185,
+  "available_sessions": 178,
   "classes": [
     {
       "class_name": "Budgeting Basics",
@@ -144,7 +144,7 @@
           "raw_text": "01/27/27, 2-4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:44:55.315790",
+      "last_updated": "2026-12-30T14:00:24.952114",
       "total_sessions": 10,
       "available_sessions": 10
     },
@@ -179,7 +179,7 @@
           "raw_text": "January 11-15, 9:00am-Noon, Cindy\n\t\t\t\t\t\t\t\t\t -- 10 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:44:58.440708",
+      "last_updated": "2026-12-30T14:00:27.945233",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -298,7 +298,7 @@
           "raw_text": "01/29/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:01.733806",
+      "last_updated": "2026-12-30T14:00:31.052447",
       "total_sessions": 8,
       "available_sessions": 6
     },
@@ -357,7 +357,7 @@
           "raw_text": "06/25/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:05.154642",
+      "last_updated": "2026-12-30T14:00:34.037297",
       "total_sessions": 3,
       "available_sessions": 0
     },
@@ -400,7 +400,7 @@
           "instructor": "Cindy",
           "spots_remaining": 1,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/2026, 02:00-03:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
@@ -536,9 +536,9 @@
           "raw_text": "01/29/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:08.471615",
+      "last_updated": "2026-12-30T14:00:37.211760",
       "total_sessions": 13,
-      "available_sessions": 12
+      "available_sessions": 11
     },
     {
       "class_name": "Financial Empowerment Training",
@@ -579,7 +579,7 @@
           "instructor": "Cindy",
           "spots_remaining": 1,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/26, 3–4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
@@ -727,9 +727,9 @@
           "raw_text": "01/25/27, 3–4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:11.673149",
+      "last_updated": "2026-12-30T14:00:40.247316",
       "total_sessions": 14,
-      "available_sessions": 11
+      "available_sessions": 10
     },
     {
       "class_name": "Indeed Lab",
@@ -750,7 +750,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:14.928246",
+      "last_updated": "2026-12-30T14:00:43.369590",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -773,7 +773,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:18.024711",
+      "last_updated": "2026-12-30T14:00:46.514386",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -828,7 +828,7 @@
           "instructor": "Cindy",
           "spots_remaining": 1,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/26, 1:00–2:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         },
         {
@@ -964,9 +964,9 @@
           "raw_text": "01/27/27, 1:00–2:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:21.310026",
+      "last_updated": "2026-12-30T14:00:49.527607",
       "total_sessions": 14,
-      "available_sessions": 10
+      "available_sessions": 9
     },
     {
       "class_name": "Online Safety",
@@ -1047,7 +1047,7 @@
           "raw_text": "01/29/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:24.603276",
+      "last_updated": "2026-12-30T14:00:52.638751",
       "total_sessions": 5,
       "available_sessions": 3
     },
@@ -1124,10 +1124,10 @@
           "time_end": "15:00",
           "time_display": "1:00pm-3:00pm",
           "instructor": "Doug",
-          "spots_remaining": 4,
+          "spots_remaining": 3,
           "is_full": false,
           "is_past": false,
-          "raw_text": "01/11/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
+          "raw_text": "01/11/27, 1:00 - 3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         },
         {
           "date": "2027-01-12",
@@ -1250,7 +1250,7 @@
           "raw_text": "01/29/27, 9:30-11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:30.776286",
+      "last_updated": "2026-12-30T14:00:58.769849",
       "total_sessions": 15,
       "available_sessions": 15
     },
@@ -1273,7 +1273,7 @@
           "raw_text": "January 25 -29, 9:00am - 12:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 8 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:33.878189",
+      "last_updated": "2026-12-30T14:01:01.891426",
       "total_sessions": 1,
       "available_sessions": 0
     },
@@ -1352,7 +1352,7 @@
           "instructor": "Adryan",
           "spots_remaining": 3,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/2026, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         },
         {
@@ -1416,9 +1416,9 @@
           "raw_text": "01/25/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:37.072469",
+      "last_updated": "2026-12-30T14:01:05.107198",
       "total_sessions": 10,
-      "available_sessions": 6
+      "available_sessions": 5
     },
     {
       "class_name": "Credit Basics",
@@ -1439,7 +1439,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:40.156293",
+      "last_updated": "2026-12-30T14:01:08.084428",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -1494,7 +1494,7 @@
           "instructor": "Adryan",
           "spots_remaining": 0,
           "is_full": true,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/2026, 02:00-03:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
@@ -1636,10 +1636,10 @@
           "time_end": "11:30",
           "time_display": "10:30am-11:30am",
           "instructor": "Alex",
-          "spots_remaining": 1,
-          "is_full": false,
+          "spots_remaining": 0,
+          "is_full": true,
           "is_past": false,
-          "raw_text": "01/13/27, 10:30-11:30am; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
+          "raw_text": "01/13/27, 10:30-11:30am; Alex\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
           "date": "2027-01-13",
@@ -1870,9 +1870,9 @@
           "raw_text": "01/29/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:43.456336",
+      "last_updated": "2026-12-30T14:01:11.250144",
       "total_sessions": 34,
-      "available_sessions": 28
+      "available_sessions": 27
     },
     {
       "class_name": "Financial Empowerment Training",
@@ -2253,7 +2253,7 @@
           "raw_text": "01/29/27, 1:00 - 2:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:46.679707",
+      "last_updated": "2026-12-30T14:01:14.402365",
       "total_sessions": 30,
       "available_sessions": 25
     },
@@ -2276,7 +2276,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:53.060255",
+      "last_updated": "2026-12-30T14:01:20.369147",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -2743,7 +2743,7 @@
           "raw_text": "01/29/27, 1:00-2:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:56.364750",
+      "last_updated": "2026-12-30T14:01:23.407265",
       "total_sessions": 37,
       "available_sessions": 31
     },
@@ -2874,7 +2874,7 @@
           "raw_text": "01/27/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:45:59.438756",
+      "last_updated": "2026-12-30T14:01:26.534300",
       "total_sessions": 9,
       "available_sessions": 8
     },
@@ -2929,7 +2929,7 @@
           "instructor": "Adryan",
           "spots_remaining": 3,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/2026, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 3 remaining"
         },
         {
@@ -3029,9 +3029,9 @@
           "raw_text": "01/27/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:46:02.662196",
+      "last_updated": "2026-12-30T14:01:29.495253",
       "total_sessions": 11,
-      "available_sessions": 9
+      "available_sessions": 8
     },
     {
       "class_name": "Online Safety",
@@ -3108,7 +3108,7 @@
           "instructor": "Adryan",
           "spots_remaining": 4,
           "is_full": false,
-          "is_past": false,
+          "is_past": true,
           "raw_text": "12/30/2026, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         },
         {
@@ -3232,9 +3232,9 @@
           "raw_text": "01/27/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-29T20:46:06.002461",
+      "last_updated": "2026-12-30T14:01:32.636789",
       "total_sessions": 15,
-      "available_sessions": 11
+      "available_sessions": 10
     }
   ]
 }
