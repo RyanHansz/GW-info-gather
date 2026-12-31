@@ -1,7 +1,7 @@
 # Goodwill Central Texas
 # Career Advancement Training (CAT) Classes
 
-**Generated:** December 30, 2026 at 02:01 PM
+**Generated:** December 30, 2026 at 08:26 PM
 
 ---
 
@@ -10,8 +10,8 @@
 | Location | Classes | Sessions | Available Spaces |
 |----------|---------|----------|------------------|
 | GRC (South Austin) | 10 | 68 | 146 |
-| GCC (North Austin) | 11 | 162 | 316 |
-| **TOTAL** | **21** | **230** | **462** |
+| GCC (North Austin) | 11 | 158 | 311 |
+| **TOTAL** | **21** | **226** | **457** |
 
 ---
 
@@ -313,18 +313,18 @@
 
 **Duration:** 1.5 hours
 
-> **✅ Spaces available!** 55 total spots across 15 sessions
+> **✅ Spaces available!** 54 total spots across 15 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-budgeting-basics/
 
-**Total Sessions:** 15 | **Available Spaces:** 55
+**Total Sessions:** 15 | **Available Spaces:** 54
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
 | 01/04/2027 | 1:00pm-3:00pm | Doug | 4 | **Available** |
 | 01/05/2027 | 9:30am-11:30am | Doug | 2 | **Available** |
 | 01/06/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
-| 01/07/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
+| 01/07/2027 | 9:30am-11:30am | Doug | 3 | **Available** |
 | 01/11/2027 | 1:00pm-3:00pm | Doug | 3 | **Available** |
 | 01/12/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
 | 01/19/2027 | 9:30am-11:30am | Doug | 4 | **Available** |
@@ -412,11 +412,11 @@
 
 **Duration:** 1 hour
 
-> **✅ Spaces available!** 27 total spots across 27 sessions
+> **✅ Spaces available!** 23 total spots across 23 sessions
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-digital-skills-11/
 
-**Total Sessions:** 34 | **Available Spaces:** 27
+**Total Sessions:** 34 | **Available Spaces:** 23
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
@@ -426,11 +426,11 @@
 | 01/04/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
 | 01/05/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
 | 01/05/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
-| 01/05/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
+| 01/05/2027 | 02:30PM-03:30PM | Adryan | 0 | **Full** |
 | 01/06/2027 | 2:00pm-3:00pm | Alex | 1 | **Available** |
-| 01/07/2027 | 10:30am-11:30am | Alex | 1 | **Available** |
-| 01/07/2027 | 2:00pm-3:00pm | Alex | 1 | **Available** |
-| 01/07/2027 | 02:30PM-03:30PM | Adryan | 1 | **Available** |
+| 01/07/2027 | 10:30am-11:30am | Alex | 0 | **Full** |
+| 01/07/2027 | 2:00pm-3:00pm | Alex | 0 | **Full** |
+| 01/07/2027 | 02:30PM-03:30PM | Adryan | 0 | **Full** |
 | 01/11/2027 | 2:00pm-3:00pm | Alex | 1 | **Available** |
 | 01/12/2027 | 10:30am-11:30am | Alex | 1 | **Available** |
 | 01/12/2027 | 2:00pm-3:00pm | Alex | 1 | **Available** |
@@ -534,14 +534,10 @@
 
 **Sign-up URL:** https://gwcareeradvancement.wufoo.com/forms/gcc-job-preparation-11/
 
-**Total Sessions:** 37 | **Available Spaces:** 31
+**Total Sessions:** 33 | **Available Spaces:** 31
 
 | Date | Time | Instructor | Spaces | Status |
 |------|------|------------|--------|--------|
-| ~~12/28/2026~~ | ~~1:00pm-2:00pm~~ | Alex | ~~0~~ | Past |
-| ~~12/28/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
-| ~~12/29/2026~~ | ~~1:00pm-2:00pm~~ | Alex | ~~0~~ | Past |
-| ~~12/29/2026~~ | ~~3:00pm-4:00pm~~ | Alex | ~~0~~ | Past |
 | 01/04/2027 | 1:00pm-2:00pm | Alex | 0 | **Full** |
 | 01/04/2027 | 3:00pm-4:00pm | Alex | 1 | **Available** |
 | 01/05/2027 | 9:00am-10:00am | Alex | 1 | **Available** |
