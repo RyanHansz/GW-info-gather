@@ -1,6 +1,6 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** December 31, 2026 at 02:29 PM
+**Last Updated:** December 31, 2026 at 08:45 PM
 
 **Total Positions:** 122
 
