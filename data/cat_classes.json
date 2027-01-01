@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-31T20:46:25.848422",
+  "scraped_at": "2027-01-01T14:26:50.909047",
   "source": "Goodwill Central Texas - Career Advancement Training Wufoo Forms",
   "total_classes": 21,
   "total_sessions": 226,
-  "available_sessions": 174,
+  "available_sessions": 176,
   "classes": [
     {
       "class_name": "Budgeting Basics",
@@ -144,7 +144,7 @@
           "raw_text": "01/27/27, 2-4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:15.869746",
+      "last_updated": "2027-01-01T14:25:43.473720",
       "total_sessions": 10,
       "available_sessions": 10
     },
@@ -167,7 +167,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         },
         {
-          "date": "2026-01-11",
+          "date": "2027-01-11",
           "date_display": "January 11-15, 9:00am-Noon",
           "time_start": null,
           "time_end": null,
@@ -175,13 +175,13 @@
           "instructor": "Cindy",
           "spots_remaining": 10,
           "is_full": false,
-          "is_past": true,
+          "is_past": false,
           "raw_text": "January 11-15, 9:00am-Noon, Cindy\n\t\t\t\t\t\t\t\t\t -- 10 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:18.913473",
+      "last_updated": "2027-01-01T14:25:46.553698",
       "total_sessions": 1,
-      "available_sessions": 0
+      "available_sessions": 1
     },
     {
       "class_name": "Computer Basics/Keyboarding",
@@ -298,7 +298,7 @@
           "raw_text": "01/29/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:21.927304",
+      "last_updated": "2027-01-01T14:25:49.464886",
       "total_sessions": 8,
       "available_sessions": 6
     },
@@ -357,7 +357,7 @@
           "raw_text": "06/25/26, 1:00-3:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:24.978980",
+      "last_updated": "2027-01-01T14:25:52.548236",
       "total_sessions": 3,
       "available_sessions": 0
     },
@@ -536,7 +536,7 @@
           "raw_text": "01/29/2027, 02:30-03:30 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:28.178871",
+      "last_updated": "2027-01-01T14:25:55.488997",
       "total_sessions": 13,
       "available_sessions": 11
     },
@@ -727,7 +727,7 @@
           "raw_text": "01/25/27, 3–4 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:31.330487",
+      "last_updated": "2027-01-01T14:25:58.524641",
       "total_sessions": 14,
       "available_sessions": 10
     },
@@ -750,7 +750,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:34.522689",
+      "last_updated": "2027-01-01T14:26:01.546184",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -773,7 +773,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:37.709202",
+      "last_updated": "2027-01-01T14:26:04.602929",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -964,7 +964,7 @@
           "raw_text": "01/27/27, 1:00–2:00 PM; Cindy\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:40.880535",
+      "last_updated": "2027-01-01T14:26:07.544081",
       "total_sessions": 14,
       "available_sessions": 9
     },
@@ -1047,7 +1047,7 @@
           "raw_text": "01/29/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:43.935200",
+      "last_updated": "2027-01-01T14:26:10.560141",
       "total_sessions": 5,
       "available_sessions": 3
     },
@@ -1250,7 +1250,7 @@
           "raw_text": "01/29/27, 9:30-11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:50.297567",
+      "last_updated": "2027-01-01T14:26:16.513668",
       "total_sessions": 15,
       "available_sessions": 15
     },
@@ -1261,7 +1261,7 @@
       "form_url": "https://gwcareeradvancement.wufoo.com/forms/gcc-career-advancement-essentials/",
       "sessions": [
         {
-          "date": "2026-01-25",
+          "date": "2027-01-25",
           "date_display": "January 25 -29",
           "time_start": "09:00",
           "time_end": "12:00",
@@ -1269,13 +1269,13 @@
           "instructor": "Alex",
           "spots_remaining": 8,
           "is_full": false,
-          "is_past": true,
+          "is_past": false,
           "raw_text": "January 25 -29, 9:00am - 12:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 8 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:53.328291",
+      "last_updated": "2027-01-01T14:26:19.462070",
       "total_sessions": 1,
-      "available_sessions": 0
+      "available_sessions": 1
     },
     {
       "class_name": "Computer Basics/Keyboarding",
@@ -1416,7 +1416,7 @@
           "raw_text": "01/25/2027, 09:30-10:30 AM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:56.504914",
+      "last_updated": "2027-01-01T14:26:22.509404",
       "total_sessions": 10,
       "available_sessions": 5
     },
@@ -1439,7 +1439,7 @@
           "raw_text": "-- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:45:59.695577",
+      "last_updated": "2027-01-01T14:26:25.529082",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -1870,7 +1870,7 @@
           "raw_text": "01/29/27, 2:30-3:30pm; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:02.918006",
+      "last_updated": "2027-01-01T14:26:28.589936",
       "total_sessions": 34,
       "available_sessions": 23
     },
@@ -2253,7 +2253,7 @@
           "raw_text": "01/29/27, 1:00 - 2:00 pm; Doug\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:06.195491",
+      "last_updated": "2027-01-01T14:26:31.614463",
       "total_sessions": 30,
       "available_sessions": 25
     },
@@ -2276,7 +2276,7 @@
           "raw_text": "Select from Dropdown\n\t\t\t\t\t\t\t\t\t -- 0 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:12.372101",
+      "last_updated": "2027-01-01T14:26:37.703420",
       "total_sessions": 0,
       "available_sessions": 0
     },
@@ -2695,7 +2695,7 @@
           "raw_text": "01/29/27, 1:00-2:00pm; Alex\n\t\t\t\t\t\t\t\t\t -- 1 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:15.541201",
+      "last_updated": "2027-01-01T14:26:40.733814",
       "total_sessions": 33,
       "available_sessions": 31
     },
@@ -2826,7 +2826,7 @@
           "raw_text": "01/27/27, 9:30 - 11:30 am; Doug\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:18.708197",
+      "last_updated": "2027-01-01T14:26:43.769776",
       "total_sessions": 9,
       "available_sessions": 8
     },
@@ -2981,7 +2981,7 @@
           "raw_text": "01/27/2027, 12:30-02:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:21.722282",
+      "last_updated": "2027-01-01T14:26:46.833513",
       "total_sessions": 11,
       "available_sessions": 8
     },
@@ -3184,7 +3184,7 @@
           "raw_text": "01/27/2027, 11:00 AM-12:00 PM; Adryan\n\t\t\t\t\t\t\t\t\t -- 4 remaining"
         }
       ],
-      "last_updated": "2026-12-31T20:46:24.803842",
+      "last_updated": "2027-01-01T14:26:49.876559",
       "total_sessions": 15,
       "available_sessions": 10
     }
