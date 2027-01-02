@@ -1,8 +1,8 @@
 # Goodwill Central Texas Job Listings
 
-**Last Updated:** January 01, 2027 at 02:25 PM
+**Last Updated:** January 01, 2027 at 08:46 PM
 
-**Total Positions:** 121
+**Total Positions:** 122
 
 ---
 
@@ -11,7 +11,7 @@
 - [Child Development](#child-development) (1)
 - [Custodial Services](#custodial-services) (6)
 - [Education & Training](#education-training) (10)
-- [Management & Leadership](#management-leadership) (13)
+- [Management & Leadership](#management-leadership) (14)
 - [Merchandise Processing](#merchandise-processing) (1)
 - [Other Positions](#other-positions) (74)
 - [Sales](#sales) (2)
@@ -822,9 +822,69 @@ Goodwill Excel Center is a public school and pre-employment background check and
 - **Posted:** Oct 06, 2025
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=566844)**
 
+#### Job Description
+
+Pipeline Notification
+The Goodwill Excel Center is currently seeking passionate educators to join our Substitute Teacher pipeline. This is an evergreen posting designed to identify and engage talented instructors for future openings across our campuses. By applying, you are expressing interest in being considered for upcoming opportunities as they arise.
+Company:
+For more than six decades, Goodwill Central Texas has been relentlessly focused on empowering thousands of people to work. We transform revenue from over 37 retail locations into a combination of education, career training, job placement, career coaching and support, and more. Every time you shop or support Goodwill, you are helping fund our greater mission to serve our community. Goodwill’s vision extends far beyond our retail stores and your generous donations: We envision a Central Texas where everyone has the opportunity to thrive.
+The Goodwill Excel Center for Adults opened in 2014 as an open-enrollment public charter high school for adults ages 18 to 50. The Excel Center Adult High School transforms lives in a supportive and holistic learning environment where all students are empowered to achieve. 
+For more information on the Goodwill Excel Center Adult High School, visit https://excelcenterhighschool.org
+Commitment to Excellence
+At The Excel Center, we are building a high-performing organization focused on transforming lives through the power of education and work and becoming the model of excellence for adult education across Texas. Our team members contribute to a culture grounded in our values of caring, innovation, and accountability and focused on strong graduate outcomes.
+All Excel team members:
+- Deliver Excellence - Uphold high standards of professionalism, execution, and service to students- Own the Outcome - Demonstrate accountability through ownership, reliability, follow-through, and continuous improvement.- Work as One Team - Collaborate and contribute positively to a solutions-oriented culture- Lead with Purpose - Align actions and decisions to the organization’s mission, vision, values, and strategic priorities- Strengthen the System - Support systems, processes, and practices that strengthen organizational effectiveness and student impact
+All team members demonstrate our standards through strong individual performance and a commitment to collective excellence.
+**Important Retirement Information**
+The Goodwill Excel Center for Adults is a **Texas public charter school district**. Employees in TRS-eligible positions participate in the **Teacher Retirement System of Texas (TRS)**.
+Eligible employees are required to contribute a portion of their salary to TRS retirement and TRS-Care through automatic payroll deductions. TRS is a defined-benefit retirement system, and employees generally become vested after earning **five years of TRS service credit**.
+Candidates should consider these required retirement contributions when evaluating compensation and long-term employment with the district. Additional information about TRS eligibility, contributions, vesting, and retirement benefits is available through the Teacher Retirement System of Texas.
+The Substitute High School Teacher for a Correctional Facility Campus is responsible for providing and implementing the daily lesson plans in the assigned courses according to the district’s requirements. The Substitute High School Teacher will manage the classroom environment, provide activities, materials, and promote student learning in the absence of the regular classroom teacher. 
+Please note that this Substitute position is for a campus located within a Correctional Facility. In addition to passing the background check and completing fingerprinting for The Excel Center, the applicant will be required to pass the background check and additional training required by MTC and TDCJ. 
+REQUIRED QUALIFICATIONS:
+- A minimum of 60+ college credit hours, Bachelor’s or higher degree from an accredited university is required. 
+- All substitute teacher applicants must submit proof of an official accredited college transcript (showing the degree conferred or the minimum of 60+ college hours) OR a valid Texas Teacher Certificate from the Texas Education Agency (TEA)
+- General knowledge of possible assigned subject areas. - Strong organizational, communication, and interpersonal skills. - General knowledge of curriculum and instruction. - Ability to instruct students and manage their behavior in a correctional facility setting. - Ability to follow oral and written directions. - Ability to maintain effective classroom management strategies. - Must be able to understand work instructions in English.- Must possess the essential mindset that all students can achieve at high levels.- Must possess understanding of marginalization and how it impacts those Goodwill serves and employs.- Must be able to successfully pass a background check and complete fingerprinting requirement.
+PREFERRED QUALIFICATIONS:
+- Current Texas Teaching Certification. - 1+ years of experience providing instruction to adults.
+Compensation:
+Compensation for this position is a daily rate of:
+Full Days - $160 (4 or more hours)
+Half Days - $75 (Less than 4 hours)
+Long Term - $170*
+Excess Hours - $30/hour**
+Equal Employment Opportunity
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to a workplace where everyone feels included. All qualified applicants will receive consideration for employment regardless of race, color, religion, sex, national origin, age, disability, veteran status, gender identity, sexual orientation, or any other protected characteristic.
+Background Check
+Goodwill Excel Center is a public school and pre-employment background check and fingerprinting is required to ensure the applicant meets all eligibility requirements for the position. Additionally, positions that will be entering a campus located within a correctional facility are required to submit to pre-employment drug testing and receive a negative result as a condition of employment.
+
 ---
 
 ## Management & Leadership
+
+### Real Estate Store Project Manager
+
+- **Location:**  Austin, TX, US
+- **Type:** N/A
+- **Posted:** Jan 02, 2027
+- **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=593211)**
+
+#### Job Description
+
+The Real Estate Store Project Manager is responsible for oversight of each project assigned to them. This will include (but is not limited to) new store openings, relocations of stores, remodels of stores, expansions of stores, resets of stores, production room resets, installation of fixtures. During these projects the Real Estate Store Project Manager will be accountable not only for the timely completion of the project as outlined by expectations but will also be responsible for overall efficiency, housekeeping standards, and safety standards. The Real Estate Store Project Manager is responsible for clearly defining roles, responsibilities, and requirements for their reports on each project and for holding each accountable by setting specific performance expectations, personally following up, and giving consistent and candid feedback.
+The Real Estate Store Project Manager is also responsible for the new store production team and will set daily expectations for that group and ensure it is aligned with the needs of each store project.
+**Role and Responsibilities**
+- Provides professional, friendly, and courteous service to all third-party vendors/consultants inside the store, outside of the store, and over the phone.- Effectively manage the third-party vendors that are assisting and doing work for the remodels and new buildouts.- Works a flexible schedule set by the supervisor in support of the store opening, production, and closing operations including potential work on weekends.- Maintains knowledge of merchandise and fixtures that need to be installed.- Maintains dressing room standards.- Maintains sales floor presentation, communicating to management need for additional or removal of product.- Communicate and involve Goodwill internal departments as needed to deliver/approve final completion of project.- Manage and involve Goodwill marketing on new signage (if needed) for new and remodel stores/ Coordinate with Facilities team to provide assistance when needed.- Execute store security procedures and cost estimates for potential new equipment.- Develop, manage, and monitor project budgets and timelines. Provide regular progress reports to executives.- Secure necessary zoning approvals, permits, and ensure compliance with local regulations as needed.- Other duties as assigned.
+**Supervisory Responsibility**
+This position does not have supervisory responsibilities.
+**Required Skills & Qualifications **
+- Works in coordination with the Sr Director of Real Estate to establish written project plans that are date specific for each assigned project.- Experience with project management software, scheduling tools (e.g., MS Project), and budgeting software.- Ensure proper level of staffing with coordination with Facilities team to help finalize items that can be done in-house.- Works in conjunction with Executive leadership to establish potential needs for new stores and assists.- Participates when needed and potentially leads in property committee meetings, layout meetings and construction meetings as directed.- Plans the employee needs for each project and arranges for adequate staffing for the period needed to complete the project on time and within expected guidelines while minimizing any disruption to an operating store during a project.- Ensure standards for organization and visual appearance are met. - Creates a high-performance culture during his/her projects by setting clear expectations and targets and holding the team accountable through appropriate and prompt feedback.- Demonstrates ethics and comply with Corporate Compliance Program
+**Physical Requirements**
+- Must be able to lift up to 30 pounds at times.- Ability to work in both a climate and non-climate-controlled environment. - Prolonged periods of sitting at a desk and working on a computer.- While performing the duties of this job, the employee is frequently required to walk; balance; stoop, kneel, crouch, and talk or hear. - The ability to cope with and tolerate moderate levels of stress is also a necessity. Specific vision abilities required by this job include close vision, distance vision, depth perception and ability to adjust focus- Ability to use hands and fingers to operate a telephone/key board and tools.
+**Equal Employment Opportunity Statement:**
+Goodwill Central Texas is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all Team Members. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, disability status, protected veteran status, gender identity, sexual orientation, or any other characteristic protected by law.
+**Background Check Requirement:**
+Employment is contingent upon the successful completion of a pre-employment background check. This may include verification of employment history, education, criminal background, and other information relevant to the position.
 
 ### Mobile Custodial Supervisor
 
@@ -4257,11 +4317,11 @@ Employment is contingent upon the successful completion of a pre-employment back
 
 ## eCommerce
 
-### eCommerce Lister
+### eCommerce Shipping Specialist
 
 - **Location:** Ecommerce, Austin, TX, US
 - **Type:** Full Time
-- **Salary:** $0.00 - $15.50
+- **Salary:** $0.00 - $14.50
 - **Posted:** Dec 31, 2026
 - **[Apply Here](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf5674db-9e68-440d-9919-4e047e6a1415&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=593119)**
 
@@ -4271,13 +4331,13 @@ Employment is contingent upon the successful completion of a pre-employment back
 **Earn up to $350 in new hire bonuses! $250 bonus** after 60 days of employment **+ another $100** after an additional 30 days!
 *Terms and conditions apply
 **Summary of Position**
-The E-commerce Lister creates listings for products sold online to meet department standards and daily production and revenue goals. 
+To assist in the overall operation of the eCommerce store, including accepting and processing donations, assisting online customers, shelving and shipping orders. 
 **Role and Responsibilities**
-- Inspect each item to determine key details and flaws.- Photographs each item to visibly communicate all details about each item to potential bidders/customers.- Writes clear and concise item listings that communicates all critical details about an item to potential bidders/customers.- Researching products prior to listing as needed.- Accurately uses grammar, spelling and punctuation in item listings.- Assigns each product to relevant inventory location.- Meets department production goals for listing items.- Develops personal product base of knowledge to reduce need for detailed research.- Performs research as needed to provide accurate and robust product descriptions.- Adhere to the established standard of quality for item descriptions and item photographs.- Responds promptly to customer service requests as needed.- Cross-trains as necessary in other functions of store operations and assists as needed in other areas of the store.- Works schedule set by supervisor in support of department, including work on weekends and holidays as needed.- Provides exceptional customer service to all our donors and customers.- Maintains a professional demeanor at all times.- Maintains a clean, safe and organized work environment, including production area.- Maintains a professional appearance adhering to established dress code.- Complies with all GCT policies, including, but not limited to, reporting theft or misuse of company property or other illegal activities.- Other duties as assigned.
+- Adheres to the assigned work schedule and punctuality are an essential function of the job.- Ensures work areas are maintained and organized.   Work areas are cleaned at the end of each day. Maintains cleanliness in storage and production areas.- Maintains a positive, team-oriented relationship with management, peers, and subordinates.- Efficiently package all items for shipment. In an accurate and timely fashion ship out all sold product to the correct customer.- Locate and collect all orders for shipping.- Handle all customer service related to order fulfillment including but not limited to, requests for tracking information, local pick-up requests and combined shipments.- Maintains the shipping supply inventory and generate requests proactively to restock supplies.- Maintain a records database tracking shipping costs and quantity of parcels shipped.- Maintains and assures safety in work areas.- Ensures compliance with policies and procedures.- Meets goals and fulfills responsibilities.- Other duties as assigned.
 **Supervisory Responsibility**
-This position does not have supervisory responsibilities
+This position does not have supervisory responsibilities.
 **Required Skills & Qualifications**
-- Prior experience working in a warehouse environment preferred.- Must be able to multi-task to meet daily production quotas.- Typing speed of 35 WPM or higher.- Must be able to read, write, understand and follow directions in English.- Ability to develop personal product knowledge base.- Prior eCommerce or online selling experience preferred.- Previous thrift industry experience preferred.- Prior experience with online research for identifying collectibles preferred.- Prior digital photography experience preferred.- Highly skilled with Windows PC and operating system.
+- Prior experience working in a warehouse environment preferred.- Must be able to multi-task to meet daily production quotas.- Must be able to read, write, understand and follow directions in English.
 **Physical Requirements**
 - Ability to work in a non-climate-controlled environment.- Must be able to lift and carry up to 50 pounds at times.- Must be able to stand, bend and twist for eight hours.- While performing the duties of this job, the employee is frequently exposed to airborne particles.
 All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity, religion, national origin, disability, veteran status, age, marital status, pregnancy, genetic information, or other legally protected status. Post offer background check is required to ensure applicant meets all eligibility requirements for the assigned customer/location. Alternative work locations may be offered as appropriate.
